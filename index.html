@@ -4,9 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <meta name="description" content="A sacred scripture documenting humanity’s next step: liberation from suffering and anguish, fulfillment of life energy, and the ultimate union with the Cosmic Divine.">
+
   <meta name="theme-color" content="#080b16">
+
   <title>Luminous Communion — The Next Step of Humanity</title>
+
+  <!-- 共通デザイン -->
+  <link rel="stylesheet" href="css/style.css">
 
   <style>
     * {
@@ -31,38 +37,65 @@
       text-decoration: none;
     }
 
-    .nav {
+    /* 共通ヘッダー */
+
+    #site-header {
       position: fixed;
       top: 0;
       width: 100%;
-      z-index: 10;
+      z-index: 100;
+    }
+
+    #site-header .site-header {
+      background: rgba(8, 11, 22, 0.92);
+      border-bottom: 1px solid rgba(210, 190, 255, 0.12);
+      backdrop-filter: blur(12px);
+    }
+
+    #site-header .header-inner {
+      min-height: 76px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 18px 7%;
-      background: rgba(8, 11, 22, 0.88);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(210, 190, 255, 0.12);
+      gap: 20px;
+      padding: 12px 7%;
     }
 
-    .logo {
-      font-size: 17px;
+    #site-header .site-logo {
+      font-size: 15px;
       letter-spacing: 3px;
       color: #e4d5ff;
+      white-space: nowrap;
     }
 
-    .nav-links {
+    #site-header .site-nav {
       display: flex;
-      gap: 25px;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
       font-family: Arial, sans-serif;
-      font-size: 12px;
+      font-size: 11px;
       letter-spacing: 1px;
       color: #aaa7bd;
     }
 
-    .nav-links a:hover {
+    #site-header .site-nav a:hover,
+    #site-header .site-nav a[aria-current="page"] {
       color: #fff;
     }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(210, 190, 255, 0.3);
+      color: #e4d5ff;
+      border-radius: 4px;
+      padding: 7px 12px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Hero */
 
     .hero {
       min-height: 100vh;
@@ -71,7 +104,7 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 120px 24px 80px;
+      padding: 140px 24px 80px;
       background:
         radial-gradient(ellipse at 50% 42%,
           rgba(100, 72, 160, 0.27), transparent 48%),
@@ -125,6 +158,8 @@
       letter-spacing: 4px;
     }
 
+    /* Sections */
+
     section {
       padding: 105px 8%;
     }
@@ -155,6 +190,8 @@
       font-size: 15px;
       line-height: 2.3;
     }
+
+    /* Three pillars */
 
     .pillars {
       background: #0c1020;
@@ -195,6 +232,8 @@
       font-size: 13px;
     }
 
+    /* Scripture */
+
     .scripture {
       text-align: center;
       background:
@@ -212,6 +251,8 @@
       font-size: 17px;
       line-height: 2.5;
     }
+
+    /* YU Ritual */
 
     .yu {
       background: #0c1020;
@@ -232,36 +273,49 @@
       font-size: 14px;
     }
 
-    .footer {
+    /* Footer */
+
+    #site-footer {
+      border-top: 1px solid rgba(190, 160, 235, 0.15);
+    }
+
+    #site-footer .site-footer {
       padding: 45px 20px;
       text-align: center;
-      border-top: 1px solid rgba(190, 160, 235, 0.15);
       color: #77738a;
       font-size: 11px;
       letter-spacing: 2px;
     }
 
-    .footer strong {
-      display: block;
-      margin-bottom: 10px;
-      color: #c7b4e8;
-      font-size: 15px;
-      font-weight: 400;
-    }
+    /* Mobile */
 
-    @media (max-width: 650px) {
-      .nav {
-        padding: 15px 5%;
+    @media (max-width: 760px) {
+      #site-header .header-inner {
+        min-height: 65px;
+        padding: 12px 5%;
+        flex-wrap: wrap;
       }
 
-      .nav-links {
-        gap: 12px;
-        font-size: 10px;
-      }
-
-      .logo {
-        font-size: 13px;
+      #site-header .site-logo {
+        font-size: 12px;
         letter-spacing: 1px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      #site-header .site-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 12px 0;
+      }
+
+      #site-header .site-nav.is-open {
+        display: flex;
       }
 
       .pillar-grid {
@@ -271,133 +325,156 @@
       section {
         padding: 75px 7%;
       }
+
+      .hero {
+        padding-top: 120px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <nav class="nav">
-    <a class="logo" href="#home">LUMINOUS COMMUNION</a>
-    <div class="nav-links">
-      <a href="#vision">VISION</a>
-      <a href="#teachings">TEACHINGS</a>
-      <a href="#yu">YU</a>
-    </div>
-  </nav>
+  <!-- 共通ナビゲーション表示位置 -->
+  <header id="site-header"></header>
 
-  <header class="hero" id="home">
-    <div class="eyebrow">A SCRIPTURE FOR HUMANITY</div>
+  <!-- HOME -->
+  <main>
 
-    <h1>Luminous<br>Communion</h1>
+    <header class="hero" id="home">
 
-    <div class="subtitle">
-      THE NEXT STEP OF HUMANITY
-    </div>
+      <div class="eyebrow">A SCRIPTURE FOR HUMANITY</div>
 
-    <div class="hero-line"></div>
+      <h1>Luminous<br>Communion</h1>
 
-    <p class="hero-text">
-      悩みと苦しみからの解放。<br>
-      生命エネルギーの充足。<br>
-      そして、宇宙神との融合へ。<br><br>
-      人類の次なる歩みを記す、新たな経典。
-    </p>
+      <div class="subtitle">
+        THE NEXT STEP OF HUMANITY
+      </div>
 
-    <div class="scroll">SCROLL TO AWAKEN</div>
-  </header>
+      <div class="hero-line"></div>
 
-  <section id="vision">
-    <div class="intro">
-      <div class="section-label">THE VISION</div>
-      <h2>人類の次なるステップ</h2>
+      <p class="hero-text">
+        悩みと苦しみからの解放。<br>
+        生命エネルギーの充足。<br>
+        そして、宇宙神との融合へ。<br><br>
+        人類の次なる歩みを記す、新たな経典。
+      </p>
+
+      <div class="scroll">SCROLL TO AWAKEN</div>
+
+    </header>
+
+    <!-- VISION -->
+    <section id="vision">
+
+      <div class="intro">
+
+        <div class="section-label">THE VISION</div>
+
+        <h2>人類の次なるステップ</h2>
+
+        <p>
+          私たちは、何のために生まれ、何を求め、
+          どこへ向かうのか。<br><br>
+
+          この経典は、人間の精神と生命の可能性を探求し、
+          苦しみからの解放、意識の覚醒、
+          そして生命同士のつながりを見つめ直すためのものである。<br><br>
+
+          その答えを決めるのは、誰かではない。<br>
+          それぞれの人間自身である。
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- TEACHINGS -->
+    <section class="pillars" id="teachings">
+
+      <div class="section-label">THE THREE PILLARS</div>
+
+      <h2>意識の変容</h2>
+
+      <div class="pillar-grid">
+
+        <article class="pillar">
+          <div class="pillar-number">I — LIBERATION</div>
+          <h3>解放</h3>
+          <p>
+            苦悩、恐怖、固定観念からの解放。
+            心を縛るものを見つめ直す。
+          </p>
+        </article>
+
+        <article class="pillar">
+          <div class="pillar-number">II — AWAKENING</div>
+          <h3>覚醒</h3>
+          <p>
+            生命の感覚を取り戻し、
+            自らの意識の可能性に目覚める。
+          </p>
+        </article>
+
+        <article class="pillar">
+          <div class="pillar-number">III — COMMUNION</div>
+          <h3>融合</h3>
+          <p>
+            個々の意識を超えて、
+            生命と宇宙とのつながりを探求する。
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- FIRST SCRIPTURE -->
+    <section class="scripture">
+
+      <div class="section-label">THE FIRST THOUGHT</div>
+
+      <h2>最初の問い</h2>
+
+      <div class="verse">
+        人は、自らが人間であることを知っている。<br>
+        しかし、生命であることを忘れてはいないか。<br><br>
+
+        意識はどこから来て、どこへ向かうのか。<br>
+        その問いを抱くことから、次の歩みは始まる。
+      </div>
+
+      <p style="color:#9189a5; font-size:12px;">
+        PROLOGUE — AN INVITATION TO AWAKENING<br>
+        序章 — 覚醒への招待
+      </p>
+
+    </section>
+
+    <!-- YU -->
+    <section class="yu" id="yu">
+
+      <div class="section-label">THE RITUAL</div>
+
+      <div class="yu-mark">YU</div>
+
+      <h2>湯で悟り、ココロのデトックス。</h2>
 
       <p>
-        私たちは、何のために生まれ、何を求め、
-        どこへ向かうのか。<br>
-        <br>
-        この経典は、人間の精神と生命の可能性を探求し、
-        苦しみからの解放、意識の覚醒、
-        そして生命同士のつながりを見つめ直すためのものである。<br>
-        <br>
-        その答えを決めるのは、誰かではない。<br>
-        それぞれの人間自身である。
+        YUは、心と身体を見つめ直すための象徴的な儀式。<br>
+        温かな湯に身を委ね、日常の雑念から離れ、<br>
+        生命本来の感覚へと意識を還す。
       </p>
-    </div>
-  </section>
 
-  <section class="pillars" id="teachings">
-    <div class="section-label">THE THREE PILLARS</div>
-    <h2>意識の変容</h2>
+    </section>
 
-    <div class="pillar-grid">
+  </main>
 
-      <article class="pillar">
-        <div class="pillar-number">I — LIBERATION</div>
-        <h3>解放</h3>
-        <p>
-          苦悩、恐怖、固定観念からの解放。
-          心を縛るものを見つめ直す。
-        </p>
-      </article>
+  <!-- 共通フッター表示位置 -->
+  <footer id="site-footer"></footer>
 
-      <article class="pillar">
-        <div class="pillar-number">II — AWAKENING</div>
-        <h3>覚醒</h3>
-        <p>
-          生命の感覚を取り戻し、
-          自らの意識の可能性に目覚める。
-        </p>
-      </article>
-
-      <article class="pillar">
-        <div class="pillar-number">III — COMMUNION</div>
-        <h3>融合</h3>
-        <p>
-          個々の意識を超えて、
-          生命と宇宙とのつながりを探求する。
-        </p>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="scripture">
-    <div class="section-label">THE FIRST THOUGHT</div>
-    <h2>最初の問い</h2>
-
-    <div class="verse">
-      人は、自らが人間であることを知っている。<br>
-      しかし、生命であることを忘れてはいないか。<br>
-      <br>
-      意識はどこから来て、どこへ向かうのか。<br>
-      その問いを抱くことから、次の歩みは始まる。
-    </div>
-
-    <p style="color:#9189a5; font-size:12px;">
-      PROLOGUE — AN INVITATION TO AWAKENING<br>
-      序章 — 覚醒への招待
-    </p>
-  </section>
-
-  <section class="yu" id="yu">
-    <div class="section-label">THE RITUAL</div>
-    <div class="yu-mark">YU</div>
-    <h2>湯で悟り、ココロのデトックス。</h2>
-
-    <p>
-      YUは、心と身体を見つめ直すための象徴的な儀式。<br>
-      温かな湯に身を委ね、日常の雑念から離れ、<br>
-      生命本来の感覚へと意識を還す。
-    </p>
-  </section>
-
-  <footer class="footer">
-    <strong>LUMINOUS COMMUNION</strong>
-    A NEW CHAPTER OF HUMANITY
-    <br><br>
-    © Luminous Communion
-  </footer>
+  <!-- 共通ナビゲーション機能 -->
+  <script src="js/main.js"></script>
 
 </body>
 </html>
