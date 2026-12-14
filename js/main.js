@@ -13,7 +13,8 @@ const navigation = [
   { name: "SUPPORT", url: "support.html" }
 ];
 
-const currentPage = window.location.pathname.split("/").pop() || "index.html";
+const currentPage =
+  window.location.pathname.split("/").pop() || "index.html";
 
 const header = document.getElementById("site-header");
 
@@ -21,6 +22,7 @@ if (header) {
   header.innerHTML = `
     <div class="site-header">
       <div class="container header-inner">
+
         <a class="site-logo" href="index.html">
           LUMINOUS COMMUNION
         </a>
@@ -45,6 +47,7 @@ if (header) {
             </a>
           `).join("")}
         </nav>
+
       </div>
     </div>
   `;
@@ -52,14 +55,45 @@ if (header) {
   const menuButton = header.querySelector(".menu-toggle");
   const nav = header.querySelector(".site-nav");
 
-  menuButton.addEventListener("click", () => {
+  function closeMenu() {
+    nav.classList.remove("is-open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.setAttribute("aria-label", "Open navigation menu");
+    menuButton.textContent = "☰";
+  }
+
+  function toggleMenu() {
     const isOpen = nav.classList.toggle("is-open");
+
     menuButton.setAttribute("aria-expanded", String(isOpen));
     menuButton.setAttribute(
       "aria-label",
       isOpen ? "Close navigation menu" : "Open navigation menu"
     );
     menuButton.textContent = isOpen ? "✕" : "☰";
+  }
+
+  menuButton.addEventListener("click", toggleMenu);
+
+  document.addEventListener("click", event => {
+    if (
+      !header.contains(event.target) &&
+      nav.classList.contains("is-open")
+    ) {
+      closeMenu();
+    }
+  });
+
+  nav.addEventListener("click", event => {
+    if (event.target.closest("a")) {
+      closeMenu();
+    }
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 700) {
+      closeMenu();
+    }
   });
 }
 
