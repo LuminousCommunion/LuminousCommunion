@@ -4,40 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="A sacred scripture documenting humanity’s next step: liberation from suffering and anguish, fulfillment of life energy, and the ultimate union with the Cosmic Divine.">
-
+  <meta name="description" content="Luminous Communion — 人間の輝き、スメラ、キヅナ、そして人類の新たな生き方を探求する精神的共同体。">
   <meta name="theme-color" content="#080b16">
-
-  <title>Luminous Communion — The Next Step of Humanity</title>
-
-  <!-- 共通デザイン -->
+  <title>Luminous Communion — The Radiance of Humanity</title>
   <link rel="stylesheet" href="css/style.css">
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
+      margin: 0;
       background: #080b16;
       color: #e9e8f2;
       font-family: Georgia, "Noto Serif JP", serif;
-      line-height: 1.9;
+      line-height: 2;
     }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    /* 共通ヘッダー */
+    a { color: inherit; text-decoration: none; }
 
     #site-header {
       position: fixed;
@@ -45,57 +27,6 @@
       width: 100%;
       z-index: 100;
     }
-
-    #site-header .site-header {
-      background: rgba(8, 11, 22, 0.92);
-      border-bottom: 1px solid rgba(210, 190, 255, 0.12);
-      backdrop-filter: blur(12px);
-    }
-
-    #site-header .header-inner {
-      min-height: 76px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 12px 7%;
-    }
-
-    #site-header .site-logo {
-      font-size: 15px;
-      letter-spacing: 3px;
-      color: #e4d5ff;
-      white-space: nowrap;
-    }
-
-    #site-header .site-nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-      font-family: Arial, sans-serif;
-      font-size: 11px;
-      letter-spacing: 1px;
-      color: #aaa7bd;
-    }
-
-    #site-header .site-nav a:hover,
-    #site-header .site-nav a[aria-current="page"] {
-      color: #fff;
-    }
-
-    .menu-toggle {
-      display: none;
-      background: transparent;
-      border: 1px solid rgba(210, 190, 255, 0.3);
-      color: #e4d5ff;
-      border-radius: 4px;
-      padding: 7px 12px;
-      font-size: 20px;
-      cursor: pointer;
-    }
-
-    /* Hero */
 
     .hero {
       min-height: 100vh;
@@ -106,18 +37,16 @@
       text-align: center;
       padding: 140px 24px 80px;
       background:
-        radial-gradient(ellipse at 50% 42%,
-          rgba(100, 72, 160, 0.27), transparent 48%),
-        radial-gradient(ellipse at 50% 100%,
-          rgba(36, 73, 120, 0.15), transparent 55%);
+        radial-gradient(ellipse at 50% 42%, rgba(100,72,160,.27), transparent 48%),
+        radial-gradient(ellipse at 50% 100%, rgba(36,73,120,.15), transparent 55%);
     }
 
-    .eyebrow {
+    .eyebrow, .section-label {
       color: #c2a9ed;
       font-family: Arial, sans-serif;
       font-size: 11px;
-      letter-spacing: 5px;
-      margin-bottom: 28px;
+      letter-spacing: 4px;
+      margin-bottom: 20px;
     }
 
     h1 {
@@ -126,13 +55,13 @@
       letter-spacing: 5px;
       line-height: 1.35;
       color: #f4edff;
-      text-shadow: 0 0 35px rgba(174, 135, 255, 0.35);
+      text-shadow: 0 0 35px rgba(174,135,255,.35);
     }
 
     .subtitle {
-      margin-top: 22px;
+      margin-top: 20px;
       color: #c5badc;
-      font-size: clamp(13px, 2vw, 17px);
+      font-size: 14px;
       letter-spacing: 3px;
     }
 
@@ -140,123 +69,117 @@
       width: 65px;
       height: 1px;
       background: #bba0e7;
-      margin: 38px auto;
+      margin: 35px auto;
     }
 
     .hero-text {
-      max-width: 620px;
+      max-width: 680px;
       color: #aaa8bd;
-      font-size: 14px;
-      line-height: 2.2;
+      font-size: 15px;
+      line-height: 2.3;
     }
 
     .scroll {
-      margin-top: 65px;
+      margin-top: 55px;
       color: #8d83a6;
       font-family: Arial, sans-serif;
       font-size: 10px;
       letter-spacing: 4px;
     }
 
-    /* Sections */
-
     section {
-      padding: 105px 8%;
-    }
-
-    .section-label {
-      color: #b99be9;
-      font-family: Arial, sans-serif;
-      font-size: 11px;
-      letter-spacing: 4px;
-      margin-bottom: 17px;
+      padding: 100px 8%;
     }
 
     h2 {
       font-size: clamp(25px, 4vw, 39px);
       font-weight: 400;
       letter-spacing: 2px;
-      margin-bottom: 28px;
+      margin: 0 0 28px;
+      color: #eee5ff;
+    }
+
+    h3 {
+      color: #e6d8ff;
+      font-size: 21px;
+      font-weight: 400;
+    }
+
+    p {
+      color: #b6b3c5;
+      font-size: 14px;
     }
 
     .intro {
-      max-width: 760px;
+      max-width: 780px;
       margin: auto;
       text-align: center;
     }
 
     .intro p {
-      color: #b6b3c5;
-      font-size: 15px;
-      line-height: 2.3;
+      line-height: 2.4;
     }
 
-    /* Three pillars */
-
-    .pillars {
+    .dark-section {
       background: #0c1020;
       text-align: center;
     }
 
-    .pillar-grid {
-      max-width: 1000px;
-      margin: 55px auto 0;
+    .grid {
+      max-width: 1050px;
+      margin: 45px auto 0;
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      gap: 20px;
     }
 
-    .pillar {
-      padding: 38px 20px;
-      border: 1px solid rgba(192, 164, 235, 0.2);
-      background: rgba(255, 255, 255, 0.015);
+    .item {
+      padding: 30px 22px;
+      border: 1px solid rgba(192,164,235,.2);
+      background: rgba(255,255,255,.015);
     }
 
-    .pillar-number {
+    .item p {
+      font-size: 13px;
+    }
+
+    .number {
       color: #9277bd;
       font-family: Arial, sans-serif;
       font-size: 11px;
       letter-spacing: 3px;
     }
 
-    .pillar h3 {
-      margin: 17px 0 10px;
-      color: #e6d8ff;
-      font-size: 23px;
-      font-weight: 400;
-      letter-spacing: 2px;
-    }
-
-    .pillar p {
-      color: #aaa7ba;
-      font-size: 13px;
-    }
-
-    /* Scripture */
-
-    .scripture {
-      text-align: center;
-      background:
-        radial-gradient(ellipse at center,
-          rgba(92, 65, 139, 0.17), transparent 65%);
-    }
-
     .verse {
-      max-width: 720px;
-      margin: 40px auto;
-      padding: 35px 25px;
-      border-top: 1px solid rgba(190, 160, 235, 0.3);
-      border-bottom: 1px solid rgba(190, 160, 235, 0.3);
+      max-width: 760px;
+      margin: 35px auto;
+      padding: 35px 20px;
+      border-top: 1px solid rgba(190,160,235,.3);
+      border-bottom: 1px solid rgba(190,160,235,.3);
       color: #ddd4eb;
       font-size: 17px;
       line-height: 2.5;
+      text-align: center;
     }
 
-    /* YU Ritual */
+    .concept {
+      max-width: 850px;
+      margin: 35px auto 0;
+      text-align: left;
+    }
+
+    .concept article {
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(190,160,235,.15);
+    }
+
+    .concept h3 {
+      margin-bottom: 8px;
+    }
 
     .yu {
-      background: #0c1020;
       text-align: center;
+      background: #0c1020;
     }
 
     .yu-mark {
@@ -267,214 +190,246 @@
     }
 
     .yu p {
-      max-width: 650px;
+      max-width: 680px;
       margin: auto;
-      color: #b5b0c4;
-      font-size: 14px;
     }
 
-    /* Footer */
+    .closing {
+      text-align: center;
+      padding: 90px 20px;
+    }
 
     #site-footer {
-      border-top: 1px solid rgba(190, 160, 235, 0.15);
+      border-top: 1px solid rgba(190,160,235,.15);
     }
-
-    #site-footer .site-footer {
-      padding: 45px 20px;
-      text-align: center;
-      color: #77738a;
-      font-size: 11px;
-      letter-spacing: 2px;
-    }
-
-    /* Mobile */
 
     @media (max-width: 760px) {
-      #site-header .header-inner {
-        min-height: 65px;
-        padding: 12px 5%;
-        flex-wrap: wrap;
-      }
-
-      #site-header .site-logo {
-        font-size: 12px;
-        letter-spacing: 1px;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
-      #site-header .site-nav {
-        display: none;
-        width: 100%;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 12px;
-        padding: 12px 0;
-      }
-
-      #site-header .site-nav.is-open {
-        display: flex;
-      }
-
-      .pillar-grid {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 75px 7%;
-      }
-
-      .hero {
-        padding-top: 120px;
-      }
+      section { padding: 75px 7%; }
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 120px; }
     }
   </style>
 </head>
 
 <body>
 
-  <!-- 共通ナビゲーション表示位置 -->
-  <header id="site-header"></header>
+<header id="site-header"></header>
 
-  <!-- HOME -->
-  <main>
+<main>
 
-    <header class="hero" id="home">
+  <header class="hero" id="home">
+    <div class="eyebrow">A NEW PATH FOR HUMANITY</div>
 
-      <div class="eyebrow">A SCRIPTURE FOR HUMANITY</div>
+    <h1>Luminous<br>Communion</h1>
 
-      <h1>Luminous<br>Communion</h1>
+    <div class="subtitle">
+      THE RADIANCE OF HUMANITY
+    </div>
 
-      <div class="subtitle">
-        THE NEXT STEP OF HUMANITY
-      </div>
+    <div class="hero-line"></div>
 
-      <div class="hero-line"></div>
+    <p class="hero-text">
+      人間は、輝きを放つ存在である。<br><br>
+      その輝きを覆い隠すものは、<br>
+      人間自身が作り上げた常識の壁かもしれない。<br><br>
+      自分自身を知り、生命を感じ、他者と共鳴する。<br>
+      そして、スメラの大いなる循環の中に生きる。<br><br>
+      ここから、人類の新たな歩みを始めよう。
+    </p>
 
-      <p class="hero-text">
-        悩みと苦しみからの解放。<br>
-        生命エネルギーの充足。<br>
-        そして、宇宙神との融合へ。<br><br>
-        人類の次なる歩みを記す、新たな経典。
-      </p>
+    <div class="scroll">SCROLL TO EXPLORE</div>
+  </header>
 
-      <div class="scroll">SCROLL TO AWAKEN</div>
-
-    </header>
-
-    <!-- VISION -->
-    <section id="vision">
-
-      <div class="intro">
-
-        <div class="section-label">THE VISION</div>
-
-        <h2>人類の次なるステップ</h2>
-
-        <p>
-          私たちは、何のために生まれ、何を求め、
-          どこへ向かうのか。<br><br>
-
-          この経典は、人間の精神と生命の可能性を探求し、
-          苦しみからの解放、意識の覚醒、
-          そして生命同士のつながりを見つめ直すためのものである。<br><br>
-
-          その答えを決めるのは、誰かではない。<br>
-          それぞれの人間自身である。
-        </p>
-
-      </div>
-
-    </section>
-
-    <!-- TEACHINGS -->
-    <section class="pillars" id="teachings">
-
-      <div class="section-label">THE THREE PILLARS</div>
-
-      <h2>意識の変容</h2>
-
-      <div class="pillar-grid">
-
-        <article class="pillar">
-          <div class="pillar-number">I — LIBERATION</div>
-          <h3>解放</h3>
-          <p>
-            苦悩、恐怖、固定観念からの解放。
-            心を縛るものを見つめ直す。
-          </p>
-        </article>
-
-        <article class="pillar">
-          <div class="pillar-number">II — AWAKENING</div>
-          <h3>覚醒</h3>
-          <p>
-            生命の感覚を取り戻し、
-            自らの意識の可能性に目覚める。
-          </p>
-        </article>
-
-        <article class="pillar">
-          <div class="pillar-number">III — COMMUNION</div>
-          <h3>融合</h3>
-          <p>
-            個々の意識を超えて、
-            生命と宇宙とのつながりを探求する。
-          </p>
-        </article>
-
-      </div>
-
-    </section>
-
-    <!-- FIRST SCRIPTURE -->
-    <section class="scripture">
-
-      <div class="section-label">THE FIRST THOUGHT</div>
-
-      <h2>最初の問い</h2>
-
-      <div class="verse">
-        人は、自らが人間であることを知っている。<br>
-        しかし、生命であることを忘れてはいないか。<br><br>
-
-        意識はどこから来て、どこへ向かうのか。<br>
-        その問いを抱くことから、次の歩みは始まる。
-      </div>
-
-      <p style="color:#9189a5; font-size:12px;">
-        PROLOGUE — AN INVITATION TO AWAKENING<br>
-        序章 — 覚醒への招待
-      </p>
-
-    </section>
-
-    <!-- YU -->
-    <section class="yu" id="yu">
-
-      <div class="section-label">THE RITUAL</div>
-
-      <div class="yu-mark">YU</div>
-
-      <h2>湯で悟り、ココロのデトックス。</h2>
+  <section id="vision">
+    <div class="intro">
+      <div class="section-label">OUR VISION — 私たちの目指すもの</div>
+      <h2>人間の輝きを取り戻す</h2>
 
       <p>
-        YUは、心と身体を見つめ直すための象徴的な儀式。<br>
-        温かな湯に身を委ね、日常の雑念から離れ、<br>
-        生命本来の感覚へと意識を還す。
+        Luminous Communionは、既存の常識や固定観念にとらわれず、
+        人間の可能性と生命のあり方を探求する精神的共同体である。<br><br>
+
+        私たちは、悩みや苦しみからの解放を目指し、
+        生命の喜びを満たし、他者とのつながりを深めていく。<br><br>
+
+        その歩みは、特定の誰かが決めた答えを盲目的に受け入れることではない。
+        自ら考え、理解し、経験し、それぞれの人生を輝かせることである。
       </p>
+    </div>
+  </section>
 
-    </section>
+  <section class="dark-section" id="purpose">
+    <div class="section-label">OUR PURPOSE — 五つの目的</div>
+    <h2>人類の次なる歩み</h2>
 
-  </main>
+    <div class="grid">
+      <article class="item">
+        <div class="number">I — LIBERATION</div>
+        <h3>解放</h3>
+        <p>悩みや苦しみ、恐怖や固定観念から自由になる道を探求する。</p>
+      </article>
 
-  <!-- 共通フッター表示位置 -->
-  <footer id="site-footer"></footer>
+      <article class="item">
+        <div class="number">II — AWAKENING</div>
+        <h3>覚醒</h3>
+        <p>人間の精神と意識に秘められた可能性を見つめ直す。</p>
+      </article>
 
-  <!-- 共通ナビゲーション機能 -->
-  <script src="js/main.js"></script>
+      <article class="item">
+        <div class="number">III — HUMANITY'S NEXT STEP</div>
+        <h3>人類の次なる歩み</h3>
+        <p>人間の存在と生き方について、新たな可能性を提示する。</p>
+      </article>
+
+      <article class="item">
+        <div class="number">IV — COSMIC COMMUNION</div>
+        <h3>宇宙との交わり</h3>
+        <p>生命と自然、宇宙、そしてスメラとのつながりを探求する。</p>
+      </article>
+
+      <article class="item">
+        <div class="number">V — A NEW PATH</div>
+        <h3>新たな道</h3>
+        <p>既存の宗教や価値観だけに縛られない生き方を考える。</p>
+      </article>
+
+      <article class="item">
+        <div class="number">THE RADIANCE</div>
+        <h3>人間の輝き</h3>
+        <p>一人ひとりが自分らしく生き、生命の喜びを表現する。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="sumera">
+    <div class="intro">
+      <div class="section-label">SUMERA — スメラ</div>
+      <h2>すべてを包む循環の理</h2>
+
+      <div class="verse">
+        物理宇宙は海。<br>
+        精神世界は空気。<br>
+        人間は、その中に生まれる泡のような存在。<br><br>
+        私たちは独立した存在でありながら、<br>
+        大いなる循環の一部でもある。
+      </div>
+
+      <p>
+        スメラとは、物理宇宙と精神世界を含む、
+        人間が考えうるすべてを包む根源的な理である。<br><br>
+        人間もまたスメラの一部であり、
+        生と死もその大きな循環の中にある。
+      </p>
+    </div>
+  </section>
+
+  <section class="dark-section" id="kizuna">
+    <div class="section-label">KIZUNA — キヅナ</div>
+    <h2>共鳴から生まれるつながり</h2>
+
+    <div class="intro">
+      <p>
+        存在は孤立しているだけではない。<br>
+        共鳴する者同士が結びつくことで、
+        より大きなつながりが生まれる。<br><br>
+
+        キヅナとは、存在同士の精神的な結びつきであり、
+        深い理解と高次のコミュニケーション、
+        そして一体性を目指す概念である。<br><br>
+
+        自分自身、他者、人間以外の生命、自然、宇宙、
+        そしてスメラとのつながりを大切にする。
+      </p>
+    </div>
+  </section>
+
+  <section id="luminus">
+    <div class="intro">
+      <div class="section-label">LUMINUS — ルミナス</div>
+      <h2>共鳴する人々</h2>
+
+      <p>
+        Luminusとは、Luminous Communionの思想に共感し、
+        キヅナの概念を理解する人々のことである。<br><br>
+
+        参加に特別な資格は必要ない。
+        自ら参加していると思う人は、ルミナスである。<br><br>
+
+        人それぞれの考え方や歩みを尊重し、
+        世界中の人々とのつながりを育てていく。
+      </p>
+    </div>
+  </section>
+
+  <section class="dark-section" id="life">
+    <div class="section-label">THE WAY OF LIFE — 生き方</div>
+    <h2>精神だけでなく、生活そのものを豊かに</h2>
+
+    <div class="intro">
+      <p>
+        人間の幸福は、思想だけで完成するものではない。<br>
+        日々の暮らし、身体、食事、住まい、人間関係、
+        自然との関わりも大切な探求の対象である。<br><br>
+
+        自然の恵みを受け取り、食を育て、生活の技術を身につけ、
+        自分と家族の暮らしを整える。<br><br>
+
+        自分にとって本当に満たされた生き方とは何か。
+        その答えを日常の中で探求していく。
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="intro">
+      <div class="section-label">EDUCATION — 教育</div>
+      <h2>生きる力を育てる</h2>
+
+      <p>
+        教育とは、知識を覚えるだけのものではない。<br>
+        自由に考え、自分を表現し、生命を理解し、
+        自らの人生を歩む力を育てることである。<br><br>
+
+        衛生、応急処置、防災、料理、裁縫、大工仕事、
+        清掃、洗濯、金融、保険、簿記、法律、道徳。<br><br>
+
+        読書や自然の中での学びも大切にし、
+        日常生活に役立つ知識と技術を身につける。<br><br>
+
+        子どもたちが自分で考え、選び、
+        安全で豊かな人生を築けることを目指す。
+      </p>
+    </div>
+  </section>
+
+  <section class="yu" id="yu">
+    <div class="section-label">YU — 湯</div>
+    <div class="yu-mark">YU</div>
+    <h2>湯で悟り、ココロのデトックス。</h2>
+
+    <p>
+      温かな湯に身を委ね、日常の緊張から離れ、
+      自分自身の心と身体を見つめ直す。<br><br>
+      YUは、心身の安らぎと生命の喜びを探求する、
+      Luminous Communionの象徴的な実践である。
+    </p>
+  </section>
+
+  <section class="closing">
+    <div class="section-label">A NEW BEGINNING</div>
+    <h2>あなたの輝きから、始まる。</h2>
+    <p>
+      すべてを問い、すべてを見つめ、<br>
+      自分自身の人生を歩もう。<br><br>
+      Luminous Communion
+    </p>
+  </section>
+
+</main>
+
+<footer id="site-footer"></footer>
+
+<script src="js/main.js"></script>
 
 </body>
 </html>
