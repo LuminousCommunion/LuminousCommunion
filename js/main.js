@@ -70,6 +70,7 @@ if (header) {
       "aria-label",
       isOpen ? "Close navigation menu" : "Open navigation menu"
     );
+
     menuButton.textContent = isOpen ? "✕" : "☰";
   }
 
@@ -77,8 +78,8 @@ if (header) {
 
   document.addEventListener("click", event => {
     if (
-      !header.contains(event.target) &&
-      nav.classList.contains("is-open")
+      !nav.contains(event.target) &&
+      !menuButton.contains(event.target)
     ) {
       closeMenu();
     }
@@ -90,12 +91,20 @@ if (header) {
     }
   });
 
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+      closeMenu();
+    }
+  });
+
   window.addEventListener("resize", () => {
     if (window.innerWidth > 700) {
       closeMenu();
     }
   });
 }
+
+/* FOOTER */
 
 const footer = document.getElementById("site-footer");
 
