@@ -6,6 +6,7 @@
 
 const navigation = [
   { name: "HOME", url: "index.html" },
+  { name: "はじめに", url: "introduction.html" },
   { name: "SCRIPTURE", url: "scripture.html" },
   { name: "DOCTRINE", url: "doctrine.html" },
   { name: "RITUALS", url: "rituals.html" },
