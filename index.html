@@ -4,22 +4,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luminous Communion — 人間の輝き、スメラ、キヅナ、そして人類の新たな生き方を探求する精神的共同体。">
-  <meta name="theme-color" content="#080b16">
-  <title>Luminous Communion — The Radiance of Humanity</title>
+  <meta name="description" content="Luminous Communion。人間の輝き、SUMERA、KIZUNA、SATORI、YU、EDEN。そして人類の新たな生き方を探求する精神的共同体。">
+  <meta name="theme-color" content="#fffdf7">
+  <title>Luminous Communion — 人間の輝きと共鳴</title>
   <link rel="stylesheet" href="css/style.css">
 
   <style>
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
     body {
       margin: 0;
-      background: #080b16;
-      color: #e9e8f2;
-      font-family: Georgia, "Noto Serif JP", serif;
+      background: #fffdf8;
+      color: #514b3e;
+      font-family: "Noto Serif JP", "Yu Mincho", serif;
       line-height: 2;
     }
-    a { color: inherit; text-decoration: none; }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
     #site-header {
       position: fixed;
@@ -35,32 +44,32 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 140px 24px 80px;
+      padding: 145px 24px 80px;
       background:
-        radial-gradient(ellipse at 50% 42%, rgba(100,72,160,.27), transparent 48%),
-        radial-gradient(ellipse at 50% 100%, rgba(36,73,120,.15), transparent 55%);
+        radial-gradient(ellipse at 50% 35%, rgba(246,222,160,.38), transparent 52%),
+        linear-gradient(180deg, #fffefb 0%, #fff9e9 100%);
     }
 
     .eyebrow, .section-label {
-      color: #c2a9ed;
-      font-family: Arial, sans-serif;
+      color: #a98538;
+      font-family: sans-serif;
       font-size: 11px;
-      letter-spacing: 4px;
+      letter-spacing: 3px;
       margin-bottom: 20px;
     }
 
     h1 {
       font-size: clamp(36px, 8vw, 76px);
       font-weight: 400;
-      letter-spacing: 5px;
+      letter-spacing: 4px;
       line-height: 1.35;
-      color: #f4edff;
-      text-shadow: 0 0 35px rgba(174,135,255,.35);
+      color: #9b782e;
+      text-shadow: 0 2px 18px rgba(204,174,105,.16);
     }
 
     .subtitle {
       margin-top: 20px;
-      color: #c5badc;
+      color: #9c875e;
       font-size: 14px;
       letter-spacing: 3px;
     }
@@ -68,23 +77,41 @@
     .hero-line {
       width: 65px;
       height: 1px;
-      background: #bba0e7;
+      background: #c5a45d;
       margin: 35px auto;
     }
 
     .hero-text {
       max-width: 680px;
-      color: #aaa8bd;
+      color: #766e5e;
       font-size: 15px;
       line-height: 2.3;
     }
 
     .scroll {
-      margin-top: 55px;
-      color: #8d83a6;
-      font-family: Arial, sans-serif;
+      margin-top: 45px;
+      color: #a18b60;
+      font-family: sans-serif;
       font-size: 10px;
-      letter-spacing: 4px;
+      letter-spacing: 3px;
+    }
+
+    .start-link {
+      display: inline-block;
+      margin-top: 35px;
+      padding: 14px 32px;
+      border: 1px solid #c5a45d;
+      border-radius: 40px;
+      background: linear-gradient(135deg, #fffefa, #f9edcf);
+      color: #876522;
+      font-size: 14px;
+      letter-spacing: 1px;
+      transition: .25s;
+    }
+
+    .start-link:hover {
+      background: #f1dfb4;
+      transform: translateY(-2px);
     }
 
     section {
@@ -96,17 +123,17 @@
       font-weight: 400;
       letter-spacing: 2px;
       margin: 0 0 28px;
-      color: #eee5ff;
+      color: #94732f;
     }
 
     h3 {
-      color: #e6d8ff;
+      color: #92743b;
       font-size: 21px;
       font-weight: 400;
     }
 
     p {
-      color: #b6b3c5;
+      color: #716b5f;
       font-size: 14px;
     }
 
@@ -121,7 +148,7 @@
     }
 
     .dark-section {
-      background: #0c1020;
+      background: #f8f3e7;
       text-align: center;
     }
 
@@ -135,8 +162,9 @@
 
     .item {
       padding: 30px 22px;
-      border: 1px solid rgba(192,164,235,.2);
-      background: rgba(255,255,255,.015);
+      border: 1px solid rgba(190,158,91,.3);
+      border-radius: 12px;
+      background: rgba(255,255,255,.72);
     }
 
     .item p {
@@ -144,19 +172,19 @@
     }
 
     .number {
-      color: #9277bd;
-      font-family: Arial, sans-serif;
+      color: #b0914f;
+      font-family: sans-serif;
       font-size: 11px;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
     }
 
     .verse {
       max-width: 760px;
       margin: 35px auto;
       padding: 35px 20px;
-      border-top: 1px solid rgba(190,160,235,.3);
-      border-bottom: 1px solid rgba(190,160,235,.3);
-      color: #ddd4eb;
+      border-top: 1px solid rgba(190,158,91,.4);
+      border-bottom: 1px solid rgba(190,158,91,.4);
+      color: #827044;
       font-size: 17px;
       line-height: 2.5;
       text-align: center;
@@ -170,7 +198,7 @@
 
     .concept article {
       padding: 20px 0;
-      border-bottom: 1px solid rgba(190,160,235,.15);
+      border-bottom: 1px solid rgba(190,158,91,.2);
     }
 
     .concept h3 {
@@ -179,13 +207,13 @@
 
     .yu {
       text-align: center;
-      background: #0c1020;
+      background: linear-gradient(180deg, #fffdf8, #f8f0dc);
     }
 
     .yu-mark {
       font-size: 58px;
       letter-spacing: 12px;
-      color: #e5d6ff;
+      color: #b18d45;
       margin: 20px 0;
     }
 
@@ -194,13 +222,33 @@
       margin: auto;
     }
 
+    .eden {
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 30%, rgba(244,224,173,.3), transparent 65%),
+        #fffdf8;
+    }
+
+    .eden-mark {
+      color: #b18d45;
+      font-size: 46px;
+      letter-spacing: 5px;
+      margin: 20px 0;
+    }
+
+    .eden p {
+      max-width: 680px;
+      margin: auto;
+    }
+
     .closing {
       text-align: center;
       padding: 90px 20px;
+      background: #f8f3e7;
     }
 
     #site-footer {
-      border-top: 1px solid rgba(190,160,235,.15);
+      border-top: 1px solid rgba(190,158,91,.25);
     }
 
     @media (max-width: 760px) {
@@ -233,9 +281,13 @@
       その輝きを覆い隠すものは、<br>
       人間自身が作り上げた常識の壁かもしれない。<br><br>
       自分自身を知り、生命を感じ、他者と共鳴する。<br>
-      そして、スメラの大いなる循環の中に生きる。<br><br>
+      そして、SUMERAの大いなる循環の中に生きる。<br><br>
       ここから、人類の新たな歩みを始めよう。
     </p>
+
+    <a class="start-link" href="introduction.html">
+      はじめに～ルミナスとの共鳴～を読む
+    </a>
 
     <div class="scroll">SCROLL TO EXPLORE</div>
   </header>
@@ -259,7 +311,7 @@
   </section>
 
   <section class="dark-section" id="purpose">
-    <div class="section-label">OUR PURPOSE — 五つの目的</div>
+    <div class="section-label">OUR PURPOSE — 私たちの目的</div>
     <h2>人類の次なる歩み</h2>
 
     <div class="grid">
@@ -284,7 +336,7 @@
       <article class="item">
         <div class="number">IV — COSMIC COMMUNION</div>
         <h3>宇宙との交わり</h3>
-        <p>生命と自然、宇宙、そしてスメラとのつながりを探求する。</p>
+        <p>生命と自然、宇宙、そしてSUMERAとのつながりを探求する。</p>
       </article>
 
       <article class="item">
@@ -315,9 +367,9 @@
       </div>
 
       <p>
-        スメラとは、物理宇宙と精神世界を含む、
+        SUMERAとは、物理宇宙と精神世界を含む、
         人間が考えうるすべてを包む根源的な理である。<br><br>
-        人間もまたスメラの一部であり、
+        人間もまたSUMERAの一部であり、
         生と死もその大きな循環の中にある。
       </p>
     </div>
@@ -333,12 +385,12 @@
         共鳴する者同士が結びつくことで、
         より大きなつながりが生まれる。<br><br>
 
-        キヅナとは、存在同士の精神的な結びつきであり、
+        KIZUNAとは、存在同士の精神的な結びつきであり、
         深い理解と高次のコミュニケーション、
         そして一体性を目指す概念である。<br><br>
 
         自分自身、他者、人間以外の生命、自然、宇宙、
-        そしてスメラとのつながりを大切にする。
+        そしてSUMERAとのつながりを大切にする。
       </p>
     </div>
   </section>
@@ -350,7 +402,7 @@
 
       <p>
         Luminusとは、Luminous Communionの思想に共感し、
-        キヅナの概念を理解する人々のことである。<br><br>
+        KIZUNAの概念を理解する人々のことである。<br><br>
 
         参加に特別な資格は必要ない。
         自ら参加していると思う人は、ルミナスである。<br><br>
@@ -403,7 +455,7 @@
   </section>
 
   <section class="yu" id="yu">
-    <div class="section-label">YU — 湯</div>
+    <div class="section-label">YU</div>
     <div class="yu-mark">YU</div>
     <h2>湯で悟り、ココロのデトックス。</h2>
 
@@ -415,6 +467,21 @@
     </p>
   </section>
 
+  <section class="eden" id="eden">
+    <div class="section-label">EDEN — エデン</div>
+    <div class="eden-mark">EDEN</div>
+    <h2>天国は、ここにある。</h2>
+
+    <p>
+      EDENとは、人々が集い、共に過ごし、
+      互いに共鳴するための場である。<br><br>
+      特別な場所へ行く必要はない。<br>
+      日常の中に集い、共に時間を過ごすことからEDENは始まる。<br><br>
+      小さな集いが世界中に広がり、
+      やがて世界全体が幸福に満ちた場所となる。
+    </p>
+  </section>
+
   <section class="closing">
     <div class="section-label">A NEW BEGINNING</div>
     <h2>あなたの輝きから、始まる。</h2>
@@ -423,6 +490,9 @@
       自分自身の人生を歩もう。<br><br>
       Luminous Communion
     </p>
+    <a class="start-link" href="introduction.html">
+      はじめに～ルミナスとの共鳴～を読む
+    </a>
   </section>
 
 </main>
