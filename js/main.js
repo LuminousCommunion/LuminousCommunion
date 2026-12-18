@@ -134,3 +134,36 @@ if (footer) {
     </div>
   `;
 }
+
+
+/* =================================
+   ページ別の絵画風イラスト
+================================= */
+const pageArtwork = {
+  "index.html": ["images/home-vision.svg", "人々の内なる光を象徴する幻想的な情景"],
+  "introduction.html": ["images/home-vision.svg", "人々を優しく迎える光の情景"],
+  "about.html": ["images/home-vision.svg", "一人ひとりの内面に宿る輝き"],
+  "doctrine.html": ["images/sumera-cycle.svg", "生命と世界の大きな循環"],
+  "scripture.html": ["images/sumera-cycle.svg", "生命の循環と人間の可能性"],
+  "eden.html": ["images/eden-garden.svg", "花と緑に包まれたEDENの楽園"],
+  "luminous-life.html": ["images/eden-garden.svg", "自然と調和する豊かな暮らし"],
+  "rituals.html": ["images/home-vision.svg", "人生の節目を見守る祝福の光"],
+  "join.html": ["images/kizuna-community.svg", "人々がつながり支え合う姿"],
+  "members.html": ["images/kizuna-community.svg", "共同体の人々が結び合う姿"],
+  "contact.html": ["images/kizuna-community.svg", "人と人との対話とつながり"],
+  "support.html": ["images/kizuna-community.svg", "互いを支え合う共同体"],
+  "register.html": ["images/home-vision.svg", "新しい一歩を迎える光"]
+};
+
+const artwork = pageArtwork[currentPage];
+const heroSection = document.querySelector("main .page-hero, main .hero");
+
+if (artwork && heroSection) {
+  const figure = document.createElement("figure");
+  figure.className = "page-artwork";
+  figure.innerHTML = `
+    <img src="${artwork[0]}" alt="${artwork[1]}" loading="eager">
+    <figcaption>${artwork[1]}</figcaption>
+  `;
+  heroSection.insertAdjacentElement("afterend", figure);
+}
