@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">生命の循環SUMERA</title><desc id="desc">白と金を基調にした、古典絵画を思わせる幻想的な情景。</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8edcf"/><stop offset=".58" stop-color="#e9d8ad"/><stop offset="1" stop-color="#b9a77d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fffef1" stop-opacity="1"/><stop offset=".48" stop-color="#fff6d7" stop-opacity=".8"/><stop offset="1" stop-color="#fff6d7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="robe" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#c9b98e"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f7e6a9"/><stop offset="1" stop-color="#9b793d"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="600" cy="205" r="250" fill="url(#halo)"/>
+<path d="M0 430 Q180 330 350 420 T700 390 T1200 420 V620 H0Z" fill="#89916d" opacity=".65"/>
+<path d="M0 500 Q220 420 410 490 T820 470 T1200 500 V620 H0Z" fill="#596b50" opacity=".62"/>
+<g fill="none" stroke="#f8edcf" stroke-width="5" opacity=".65">
+ <path d="M40 0 Q150 170 70 340 M1160 0 Q1050 170 1130 340"/>
+ <path d="M0 120 Q180 210 300 80 M1200 120 Q1020 210 900 80"/>
+</g>
+
+<g fill="none" stroke="#c1a66a"><circle cx="600" cy="300" r="235" stroke-width="5"/><circle cx="600" cy="300" r="185" stroke-width="2"/><ellipse cx="600" cy="300" rx="100" ry="235" stroke-width="3" transform="rotate(55 600 300)"/><ellipse cx="600" cy="300" rx="100" ry="235" stroke-width="3" transform="rotate(-55 600 300)"/></g>
+<circle cx="600" cy="300" r="95" fill="url(#gold)" opacity=".8"/>
+<g fill="#fff9e8" stroke="#a88c55" stroke-width="4"><path d="M600 185 Q545 255 565 330 Q600 390 635 330 Q655 255 600 185Z"/><path d="M600 350 Q520 400 475 470 Q560 495 600 430 Q640 495 725 470 Q680 400 600 350Z"/></g>
+<g fill="#6d805d"><path d="M600 270 Q540 220 500 245 Q545 300 600 300 Q655 300 700 245 Q660 220 600 270Z"/></g>
+<g fill="#fff4cf"><circle cx="320" cy="180" r="8"/><circle cx="880" cy="160" r="8"/><circle cx="260" cy="390" r="6"/><circle cx="940" cy="410" r="6"/><circle cx="600" cy="70" r="7"/></g>
+<g fill="none" stroke="#f5e7bf" stroke-width="3" opacity=".8">
+ <path d="M90 555 Q600 510 1110 555"/>
+ <path d="M130 575 Q600 535 1070 575"/>
+</g>
+</svg>
