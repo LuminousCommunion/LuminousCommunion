@@ -1,19 +1,24 @@
 
 /* =================================
    LUMINOUS COMMUNION
-   Shared Navigation System
+   共通ナビゲーションシステム
 ================================= */
 
 const navigation = [
-  { name: "HOME", url: "index.html" },
+  { name: "ホーム", url: "index.html" },
   { name: "はじめに", url: "introduction.html" },
   { name: "聖典", url: "scripture.html" },
   { name: "教義", url: "doctrine.html" },
   { name: "実践と儀式", url: "rituals.html" },
-  { name: "EDEN", url: "eden.html" },
+  { name: "EDEN（エデン）", url: "eden.html" },
   { name: "ルミナスライフの実践", url: "luminous-life.html" },
   { name: "ルミナスについて", url: "about.html" },
-  { name: "活動への任意支援", url: "support.html" }
+  { name: "参加のご案内", url: "join.html" },
+  { name: "会員登録・ログイン", url: "register.html" },
+  { name: "会員専用ページ", url: "members.html" },
+  { name: "お問い合わせ・FAQ", url: "contact.html" },
+  { name: "活動への任意支援", url: "support.html" },
+  { name: "規約・ポリシー", url: "terms.html" }
 ];
 
 const currentPage =
@@ -108,7 +113,7 @@ if (header) {
 }
 
 /* =================================
-   FOOTER
+   フッター
 ================================= */
 
 const footer = document.getElementById("site-footer");
@@ -117,7 +122,14 @@ if (footer) {
   footer.innerHTML = `
     <div class="site-footer">
       <p>LUMINOUS COMMUNION</p>
-      <p>人間の輝きと、新たな生き方の地平を探求する。</p>
+      <p>人間の輝きと、次なる意識の地平を探求する。</p>
+
+      <div class="footer-links">
+        <a href="contact.html">お問い合わせ</a>
+        <a href="support.html">活動への任意支援</a>
+        <a href="terms.html">規約・ポリシー</a>
+      </div>
+
       <p>© ${new Date().getFullYear()} Luminous Communion</p>
     </div>
   `;
