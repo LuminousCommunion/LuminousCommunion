@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">音楽の礼拝</title><desc id="d">夕暮れの光の中、参加者が輪になり音楽と静かな時間を分かち合う情景</desc>
+<defs><radialGradient id="glow"><stop stop-color="#fff4cf"/><stop offset="1" stop-color="#d6bd86" stop-opacity="0"/></radialGradient><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#27344a"/><stop offset="1" stop-color="#8e806d"/></linearGradient></defs><rect width="1200" height="760" fill="url(#bg)"/><circle cx="600" cy="330" r="350" fill="url(#glow)"/>
+<path d="M0 620 Q300 540 600 620 T1200 610 V760 H0Z" fill="#455b4e"/>
+<g fill="none" stroke="#f2dfb0" stroke-width="7" opacity=".9"><path d="M250 250 Q180 180 250 120 Q320 180 250 250Z"/><path d="M940 240 Q870 170 940 110 Q1010 170 940 240Z"/><path d="M600 160 Q540 100 600 45 Q660 100 600 160Z"/></g>
+<g stroke="#594d43" stroke-width="6"><g transform="translate(340 450)"><circle cy="0" r="34" fill="#d5a27c"/><path d="M-42 42 Q0 12 42 42 L58 190 H-58Z" fill="#d7c49f"/></g><g transform="translate(510 490)"><circle cy="0" r="32" fill="#a96f51"/><path d="M-40 40 Q0 12 40 40 L54 160 H-54Z" fill="#b6c6aa"/></g><g transform="translate(690 490)"><circle cy="0" r="32" fill="#e1b78e"/><path d="M-40 40 Q0 12 40 40 L54 160 H-54Z" fill="#c8a8a0"/></g><g transform="translate(860 450)"><circle cy="0" r="34" fill="#bd8765"/><path d="M-42 42 Q0 12 42 42 L58 190 H-58Z" fill="#e3d5b6"/></g></g>
+<g fill="none" stroke="#f8e8bf" stroke-width="5" stroke-linecap="round"><path d="M420 250 q-30 -35 0 -70 q30 35 0 70"/><path d="M780 280 q-30 -35 0 -70 q30 35 0 70"/><path d="M600 250 q-30 -35 0 -70 q30 35 0 70"/></g>
+<circle cx="600" cy="575" r="48" fill="#e2c78d" opacity=".8"/><path d="M580 550 L620 575 L580 600Z" fill="#6c5a43"/></svg>
