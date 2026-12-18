@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">人々を結ぶKIZUNA</title><desc id="desc">白と金を基調にした、古典絵画を思わせる幻想的な情景。</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8edcf"/><stop offset=".58" stop-color="#e9d8ad"/><stop offset="1" stop-color="#b9a77d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fffef1" stop-opacity="1"/><stop offset=".48" stop-color="#fff6d7" stop-opacity=".8"/><stop offset="1" stop-color="#fff6d7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="robe" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#c9b98e"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f7e6a9"/><stop offset="1" stop-color="#9b793d"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="600" cy="205" r="250" fill="url(#halo)"/>
+<path d="M0 430 Q180 330 350 420 T700 390 T1200 420 V620 H0Z" fill="#89916d" opacity=".65"/>
+<path d="M0 500 Q220 420 410 490 T820 470 T1200 500 V620 H0Z" fill="#596b50" opacity=".62"/>
+<g fill="none" stroke="#f8edcf" stroke-width="5" opacity=".65">
+ <path d="M40 0 Q150 170 70 340 M1160 0 Q1050 170 1130 340"/>
+ <path d="M0 120 Q180 210 300 80 M1200 120 Q1020 210 900 80"/>
+</g>
+
+<g fill="none" stroke="#b18e50" stroke-width="5"><circle cx="600" cy="300" r="210"/><circle cx="600" cy="300" r="175"/></g>
+<g stroke="#9c8052" stroke-width="4">
+ <path d="M270 470 Q250 320 340 260 Q420 235 450 350 L460 510Z" fill="#f7f0df"/>
+ <path d="M440 500 Q420 300 510 250 Q590 220 620 350 L630 520Z" fill="#e6d6b3"/>
+ <path d="M600 520 Q610 320 690 260 Q770 240 790 370 L790 520Z" fill="#f8f2e4"/>
+ <path d="M760 500 Q770 330 850 275 Q930 260 950 390 L940 520Z" fill="#e2d0a7"/>
+</g>
+<g fill="#e8c7a6"><circle cx="355" cy="245" r="34"/><circle cx="530" cy="225" r="34"/><circle cx="715" cy="235" r="34"/><circle cx="870" cy="250" r="34"/></g>
+<g fill="none" stroke="#a57e48" stroke-width="10" stroke-linecap="round"><path d="M420 365 Q480 420 535 365 M585 365 Q650 420 700 365 M770 375 Q820 425 865 375"/></g>
+<g fill="#fff8e8"><path d="M350 90 Q600 -10 850 90" stroke="#b79b60" stroke-width="3" fill="none"/><circle cx="600" cy="95" r="22"/></g>
+<g fill="none" stroke="#f5e7bf" stroke-width="3" opacity=".8">
+ <path d="M90 555 Q600 510 1110 555"/>
+ <path d="M130 575 Q600 535 1070 575"/>
+</g>
+</svg>
