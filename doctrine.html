@@ -4,410 +4,253 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luminous Communionの教義。人間の輝き、SATORI、KIZUNA、SUMERA、YU、EDENを通じて、新たな生き方を探求します。">
-  <meta name="theme-color" content="#ffffff">
-  <title>教義｜Luminous Communion</title>
+  <meta name="description" content="Luminous Communionの教義。人間の輝き、SATORI、KIZUNA、SUMERA、YU、EDENを通じて、人間と世界のあり方を探求します。">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>教義 | Luminous Communion</title>
   <link rel="stylesheet" href="css/style.css">
-
   <style>
     .doctrine-page {
-      max-width: 1000px;
-      margin: auto;
-      padding: 50px 22px 90px;
-      color: #48443c;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 22px 80px;
+      color: #403a30;
       line-height: 2;
     }
-
-    .doctrine-hero {
+    .doctrine-page .page-heading {
       text-align: center;
-      padding: 65px 15px 50px;
-      border-bottom: 1px solid #d9c18b;
-      margin-bottom: 50px;
+      margin-bottom: 48px;
     }
-
-    .doctrine-hero span {
-      color: #aa8b4b;
-      letter-spacing: .25em;
-      font-size: .85rem;
+    .doctrine-page .page-heading h1 {
+      color: #a88745;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: .12em;
+      margin-bottom: 12px;
     }
-
-    .doctrine-hero h1 {
-      color: #a88948;
-      font-size: clamp(2rem, 6vw, 3rem);
-      font-weight: 400;
-      letter-spacing: .15em;
-      margin: 15px 0;
+    .doctrine-page .page-heading p {
+      color: #8a795b;
     }
-
-    .doctrine-hero p {
-      color: #777064;
+    .doctrine-page section {
+      margin: 0 0 34px;
+      padding: 28px;
+      background: #fffdf8;
+      border: 1px solid #e8dfca;
+      border-radius: 12px;
     }
-
-    .doctrine-intro {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 55px;
+    .doctrine-page h2 {
+      color: #9b793b;
+      font-size: 1.35rem;
+      border-bottom: 1px solid #e8dfca;
+      padding-bottom: 10px;
+      margin: 0 0 18px;
     }
-
-    .doctrine-section {
-      margin-bottom: 60px;
-      scroll-margin-top: 90px;
+    .doctrine-page h3 {
+      color: #78613a;
+      font-size: 1.05rem;
+      margin: 22px 0 8px;
     }
-
-    .doctrine-section h2 {
-      color: #a88948;
-      font-size: 1.5rem;
-      font-weight: 400;
-      border-bottom: 1px solid #e3d6b9;
-      padding-bottom: 12px;
-      margin-bottom: 22px;
+    .doctrine-page p {
+      margin: 0 0 14px;
     }
-
-    .doctrine-section h3 {
-      color: #927844;
+    .doctrine-page p:last-child {
+      margin-bottom: 0;
+    }
+    .doctrine-page .lead {
       font-size: 1.08rem;
-      margin: 28px 0 8px;
+      color: #6f5b37;
     }
-
-    .doctrine-section p {
-      margin-bottom: 17px;
-    }
-
-    .doctrine-highlight {
-      background: #fbf9f4;
-      border: 1px solid #e6dcc5;
-      border-left: 4px solid #c5a86b;
-      border-radius: 6px;
-      padding: 22px 25px;
-      margin: 25px 0;
-      color: #746344;
-    }
-
-    .doctrine-list {
-      background: #fbf9f4;
-      border-radius: 10px;
-      padding: 20px 25px 20px 45px;
-    }
-
-    .doctrine-list li {
-      margin: 7px 0;
-    }
-
-    .doctrine-ending {
+    .doctrine-page .principle {
       text-align: center;
-      border-top: 1px solid #d9c18b;
-      padding: 45px 15px 10px;
-      color: #a88948;
+      font-size: 1.18rem;
+      color: #98763b;
+      padding: 20px 12px;
+      border-top: 1px solid #e8dfca;
+      border-bottom: 1px solid #e8dfca;
+      margin: 22px 0;
     }
-
     @media (max-width: 600px) {
       .doctrine-page {
-        padding: 30px 17px 65px;
+        padding: 32px 15px 60px;
       }
-
-      .doctrine-hero {
-        padding: 45px 10px 35px;
-      }
-
-      .doctrine-section {
-        margin-bottom: 45px;
-      }
-
-      .doctrine-section h2 {
-        font-size: 1.3rem;
+      .doctrine-page section {
+        padding: 21px 18px;
       }
     }
   </style>
 </head>
-
 <body>
+  <header id="site-header"></header>
 
-<header id="site-header"></header>
-
-<main class="doctrine-page">
-
-  <section class="doctrine-hero">
-    <span>LUMINOUS COMMUNION</span>
-    <h1>教義</h1>
-    <p>私たちが大切にする思想と、その実践の指針</p>
-  </section>
-
-  <div class="doctrine-intro">
-    <p>
-      Luminous Communionは、人間の輝きを大切にし、
-      自分自身、他者、自然、そして世界とのつながりを
-      見つめ直す精神的共同体です。
-    </p>
-    <p>
-      ここでは、私たちが大切にする基本的な思想と、
-      日々の生き方における指針を紹介します。
-    </p>
-  </div>
-
-  <section class="doctrine-section" id="human">
-    <h2>第一の教義　人間の輝き</h2>
-
-    <h3>一人ひとりの可能性</h3>
-    <p>
-      人間は、それぞれ異なる個性と可能性を持つ存在です。
-      誰かと同じである必要はなく、
-      他者との比較によって自分の価値を決める必要もありません。
-    </p>
-
-    <h3>自分自身を受け入れる</h3>
-    <p>
-      自分の存在を認め、自分らしさを大切にすること。
-      自分の可能性を見つめ、より良い生き方を探していくこと。
-      それが人間の輝きを育てる第一歩です。
-    </p>
-
-    <h3>他者の輝きを尊重する</h3>
-    <p>
-      他者にも自分と同じように個性や可能性があります。
-      自分の価値観を一方的に押しつけず、
-      互いの違いを認め合うことを大切にします。
-    </p>
-  </section>
-
-  <section class="doctrine-section" id="common-sense">
-    <h2>第二の教義　常識の壁からの解放</h2>
-
-    <h3>人間が作り上げた常識</h3>
-    <p>
-      社会通念、固定観念、既成の価値観など、
-      人間が作り上げた枠組みは、社会を支える一方で、
-      ときに人間の可能性を覆い隠すことがあります。
-    </p>
-
-    <h3>考え直す自由</h3>
-    <p>
-      当たり前とされていることを、そのまま受け入れるのではなく、
-      本当に必要なのか、自分や他者にとって望ましいものなのかを
-      自分自身で考えることを大切にします。
-    </p>
-
-    <div class="doctrine-highlight">
-      人間の輝きを妨げるものは、
-      人間自身が作り上げた常識の壁。
+  <main class="doctrine-page">
+    <div class="page-heading">
+      <h1>教義</h1>
+      <p>人間の輝きと、生命と、世界のあり方</p>
     </div>
 
-    <h3>すべてを否定するのではない</h3>
-    <p>
-      常識や規則を一律に否定するものではありません。
-      人々の安全や尊厳を守るものは大切にしながら、
-      不必要な制約や思い込みから自由になることを目指します。
-    </p>
-  </section>
+    <section>
+      <h2>私たちの基本理念</h2>
+      <p class="lead">
+        Luminous Communionは、一人ひとりの人間が本来持っている輝きと可能性を尊重し、
+        人間と人間、人間と自然、そして生命と宇宙とのつながりを探求する共同体です。
+      </p>
+      <p>
+        私たちは、人間が自らの可能性を知り、互いを認め合い、
+        日々の暮らしの中で生命の豊かさを実感できる世界を目指します。
+      </p>
+    </section>
 
-  <section class="doctrine-section" id="satori">
-    <h2>第三の教義　SATORI（サトリ）</h2>
+    <section>
+      <h2>人間の輝き</h2>
+      <p>
+        すべての人間には、それぞれ異なる個性、感性、能力、可能性があります。
+        人間の価値は、他者との比較や、社会的な評価だけで決まるものではありません。
+      </p>
+      <p class="principle">
+        人間の輝きを妨げるものは、人間自身が作り上げた常識の壁。
+      </p>
+      <p>
+        社会通念や固定観念、既成の価値観が、ときに人間の可能性を覆い隠すことがあります。
+        私たちは、必要のない制約を見直し、一人ひとりが自分らしく生きられる可能性を大切にします。
+      </p>
+      <p>
+        ただし、他者の尊厳や安全、自由を損なうことまで肯定するものではありません。
+        自由と尊重がともに成り立つことを大切にします。
+      </p>
+    </section>
 
-    <h3>気づきと理解</h3>
-    <p>
-      SATORIは、自分自身や他者、世界について深く理解し、
-      受け入れていくことを大切にする思想です。
-    </p>
+    <section>
+      <h2>SATORI（サトリ）</h2>
+      <p>
+        SATORIは、自分自身、他者、そして世界への理解と受容を深めていくことです。
+      </p>
+      <p>
+        自分の内面に目を向け、これまで気づかなかった感情や可能性を認識すること。
+        他者の存在を理解し、世界の成り立ちや原理について考えること。
+        それらを通じて、生命の大きなつながりに目覚めていくことを意味します。
+      </p>
+      <p>
+        SATORIは、誰かから与えられる答えだけを受け入れることではありません。
+        自ら考え、感じ、理解を深めていく実践です。
+      </p>
+    </section>
 
-    <h3>自分自身の解放</h3>
-    <p>
-      自分の内側にある思いや感覚に気づき、
-      抑え込んできたものを見つめ直します。
-      自分自身を理解し、必要に応じて他者と分かち合うことを
-      大切にします。
-    </p>
+    <section>
+      <h2>KIZUNA（キズナ）</h2>
+      <p>
+        KIZUNAは、人と人とのつながりを大切にする考え方です。
+      </p>
+      <p>
+        喜びを分かち合い、苦しみのときには支え合い、
+        互いの個性や違いを認めながら、ともに生きていくこと。
+        人と人との関係を通じて生まれる温かさと信頼を大切にします。
+      </p>
+      <p>
+        つながりは、相手を支配したり、考え方を強制したりするものではありません。
+        一人ひとりの自由と尊厳を認めることが、KIZUNAの基礎です。
+      </p>
+    </section>
 
-    <h3>世界とのつながり</h3>
-    <p>
-      自分だけを切り離された存在として捉えるのではなく、
-      SUMERAの大きな循環の一部として自分を見つめます。
-    </p>
-  </section>
+    <section>
+      <h2>SUMERA（スメラ）</h2>
+      <p>
+        Luminous Communionでは、SUMERAを生命と宇宙を包み込む大きな循環として捉えます。
+      </p>
+      <p>
+        人間は自然や宇宙から切り離された存在ではなく、
+        大きな生命のつながりの中に存在しています。
+      </p>
+      <p>
+        生きることは、その循環の一部として存在すること。
+        そして死によって個人としての形が終わるとき、
+        人間はSUMERAの循環へ還っていくと考えます。
+      </p>
+    </section>
 
-  <section class="doctrine-section" id="kizuna">
-    <h2>第四の教義　KIZUNA（キズナ）</h2>
+    <section>
+      <h2>人間本来の姿と至福</h2>
+      <p>
+        Luminous Communionでは、人間本来の姿で過ごすこと自体を、
+        この世における最高の芸術の一つとして捉えます。
+      </p>
+      <p>
+        自然な姿、生命の輝き、自由な感性をありのままに表現すること。
+        それは単なる外見や習慣の問題ではなく、
+        人間が本来持ちうる至福を体現することにつながると考えます。
+      </p>
+      <p>
+        私たちは、世俗の世界に身を置きながらも、
+        日々の暮らしの中で人間本来の至福を実践することによって、
+        あたかも天国のような世界に溶け込む体験ができると考えます。
+      </p>
+      <p>
+        それは遠いどこかにある天国を待つのではなく、
+        今ここにある人生の中に、豊かで自由な世界を創り出していくことです。
+      </p>
+      <p>
+        この価値観はYUだけに限定されるものではなく、
+        Luminous Communion全体の美学と共同体の価値観に関わるものです。
+      </p>
+    </section>
 
-    <h3>人と人とのつながり</h3>
-    <p>
-      KIZUNAは、人間同士のつながりを大切にする思想です。
-      互いの存在を認め、違いを尊重しながら関係を育てます。
-    </p>
+    <section>
+      <h2>YU（ユ）</h2>
+      <p>
+        YUは、日本の伝統的なナチュリズムを基盤とした実践です。
+        自然な姿で過ごし、心身を解放することを通じて、
+        自分自身や他者とのつながりを深めていきます。
+      </p>
+      <p>
+        参加する人それぞれの意思や価値観を尊重し、
+        誰かに参加や特定の姿を強制することはありません。
+      </p>
+    </section>
 
-    <h3>支え合いと分かち合い</h3>
-    <p>
-      喜びを共に喜び、悲しみに寄り添い、
-      困難なときには互いに支え合います。
-    </p>
+    <section>
+      <h2>EDEN（エデン）</h2>
+      <p>
+        EDENは、人々が集い、共存し、互いに響き合う場所であり、体験です。
+      </p>
+      <p>
+        人々が互いを尊重し、それぞれの個性を持ち寄りながら、
+        ともに心地よい世界を創り出していくこと。
+        そのような時間や空間を、私たちはEDENと呼びます。
+      </p>
+      <p class="principle">つまり、天国はここにあるのです。</p>
+      <p>
+        EDENはオンラインでも現実の場でも育まれます。
+        特別な場所に限らず、人々が安心して集い、交流し、
+        ともに過ごすことのできる場から始まります。
+      </p>
+    </section>
 
-    <h3>尊重される関係</h3>
-    <p>
-      つながりは、強制や支配によって生まれるものではありません。
-      一人ひとりの意思と尊厳を尊重することを基本とします。
-    </p>
-  </section>
+    <section>
+      <h2>人生と日々の営み</h2>
+      <p>
+        Luminous Communionの考え方は、礼拝や特別な儀式の時間だけに限られません。
+        誕生、成長、学び、仕事、家族や人間関係、老い、死など、
+        人生のさまざまな場面に関わるものです。
+      </p>
+      <p>
+        日々の暮らしを大切にし、実際に生きる力を身につけ、
+        人間らしい豊かな生活を築いていくことも、私たちの実践の一部です。
+      </p>
+    </section>
 
-  <section class="doctrine-section" id="sumera">
-    <h2>第五の教義　SUMERA（スメラ）</h2>
+    <section>
+      <h2>自由と尊重</h2>
+      <p>
+        信仰、儀式、共同体活動への参加は、一人ひとりの自由意思に基づきます。
+        参加しないことや、途中で参加をやめることによって、
+        不利益や不当な扱いを受けることはありません。
+      </p>
+      <p>
+        他者の身体、人格、財産、プライバシーを尊重し、
+        明確な同意と安全を大切にします。
+        共同体の理念は、誰かの自由を奪うためのものではありません。
+      </p>
+    </section>
+  </main>
 
-    <h3>生命の循環</h3>
-    <p>
-      Luminous Communionでは、SUMERAを生命と世界を包む
-      大きな循環として捉えます。
-      人間もまた、その循環の一部です。
-    </p>
-
-    <h3>生と死</h3>
-    <p>
-      生きることは、世界の循環の中に存在することです。
-      死によって個人としての形は終わり、
-      人間はSUMERAの循環へと還っていくと考えます。
-    </p>
-
-    <h3>生命を大切にする</h3>
-    <p>
-      自分自身の生命だけでなく、
-      周囲の自然や他の生命とのつながりにも目を向け、
-      今を大切に生きることを重視します。
-    </p>
-  </section>
-
-  <section class="doctrine-section" id="yu">
-    <h2>第六の教義　YU（ユ）</h2>
-
-    <h3>自然な姿と解放</h3>
-    <p>
-      YUは、日本の伝統的なナチュリズムを基盤とした実践です。
-      自然な姿で過ごし、心身を解放することを通じて、
-      自分自身や他者とのつながりを深めていきます。
-    </p>
-
-    <h3>個人の意思を尊重する</h3>
-    <p>
-      自然な姿で過ごすことへの感じ方や考え方は人それぞれです。
-      参加するかどうかは本人の自由意思によるものであり、
-      他者への強制は行いません。
-    </p>
-
-    <h3>安心できる環境</h3>
-    <p>
-      互いの同意、プライバシー、安全、尊厳を大切にし、
-      誰もが安心して過ごせる環境を目指します。
-    </p>
-  </section>
-
-  <section class="doctrine-section" id="eden">
-    <h2>第七の教義　EDEN（エデン）</h2>
-
-    <h3>共に過ごす場所</h3>
-    <p>
-      EDENは、人々が集い、共に過ごし、
-      互いの存在を感じ合う場所であり、経験です。
-    </p>
-
-    <h3>共に創り上げる世界</h3>
-    <p>
-      EDENは誰かが一方的に与えるものではありません。
-      集う人々が互いを尊重し、
-      共に過ごすことで創り上げていくものです。
-    </p>
-
-    <h3>日常の中のEDEN</h3>
-    <p>
-      オンラインでの交流も、身近な集まりも、
-      人々が安心してつながる場になり得ます。
-      大切なのは場所の形ではなく、そこにある人々のつながりです。
-    </p>
-
-    <div class="doctrine-highlight">
-      つまり、天国はここにあるのです。
-    </div>
-  </section>
-
-  <section class="doctrine-section" id="practice">
-    <h2>第八の教義　ルミナスライフの実践</h2>
-
-    <h3>生きるための知識と技術</h3>
-    <p>
-      精神的な理解だけでなく、日常生活を支える知識や技術を
-      身につけることも大切にします。
-    </p>
-
-    <ul class="doctrine-list">
-      <li>衛生と健康的な生活習慣</li>
-      <li>応急処置と安全への備え</li>
-      <li>料理、裁縫、大工仕事</li>
-      <li>整理整頓、清掃、食器洗浄、洗濯</li>
-      <li>防災と火の安全な扱い方</li>
-      <li>金融、保険、簿記、法律</li>
-      <li>読書、教育、道徳</li>
-      <li>人間関係と自立した生活</li>
-    </ul>
-
-    <h3>学び続ける姿勢</h3>
-    <p>
-      知識や技術を学び、実際の生活に活かし、
-      経験を通じてより良い方法を探していくことを大切にします。
-    </p>
-  </section>
-
-  <section class="doctrine-section" id="community">
-    <h2>第九の教義　共同体のあり方</h2>
-
-    <h3>互いを尊重する</h3>
-    <p>
-      共同体に集う人々は、それぞれ異なる考え方や生き方を持っています。
-      互いの違いを認め、尊重することを基本とします。
-    </p>
-
-    <h3>自由意思による参加</h3>
-    <p>
-      活動への参加や交流は、本人の意思を大切にします。
-      支援の有無によって人の価値や共同体での尊厳が
-      変わることはありません。
-    </p>
-
-    <h3>安全と責任</h3>
-    <p>
-      自由な交流を大切にすると同時に、
-      他者の安全、プライバシー、権利を尊重します。
-      問題が生じた場合には、適切な窓口や専門機関につなぐことを
-      大切にします。
-    </p>
-  </section>
-
-  <section class="doctrine-section" id="future">
-    <h2>第十の教義　人類の新たな生き方</h2>
-
-    <h3>可能性を広げる</h3>
-    <p>
-      人間が自らの可能性を見つめ直し、
-      自分らしい生き方を選べる未来を目指します。
-    </p>
-
-    <h3>共に未来を築く</h3>
-    <p>
-      競争だけではなく、協力と支え合いを大切にし、
-      次の世代へ知識や経験を伝えていきます。
-    </p>
-
-    <h3>一人ひとりの輝きから</h3>
-    <p>
-      社会を変えることは、一人ひとりの小さな気づきや実践から
-      始まると考えます。
-      自分を大切にし、他者を尊重し、
-      共により良い未来を築いていきます。
-    </p>
-  </section>
-
-  <div class="doctrine-ending">
-    <p>それぞれの輝きが、つながり、未来を照らす。</p>
-    <p><strong>LUMINOUS COMMUNION</strong></p>
-  </div>
-
-</main>
-
-<footer id="site-footer"></footer>
-
-<script src="js/main.js" defer></script>
-
+  <footer id="site-footer"></footer>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
