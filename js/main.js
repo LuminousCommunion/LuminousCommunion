@@ -151,6 +151,7 @@ const pageArtwork = {
   "luminous-life.html": ["images/village-community.svg", "自然と調和し助け合う村の暮らし"],
   "rituals.html": ["images/music-worship.svg", "音楽を囲み心を通わせるオンライン礼拝"],
   "community-ethics.html": ["images/communal-spring.svg", "自然な身体観と互いの尊厳を大切にする情景"],
+  "discord-guide.html": ["images/kizuna-community.svg", "安心できるオンラインのつながりと対話"],
   "join.html": ["images/kizuna-community.svg", "人々がつながり支え合う姿"],
   "members.html": ["images/kizuna-community.svg", "共同体の人々が結び合う姿"],
   "contact.html": ["images/kizuna-community.svg", "人と人との対話とつながり"],
