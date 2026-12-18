@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">EDENの村</title><desc id="d">丘と小川に囲まれた村で、人々が庭仕事や会話を楽しむ牧歌的な風景</desc>
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#dce8e4"/><stop offset="1" stop-color="#f6dfb4"/></linearGradient></defs><rect width="1200" height="760" fill="url(#s)"/><circle cx="930" cy="130" r="72" fill="#fff1ca"/>
+<path d="M0 430 Q250 260 480 430 T950 390 T1200 410 V760 H0Z" fill="#8da47b"/><path d="M0 535 Q300 430 600 535 T1200 510 V760 H0Z" fill="#667f63"/>
+<g stroke="#826d53" stroke-width="7"><g fill="#ead8b2"><path d="M100 400 L220 285 L340 400 V565 H100Z"/><path d="M340 430 L470 315 L600 430 V585 H340Z"/><path d="M760 410 L880 300 L1000 410 V565 H760Z"/></g><g fill="#a56f54"><path d="M80 405 L220 260 L360 405Z"/><path d="M320 435 L470 285 L620 435Z"/><path d="M740 415 L880 270 L1020 415Z"/></g></g>
+<g fill="#9b7754"><rect x="155" y="450" width="45" height="75"/><rect x="405" y="475" width="48" height="75"/><rect x="825" y="450" width="48" height="75"/></g>
+<path d="M0 660 Q260 570 470 660 T900 640 T1200 650" fill="none" stroke="#c7d9d1" stroke-width="38"/>
+<g stroke="#655746" stroke-width="5"><g transform="translate(570 455)"><circle cy="0" r="27" fill="#d5a27c"/><path d="M-30 32 L-42 125 H42 L30 32Z" fill="#e8d7b7"/></g><g transform="translate(660 470)"><circle cy="0" r="26" fill="#a96e50"/><path d="M-30 30 L-40 120 H40 L30 30Z" fill="#b8c7a0"/></g><g transform="translate(730 495)"><circle cy="0" r="22" fill="#e0b58d"/><path d="M-25 27 L-34 100 H34 L25 27Z" fill="#c6a2a0"/></g></g>
+<g fill="#f5e6c1"><circle cx="70" cy="600" r="10"/><circle cx="1120" cy="590" r="12"/><circle cx="1070" cy="625" r="8"/></g></svg>
