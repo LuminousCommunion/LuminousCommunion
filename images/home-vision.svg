@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">光に包まれる人々</title><desc id="desc">白と金を基調にした、古典絵画を思わせる幻想的な情景。</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8edcf"/><stop offset=".58" stop-color="#e9d8ad"/><stop offset="1" stop-color="#b9a77d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fffef1" stop-opacity="1"/><stop offset=".48" stop-color="#fff6d7" stop-opacity=".8"/><stop offset="1" stop-color="#fff6d7" stop-opacity="0"/></radialGradient>
+ <linearGradient id="robe" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#c9b98e"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f7e6a9"/><stop offset="1" stop-color="#9b793d"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1200" height="620" fill="url(#sky)"/>
+<circle cx="600" cy="205" r="250" fill="url(#halo)"/>
+<path d="M0 430 Q180 330 350 420 T700 390 T1200 420 V620 H0Z" fill="#89916d" opacity=".65"/>
+<path d="M0 500 Q220 420 410 490 T820 470 T1200 500 V620 H0Z" fill="#596b50" opacity=".62"/>
+<g fill="none" stroke="#f8edcf" stroke-width="5" opacity=".65">
+ <path d="M40 0 Q150 170 70 340 M1160 0 Q1050 170 1130 340"/>
+ <path d="M0 120 Q180 210 300 80 M1200 120 Q1020 210 900 80"/>
+</g>
+
+<g opacity=".9"><path d="M470 120 Q600 -10 730 120 Q690 200 600 220 Q510 200 470 120Z" fill="#fff9e8" stroke="#b79b60" stroke-width="4"/>
+<path d="M510 132 Q600 65 690 132 M520 155 Q600 95 680 155" fill="none" stroke="#c5a96d" stroke-width="3"/></g>
+<g transform="translate(0 20)">
+ <ellipse cx="600" cy="405" rx="250" ry="90" fill="#d9c89f" opacity=".55"/>
+ <path d="M490 330 Q470 210 535 175 Q600 150 635 230 Q665 310 640 430 L490 430Z" fill="url(#robe)" stroke="#aa925e" stroke-width="4"/>
+ <circle cx="565" cy="160" r="34" fill="#e8c9a7"/><path d="M530 158 Q535 105 580 122 Q605 145 590 170 Q565 145 530 158" fill="#8a6548"/>
+ <path d="M500 210 Q430 160 390 205 Q440 230 500 270 M625 215 Q710 150 760 205 Q690 235 635 275" fill="#fffaf0" stroke="#bda36a" stroke-width="4"/>
+ <path d="M515 250 Q455 285 450 365 M620 250 Q680 285 690 365" fill="none" stroke="#b79b60" stroke-width="7"/>
+ <g fill="#fff7e4" stroke="#a88b52" stroke-width="3"><path d="M300 420 Q280 340 330 310 Q380 290 405 360 L420 455Z"/><path d="M790 420 Q780 335 830 305 Q880 300 900 370 L905 455Z"/></g>
+ <g fill="#e7c7a5"><circle cx="350" cy="300" r="27"/><circle cx="850" cy="295" r="27"/></g>
+ <path d="M300 340 Q350 265 400 340 M800 340 Q850 260 900 340" fill="none" stroke="#896746" stroke-width="12"/>
+</g>
+<g fill="#fff4cf" opacity=".9"><circle cx="190" cy="180" r="8"/><circle cx="980" cy="160" r="7"/><circle cx="880" cy="250" r="5"/><circle cx="270" cy="260" r="6"/></g>
+<g fill="none" stroke="#f5e7bf" stroke-width="3" opacity=".8">
+ <path d="M90 555 Q600 510 1110 555"/>
+ <path d="M130 575 Q600 535 1070 575"/>
+</g>
+</svg>
