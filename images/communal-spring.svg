@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">自然の泉と人々</title><desc id="d">森に囲まれた温かな泉のほとりで、大人たちが衣服を着たまま穏やかに語らう古典的な牧歌風景</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8dcbf"/><stop offset="1" stop-color="#c7d4bd"/></linearGradient><radialGradient id="water"><stop stop-color="#d8e4d9"/><stop offset="1" stop-color="#8faeaa"/></radialGradient></defs>
+<rect width="1200" height="760" fill="url(#sky)"/><path d="M0 400 Q180 170 400 390 T820 360 T1200 390 V760 H0Z" fill="#708b6b"/>
+<g fill="#496d57"><circle cx="140" cy="280" r="120"/><circle cx="290" cy="260" r="95"/><circle cx="1000" cy="270" r="130"/><circle cx="1130" cy="330" r="95"/></g>
+<ellipse cx="600" cy="610" rx="390" ry="120" fill="url(#water)" stroke="#e5d6b3" stroke-width="12"/>
+<g fill="none" stroke="#f4e8cb" stroke-width="5" opacity=".9"><path d="M340 610 Q600 560 860 610"/><path d="M400 650 Q600 620 800 650"/></g>
+<g stroke="#625546" stroke-width="6"><g transform="translate(390 420)"><circle cy="0" r="32" fill="#d6a47d"/><path d="M-40 40 Q0 10 40 40 L54 170 H-54Z" fill="#e5d6b8"/></g><g transform="translate(520 440)"><circle cy="0" r="30" fill="#a96f52"/><path d="M-38 38 Q0 10 38 38 L50 155 H-50Z" fill="#b7c69e"/></g><g transform="translate(710 440)"><circle cy="0" r="30" fill="#e1b58d"/><path d="M-38 38 Q0 10 38 38 L50 155 H-50Z" fill="#c7a59b"/></g><g transform="translate(835 420)"><circle cy="0" r="32" fill="#bd8664"/><path d="M-40 40 Q0 10 40 40 L54 170 H-54Z" fill="#e8dfc7"/></g></g>
+<g fill="#f4e6c2"><circle cx="210" cy="555" r="11"/><circle cx="250" cy="590" r="8"/><circle cx="980" cy="550" r="10"/></g>
+<path d="M0 710 Q300 680 600 710 T1200 700" fill="none" stroke="#e9d8b3" stroke-width="6"/></svg>
