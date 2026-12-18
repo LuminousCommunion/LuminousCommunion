@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">EDENの大家族</title><desc id="d">花咲く庭園で世代の異なる家族が食卓を囲む、古典絵画風の穏やかな情景</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7e9c8"/><stop offset="1" stop-color="#e6d6b0"/></linearGradient><linearGradient id="field" x2="0" y2="1"><stop stop-color="#a8b98a"/><stop offset="1" stop-color="#617d61"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#sky)"/><circle cx="950" cy="145" r="82" fill="#fff3cf" opacity=".85"/>
+<path d="M0 420 Q180 300 370 410 T760 390 T1200 400 V760 H0Z" fill="url(#field)"/>
+<g fill="#6c8461"><path d="M30 430 Q40 190 170 190 Q290 210 270 440Z"/><path d="M920 420 Q930 160 1080 175 Q1190 205 1180 430Z"/></g>
+<g fill="#d9c38f" stroke="#9b8056" stroke-width="5"><path d="M300 440 Q600 360 900 440 L960 545 Q600 590 240 545Z"/><path d="M380 545 L365 680 M820 545 L845 680" fill="none"/></g>
+<g stroke="#695b4a" stroke-width="5" stroke-linecap="round">
+<g transform="translate(390 310)"><circle cy="0" r="36" fill="#d9a77e"/><path d="M-40 45 Q0 15 40 45 L55 160 H-55Z" fill="#f0e2c6"/></g>
+<g transform="translate(520 295)"><circle cy="0" r="38" fill="#b97855"/><path d="M-44 45 Q0 15 44 45 L62 175 H-62Z" fill="#b9c8a0"/></g>
+<g transform="translate(660 290)"><circle cy="0" r="38" fill="#e3b98f"/><path d="M-44 45 Q0 15 44 45 L62 175 H-62Z" fill="#d6b6a0"/></g>
+<g transform="translate(790 315)"><circle cy="0" r="35" fill="#c58b68"/><path d="M-40 42 Q0 15 40 42 L55 155 H-55Z" fill="#eee0bd"/></g>
+<g transform="translate(590 420)"><circle cy="0" r="29" fill="#d7a77d"/><path d="M-32 35 Q0 10 32 35 L45 115 H-45Z" fill="#d8c47f"/></g>
+<g transform="translate(705 420)"><circle cy="0" r="27" fill="#a96f50"/><path d="M-30 33 Q0 10 30 33 L42 110 H-42Z" fill="#a8b9c4"/></g></g>
+<g fill="#f8e9c5"><circle cx="200" cy="560" r="8"/><circle cx="230" cy="590" r="7"/><circle cx="1030" cy="550" r="9"/><circle cx="1080" cy="590" r="7"/></g>
+<path d="M0 680 Q300 630 600 685 T1200 670" fill="none" stroke="#e8d8ae" stroke-width="5" opacity=".7"/>
+</svg>
