@@ -7,11 +7,13 @@
 const navigation = [
   { name: "HOME", url: "index.html" },
   { name: "はじめに", url: "introduction.html" },
-  { name: "SCRIPTURE", url: "scripture.html" },
-  { name: "DOCTRINE", url: "doctrine.html" },
-  { name: "RITUALS", url: "rituals.html" },
-  { name: "ABOUT", url: "about.html" },
-  { name: "SUPPORT", url: "support.html" }
+  { name: "聖典", url: "scripture.html" },
+  { name: "教義", url: "doctrine.html" },
+  { name: "実践と儀式", url: "rituals.html" },
+  { name: "EDEN", url: "eden.html" },
+  { name: "ルミナスライフの実践", url: "luminous-life.html" },
+  { name: "ルミナスについて", url: "about.html" },
+  { name: "活動への任意支援", url: "support.html" }
 ];
 
 const currentPage =
@@ -31,7 +33,7 @@ if (header) {
         <button
           class="menu-toggle"
           type="button"
-          aria-label="Open navigation menu"
+          aria-label="メニューを開く"
           aria-expanded="false"
           aria-controls="main-navigation"
         >
@@ -59,7 +61,7 @@ if (header) {
   function closeMenu() {
     nav.classList.remove("is-open");
     menuButton.setAttribute("aria-expanded", "false");
-    menuButton.setAttribute("aria-label", "Open navigation menu");
+    menuButton.setAttribute("aria-label", "メニューを開く");
     menuButton.textContent = "☰";
   }
 
@@ -69,7 +71,7 @@ if (header) {
     menuButton.setAttribute("aria-expanded", String(isOpen));
     menuButton.setAttribute(
       "aria-label",
-      isOpen ? "Close navigation menu" : "Open navigation menu"
+      isOpen ? "メニューを閉じる" : "メニューを開く"
     );
 
     menuButton.textContent = isOpen ? "✕" : "☰";
@@ -105,7 +107,9 @@ if (header) {
   });
 }
 
-/* FOOTER */
+/* =================================
+   FOOTER
+================================= */
 
 const footer = document.getElementById("site-footer");
 
@@ -113,7 +117,7 @@ if (footer) {
   footer.innerHTML = `
     <div class="site-footer">
       <p>LUMINOUS COMMUNION</p>
-      <p>Exploring the next horizon of human consciousness.</p>
+      <p>人間の輝きと、新たな生き方の地平を探求する。</p>
       <p>© ${new Date().getFullYear()} Luminous Communion</p>
     </div>
   `;
