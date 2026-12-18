@@ -1,620 +1,201 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luminous Communionの聖典。人間の輝き、SATORI、KIZUNA、SUMERA、YU、EDEN、そして人類の新たな生き方について。">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>聖典｜Luminous Communion</title>
-
+  <meta name="description" content="Luminous Communionの聖典。人間の輝き、SATORI、KIZUNA、SUMERAの思想と生き方を記します。">
+  <meta name="theme-color" content="#fffdf8">
+  <title>聖典 | Luminous Communion</title>
   <link rel="stylesheet" href="css/style.css">
-
-  <style>
-    .scripture-page {
-      max-width: 1000px;
-      margin: 0 auto;
-      padding: 50px 22px 90px;
-      color: #45413a;
-      line-height: 2;
-    }
-
-    .scripture-hero {
-      text-align: center;
-      padding: 65px 20px 55px;
-      margin-bottom: 45px;
-      border-bottom: 1px solid #d9c18b;
-    }
-
-    .scripture-hero .eyebrow {
-      color: #aa8b4b;
-      letter-spacing: 0.25em;
-      font-size: 0.85rem;
-    }
-
-    .scripture-hero h1 {
-      color: #a88948;
-      font-size: clamp(2rem, 6vw, 3.2rem);
-      font-weight: 400;
-      letter-spacing: 0.18em;
-      margin: 15px 0;
-    }
-
-    .scripture-hero p {
-      color: #777064;
-      font-size: 1rem;
-    }
-
-    .scripture-toc {
-      background: #fbf9f4;
-      border: 1px solid #e6dcc5;
-      border-radius: 12px;
-      padding: 28px 30px;
-      margin: 0 auto 65px;
-    }
-
-    .scripture-toc h2 {
-      text-align: center;
-      color: #a88948;
-      font-size: 1.25rem;
-      font-weight: 400;
-      margin: 0 0 20px;
-    }
-
-    .scripture-toc ol {
-      margin: 0;
-      padding-left: 25px;
-      columns: 2;
-      column-gap: 35px;
-    }
-
-    .scripture-toc li {
-      padding: 5px 0;
-      break-inside: avoid;
-    }
-
-    .scripture-toc a {
-      color: #665b45;
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-    }
-
-    .scripture-toc a:hover {
-      color: #a88948;
-      border-bottom-color: #a88948;
-    }
-
-    .scripture-section {
-      margin: 0 0 65px;
-      scroll-margin-top: 90px;
-    }
-
-    .scripture-section h2 {
-      color: #a88948;
-      font-size: 1.55rem;
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      border-bottom: 1px solid #e3d6b9;
-      padding-bottom: 12px;
-      margin-bottom: 25px;
-    }
-
-    .scripture-section h3 {
-      color: #8f7849;
-      font-size: 1.12rem;
-      font-weight: 500;
-      margin: 30px 0 10px;
-    }
-
-    .scripture-section p {
-      margin: 0 0 18px;
-    }
-
-    .scripture-quote {
-      background: #fbf9f4;
-      border-left: 3px solid #c5a86b;
-      padding: 20px 24px;
-      margin: 25px 0;
-      color: #746344;
-    }
-
-    .scripture-ending {
-      text-align: center;
-      padding: 45px 20px;
-      margin-top: 70px;
-      border-top: 1px solid #d9c18b;
-      color: #a88948;
-    }
-
-    .scripture-ending p {
-      margin: 8px 0;
-    }
-
-    .scripture-back {
-      text-align: center;
-      margin-top: 45px;
-    }
-
-    .scripture-back a {
-      display: inline-block;
-      color: #927844;
-      text-decoration: none;
-      border: 1px solid #cbb783;
-      padding: 10px 28px;
-      border-radius: 30px;
-      transition: 0.2s;
-    }
-
-    .scripture-back a:hover {
-      background: #f8f3e8;
-    }
-
-    @media (max-width: 600px) {
-      .scripture-page {
-        padding: 30px 17px 65px;
-      }
-
-      .scripture-hero {
-        padding: 45px 10px 35px;
-      }
-
-      .scripture-toc {
-        padding: 22px 20px;
-      }
-
-      .scripture-toc ol {
-        columns: 1;
-      }
-
-      .scripture-section {
-        margin-bottom: 50px;
-      }
-
-      .scripture-section h2 {
-        font-size: 1.35rem;
-      }
-    }
-  </style>
+  <script src="js/main.js" defer></script>
 </head>
-
 <body>
 
   <header id="site-header"></header>
 
-  <main class="scripture-page">
-
-    <section class="scripture-hero">
-      <div class="eyebrow">LUMINOUS COMMUNION</div>
-      <h1>聖典</h1>
-      <p>人間の輝きと、人類の新たな生き方を求めて</p>
-    </section>
-
-    <nav class="scripture-toc" aria-label="聖典の目次">
-      <h2>目次</h2>
-      <ol>
-        <li><a href="#prologue">序文</a></li>
-        <li><a href="#chapter1">第一章　人間の輝き</a></li>
-        <li><a href="#chapter2">第二章　常識の壁</a></li>
-        <li><a href="#chapter3">第三章　SATORI</a></li>
-        <li><a href="#chapter4">第四章　KIZUNA</a></li>
-        <li><a href="#chapter5">第五章　SUMERA</a></li>
-        <li><a href="#chapter6">第六章　YU</a></li>
-        <li><a href="#chapter7">第七章　EDEN</a></li>
-        <li><a href="#chapter8">第八章　ルミナスライフ</a></li>
-        <li><a href="#chapter9">第九章　人類の新たな生き方</a></li>
-        <li><a href="#epilogue">結び</a></li>
-      </ol>
-    </nav>
-
-    <section id="prologue" class="scripture-section">
-      <h2>序文　はじまりの光</h2>
-
-      <p>
-        私たちは、誰もがそれぞれの輝きを持って生きています。
-        その輝きは、誰かと比べるためのものでも、
-        誰かに認めてもらうためだけのものでもありません。
-      </p>
-
-      <p>
-        人間には、それぞれ異なる可能性があり、
-        それぞれの人生があり、それぞれの美しさがあります。
-        しかし、その輝きは、ときに社会の常識や固定観念、
-        他者との比較によって覆い隠されてしまいます。
-      </p>
-
-      <p>
-        Luminous Communionは、人間が本来持つ輝きを見つめ、
-        自分自身と他者、そして世界とのつながりを大切にする
-        精神的共同体です。
-      </p>
-
-      <div class="scripture-quote">
-        人間の輝きを妨げるものは、
-        人間自身が作り上げた常識の壁である。
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">SCRIPTURE</p>
+        <h1>聖典</h1>
+        <p class="hero-text">
+          人間の輝きを知り、世界とのつながりを感じ、
+          自分自身の可能性を解き放つために。
+        </p>
       </div>
-
-      <p>
-        この聖典は、私たちが大切にする思想と、
-        これからの生き方を考えるための道しるべです。
-      </p>
     </section>
 
-    <section id="chapter1" class="scripture-section">
-      <h2>第一章　人間の輝き</h2>
-
-      <h3>一、人間はそれぞれ異なる存在である</h3>
-
-      <p>
-        人間は、一人ひとり異なる個性と可能性を持っています。
-        同じである必要はなく、誰かと同じ生き方をする必要もありません。
-      </p>
-
-      <p>
-        他者との違いは、優劣を決めるためのものではありません。
-        違いを認め合うことによって、私たちは互いの世界を広げていくことができます。
-      </p>
-
-      <h3>二、自分自身の輝きを認める</h3>
-
-      <p>
-        自分を否定し続けるのではなく、自分の存在を受け入れ、
-        自分らしい生き方を見つけていくこと。
-        それは、人間の輝きを取り戻すための大切な一歩です。
-      </p>
-
-      <h3>三、他者の輝きを尊重する</h3>
-
-      <p>
-        自分の価値観を他者に押しつけず、
-        他者が自分らしく生きることを尊重します。
-        人間の輝きは、一つの形に限定されるものではありません。
-      </p>
-    </section>
-
-    <section id="chapter2" class="scripture-section">
-      <h2>第二章　常識の壁</h2>
-
-      <h3>一、人間が作り上げた枠組み</h3>
-
-      <p>
-        社会には、慣習や規則、価値観、固定観念など、
-        人間が長い時間をかけて作り上げてきたさまざまな枠組みがあります。
-      </p>
-
-      <p>
-        それらは社会を支える役割を持つ一方で、
-        ときには人間の可能性を狭め、
-        自分らしい生き方を妨げる壁になることもあります。
-      </p>
-
-      <h3>二、考えることをやめない</h3>
-
-      <p>
-        当たり前だと思っていることを、もう一度見つめ直す。
-        なぜそうするのか、本当に必要なのか、
-        誰かを傷つけたり、可能性を奪ったりしていないかを考える。
-      </p>
-
-      <p>
-        ただ反対するのでも、すべてを否定するのでもありません。
-        必要なものは大切にしながら、
-        不必要な制約から自由になることを目指します。
-      </p>
-
-      <h3>三、自由と責任</h3>
-
-      <p>
-        自由とは、自分の望みだけを優先することではありません。
-        自分の選択が他者や社会に与える影響を考え、
-        他者の自由と尊厳も尊重することが大切です。
-      </p>
-    </section>
-
-    <section id="chapter3" class="scripture-section">
-      <h2>第三章　SATORI（サトリ）</h2>
-
-      <h3>一、気づきと理解</h3>
-
-      <p>
-        SATORIとは、自分自身や他者、そして世界について、
-        深く理解し、受け入れていくことです。
-      </p>
-
-      <p>
-        自分の内側にある思いや感覚に気づき、
-        これまで見過ごしていたものを見つめ直す。
-        その過程を通じて、新たな理解へと進んでいきます。
-      </p>
-
-      <h3>二、自分を解放する</h3>
-
-      <p>
-        心の中に抱えてきた思いや、抑え込んできた感覚を見つめ、
-        自分自身を理解していくこと。
-        そして、自分の内側にあるものを、
-        必要に応じて他者と分かち合っていくこと。
-      </p>
-
-      <h3>三、SUMERAとのつながり</h3>
-
-      <p>
-        自分だけを切り離された存在として捉えるのではなく、
-        自分もまた大きな生命と世界の循環の一部であると気づくこと。
-        SATORIは、その理解へとつながっていきます。
-      </p>
-    </section>
-
-    <section id="chapter4" class="scripture-section">
-      <h2>第四章　KIZUNA（キズナ）</h2>
-
-      <h3>一、人と人とのつながり</h3>
-
-      <p>
-        KIZUNAとは、人と人とのつながりを大切にする考え方です。
-        人間は、それぞれ異なる存在でありながら、
-        他者との関わりの中で多くのことを経験します。
-      </p>
-
-      <h3>二、互いを認め合う</h3>
-
-      <p>
-        相手の考えや生き方を尊重し、
-        違いを認めながら共に過ごすこと。
-        自分の考えを伝えるだけでなく、
-        相手の声に耳を傾けることも大切です。
-      </p>
-
-      <h3>三、喜びと悲しみを分かち合う</h3>
-
-      <p>
-        喜びを共に喜び、苦しみや悲しみに寄り添う。
-        困ったときには互いに支え合い、
-        一人では乗り越えられないことにも共に向き合う。
-      </p>
-
-      <p>
-        KIZUNAは、互いの存在を認め合うことから育まれます。
-      </p>
-    </section>
-
-    <section id="chapter5" class="scripture-section">
-      <h2>第五章　SUMERA（スメラ）</h2>
-
-      <h3>一、生命の大きな循環</h3>
-
-      <p>
-        Luminous Communionでは、SUMERAを、
-        生命と世界を包む大きな循環として捉えます。
-      </p>
-
-      <p>
-        私たち人間も、その循環の中に存在しています。
-        自然や他の生命、世界とのつながりを見つめることで、
-        自分という存在をより広い視点から考えることができます。
-      </p>
-
-      <h3>二、生と死</h3>
-
-      <p>
-        生きていることは、世界の循環の中に存在することです。
-        私たちは生まれ、成長し、さまざまな経験を重ねていきます。
-      </p>
-
-      <p>
-        そして死によって、個人としての形は終わり、
-        人間はSUMERAの循環へと還っていくと考えます。
-      </p>
-
-      <h3>三、今を生きる</h3>
-
-      <p>
-        生命の限りある時間を大切にし、
-        今という瞬間を大切に生きること。
-        自分の存在と、周囲の生命とのつながりを意識すること。
-      </p>
-    </section>
-
-    <section id="chapter6" class="scripture-section">
-      <h2>第六章　YU（ユ）</h2>
-
-      <h3>一、自然な姿を大切にする</h3>
-
-      <p>
-        YUは、日本の伝統的なナチュリズムを基盤とした実践です。
-        自然な姿で過ごし、心身を解放することを通じて、
-        自分自身や他者とのつながりを深めていきます。
-      </p>
-
-      <h3>二、互いの尊重</h3>
-
-      <p>
-        自然な姿で過ごすことに対する感じ方や考え方は、
-        一人ひとり異なります。
-        それぞれの意思や価値観を尊重し、
-        誰もが安心して過ごせる環境を大切にします。
-      </p>
-
-      <h3>三、自由意思と安心</h3>
-
-      <p>
-        YUは、誰かに強制されるものではありません。
-        参加するかどうかは本人の自由意思によるものであり、
-        互いの同意と尊重を大切にします。
-      </p>
-    </section>
-
-    <section id="chapter7" class="scripture-section">
-      <h2>第七章　EDEN（エデン）</h2>
-
-      <h3>一、人々が集う場所</h3>
-
-      <p>
-        EDENとは、人々が集い、共に過ごし、
-        互いの存在を感じ合う場所であり、経験です。
-      </p>
-
-      <p>
-        そこでは、一人ひとりが自分らしく存在し、
-        他者と出会い、つながり、共に時間を過ごします。
-      </p>
-
-      <h3>二、共に創り上げる</h3>
-
-      <p>
-        EDENは、誰かが一方的に与えるものではありません。
-        そこに集う人々が互いを尊重し、
-        共に過ごすことで創り上げていくものです。
-      </p>
-
-      <h3>三、日常の中にあるEDEN</h3>
-
-      <p>
-        EDENは、特別な建物や場所だけを意味するものではありません。
-        オンラインでの交流や、日常の中の小さな集まりも、
-        人々が安心して集い、つながる場になり得ます。
-      </p>
-
-      <p>
-        たとえそれぞれが離れた場所にいても、
-        同じ時間を共有し、互いの存在を感じることができます。
-      </p>
-
-      <div class="scripture-quote">
-        つまり、天国はここにあるのです。
+    <section class="section">
+      <div class="container">
+        <h2>第一章　人間の輝き</h2>
+        <p>
+          すべての人間には、それぞれ異なる輝きが存在します。
+          その輝きは、他人と比べることで決まるものではありません。
+          一人ひとりが持つ個性、可能性、感性、好奇心、
+          そして心の奥にある願いの中に、その人だけの輝きがあります。
+        </p>
+        <p>
+          人間の輝きを妨げるものは、
+          人間自身が作り上げた常識の壁です。
+        </p>
+        <p>
+          社会通念や固定観念、既成の価値観は、
+          ときに人間の可能性を覆い隠します。
+          私たちは、それらを無条件に否定するのではなく、
+          本当に必要なものなのかを問い直します。
+        </p>
+        <p>
+          自分自身の輝きを認め、他者の輝きを尊重すること。
+          それが新たな生き方への第一歩です。
+        </p>
       </div>
-
-      <p>
-        EDENを創るために大切なのは、
-        場所の豪華さではなく、そこにいる人々のつながりです。
-      </p>
     </section>
 
-    <section id="chapter8" class="scripture-section">
-      <h2>第八章　ルミナスライフの実践</h2>
-
-      <h3>一、生きる力を育む</h3>
-
-      <p>
-        Luminous Communionは、精神的な理解だけでなく、
-        日々の生活をより良くするための実践も大切にします。
-      </p>
-
-      <p>
-        自分の生活を自分で整え、必要な知識や技術を身につけ、
-        周囲の人々と助け合いながら生きていくこと。
-        それもまた、人間の輝きを育てる大切な道です。
-      </p>
-
-      <h3>二、日常生活の知識と技術</h3>
-
-      <p>
-        衛生、応急処置、料理、裁縫、大工仕事、
-        整理整頓、清掃、食器洗浄、洗濯など、
-        日々の暮らしを支える技術を学びます。
-      </p>
-
-      <h3>三、自立と備え</h3>
-
-      <p>
-        防災、火の扱い方、金融、保険、簿記、法律など、
-        安全で安定した生活を送るために必要な知識を学びます。
-      </p>
-
-      <h3>四、心と人間関係</h3>
-
-      <p>
-        読書、教育、道徳、人間関係、より良い生活のあり方などを考え、
-        自分自身を成長させる機会を大切にします。
-      </p>
-
-      <h3>五、学び続けること</h3>
-
-      <p>
-        知識や技術は、一度身につけて終わりではありません。
-        新しいことを学び、経験を重ね、
-        より良い方法を探し続ける姿勢を大切にします。
-      </p>
+    <section class="section">
+      <div class="container">
+        <h2>第二章　SATORI（サトリ）</h2>
+        <p>
+          SATORIとは、自分自身、他者、そして世界への理解と受容を深め、
+          物事の本質に気づいていくことです。
+        </p>
+        <p>
+          自分の内面を見つめ、これまで抑え込んでいた意識やエネルギーに気づき、
+          それを理解し、分かち合っていきます。
+        </p>
+        <p>
+          SATORIは、特別な場所や瞬間だけに存在するものではありません。
+          日々の暮らしの中で考え、感じ、学び、気づくこともまた、
+          SATORIへとつながる実践です。
+        </p>
+      </div>
     </section>
 
-    <section id="chapter9" class="scripture-section">
-      <h2>第九章　人類の新たな生き方</h2>
-
-      <h3>一、違いを認め合う社会</h3>
-
-      <p>
-        人間の価値観や生き方は一つではありません。
-        誰かの考え方だけを正解とするのではなく、
-        多様な考え方が共に存在できる社会を目指します。
-      </p>
-
-      <h3>二、競争だけではない関係</h3>
-
-      <p>
-        他者を打ち負かすことだけを目的とするのではなく、
-        協力し、支え合い、互いの可能性を広げること。
-        人間関係をそのような視点から見つめ直します。
-      </p>
-
-      <h3>三、次の世代へ</h3>
-
-      <p>
-        次の世代に知識や技術、経験を伝えていくことは、
-        未来を築くための大切な営みです。
-      </p>
-
-      <p>
-        子どもたちが自分で考え、学び、
-        自分らしい可能性を見つけられる環境を大切にします。
-      </p>
-
-      <h3>四、共に未来を築く</h3>
-
-      <p>
-        Luminous Communionが目指すのは、
-        一人ひとりが自分の輝きを大切にしながら、
-        他者とつながり、共に生きていくことのできる未来です。
-      </p>
+    <section class="section">
+      <div class="container">
+        <h2>第三章　KIZUNA（キズナ）</h2>
+        <p>
+          人間は、一人だけで世界を生きているのではありません。
+          私たちは他者との関係の中で、多くのことを感じ、学び、成長します。
+        </p>
+        <p>
+          KIZUNAとは、人と人とのつながりです。
+          互いの存在を認め、喜びを分かち合い、
+          悲しみや困難に寄り添い、支え合うことを大切にします。
+        </p>
+        <p>
+          それぞれの違いを尊重しながら、
+          共に生きることのできる関係を育てていきます。
+        </p>
+      </div>
     </section>
 
-    <section id="epilogue" class="scripture-section">
-      <h2>結び　輝きの先へ</h2>
-
-      <p>
-        人間は、それぞれ異なる輝きを持っています。
-        その輝きを見つけることも、育てることも、
-        他者と分かち合うこともできます。
-      </p>
-
-      <p>
-        自分を知り、他者を認め、生命の循環を感じ、
-        人々とつながりながら生きていく。
-      </p>
-
-      <p>
-        その一歩一歩が、私たちの未来を形作っていきます。
-      </p>
-
-      <p>
-        常識の壁に覆われた可能性を見つめ直し、
-        自分自身の輝きを大切にしてください。
-      </p>
+    <section class="section">
+      <div class="container">
+        <h2>第四章　SUMERA（スメラ）</h2>
+        <p>
+          SUMERAとは、生命と宇宙を包み込む大いなる循環です。
+          人間もまた、その循環の一部として存在しています。
+        </p>
+        <p>
+          私たちは自然や他の生命、そして世界とのつながりの中で生きています。
+          自分だけを切り離して考えるのではなく、
+          大きな循環の一部として自らの存在を見つめます。
+        </p>
+        <p>
+          人間は死によって個人としての形を終え、
+          SUMERAの循環へと還ります。
+        </p>
+        <p>
+          SUMERAを理解することは、
+          自分自身と世界とのつながりを理解することでもあります。
+        </p>
+      </div>
     </section>
 
-    <div class="scripture-ending">
-      <p>人間の輝きと、つながりと、未来のために。</p>
-      <p><strong>LUMINOUS COMMUNION</strong></p>
-    </div>
+    <section class="section">
+      <div class="container">
+        <h2>第五章　ルミナスライフ</h2>
+        <p>
+          ルミナスライフとは、自分自身の輝きを育み、
+          日々の生活をより豊かなものへと変えていく生き方です。
+        </p>
+        <p>
+          学び、働き、遊び、休み、人と関わり、
+          興味のあることを追求する。
+          その一つひとつが、自分自身の可能性を広げる実践になります。
+        </p>
+        <p>
+          知識や技術を身につけることだけでなく、
+          愛情や親愛を育むこと、心が高揚する瞬間を大切にすることも、
+          ルミナスライフの一部です。
+        </p>
+        <p>
+          特別な人間になる必要はありません。
+          自分らしく生きることの中に、輝きは存在します。
+        </p>
+      </div>
+    </section>
 
-    <div class="scripture-back">
-      <a href="index.html">ホームへ戻る</a>
-    </div>
+    <section class="section">
+      <div class="container">
+        <h2>第六章　共に創る世界</h2>
+        <p>
+          私たちが目指すのは、一人ひとりの輝きが尊重され、
+          人間同士のつながりが育まれる世界です。
+        </p>
+        <p>
+          その世界は、誰か一人が完成させるものではありません。
+          一人ひとりが自分の生き方を見つめ、
+          他者と関わり、共に創り上げていくものです。
+        </p>
+        <p>
+          私たちは、日常の中に新しい可能性を見つけ、
+          人間とSUMERAとの調和を深めていきます。
+        </p>
+      </div>
+    </section>
 
+    <section class="section">
+      <div class="container">
+        <h2>聖典を生きる</h2>
+        <p>
+          聖典は、ただ読むためだけのものではありません。
+          その言葉を自分自身の生活に照らし合わせ、
+          考え、実践し、自分なりの理解を深めていくものです。
+        </p>
+        <p>
+          誰かに強制されるのではなく、
+          自らの意思で学び、感じ、選択することを大切にします。
+        </p>
+        <p class="lead">
+          あなた自身の輝きを見つけてください。
+          そして、その輝きを世界と分かち合ってください。
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>次に読む</h2>
+        <div class="card-grid">
+          <a class="card" href="doctrine.html">
+            <h3>教義</h3>
+            <p>私たちが大切にする思想と基本原則。</p>
+          </a>
+          <a class="card" href="rituals.html">
+            <h3>実践と儀式</h3>
+            <p>日々の暮らしと人生の節目における実践。</p>
+          </a>
+          <a class="card" href="luminous-life.html">
+            <h3>ルミナスライフの実践</h3>
+            <p>自分自身の輝きを育てる日常の取り組み。</p>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer id="site-footer"></footer>
 
-  <script src="js/main.js" defer></script>
-
 </body>
-</html>
+              </html>
