@@ -4,259 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luminous Communion。人間の輝き、SUMERA、KIZUNA、SATORI、YU、EDEN。そして人類の新たな生き方を探求する精神的共同体。">
-  <meta name="theme-color" content="#fffdf7">
-  <title>Luminous Communion — 人間の輝きと共鳴</title>
+
+  <title>LUMINOUS COMMUNION | 人間の輝きと新たな意識の地平</title>
+
+  <meta name="description" content="Luminous Communionは、人間一人ひとりの内なる輝き、SATORI、KIZUNA、SUMERAを探求し、新たな生き方と人類の可能性を考える精神的共同体です。">
+
+  <meta name="theme-color" content="#fffdf8">
+
   <link rel="stylesheet" href="css/style.css">
-
-  <style>
-    * { box-sizing: border-box; }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      margin: 0;
-      background: #fffdf8;
-      color: #514b3e;
-      font-family: "Noto Serif JP", "Yu Mincho", serif;
-      line-height: 2;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    #site-header {
-      position: fixed;
-      top: 0;
-      width: 100%;
-      z-index: 100;
-    }
-
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 145px 24px 80px;
-      background:
-        radial-gradient(ellipse at 50% 35%, rgba(246,222,160,.38), transparent 52%),
-        linear-gradient(180deg, #fffefb 0%, #fff9e9 100%);
-    }
-
-    .eyebrow, .section-label {
-      color: #a98538;
-      font-family: sans-serif;
-      font-size: 11px;
-      letter-spacing: 3px;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: clamp(36px, 8vw, 76px);
-      font-weight: 400;
-      letter-spacing: 4px;
-      line-height: 1.35;
-      color: #9b782e;
-      text-shadow: 0 2px 18px rgba(204,174,105,.16);
-    }
-
-    .subtitle {
-      margin-top: 20px;
-      color: #9c875e;
-      font-size: 14px;
-      letter-spacing: 3px;
-    }
-
-    .hero-line {
-      width: 65px;
-      height: 1px;
-      background: #c5a45d;
-      margin: 35px auto;
-    }
-
-    .hero-text {
-      max-width: 680px;
-      color: #766e5e;
-      font-size: 15px;
-      line-height: 2.3;
-    }
-
-    .scroll {
-      margin-top: 45px;
-      color: #a18b60;
-      font-family: sans-serif;
-      font-size: 10px;
-      letter-spacing: 3px;
-    }
-
-    .start-link {
-      display: inline-block;
-      margin-top: 35px;
-      padding: 14px 32px;
-      border: 1px solid #c5a45d;
-      border-radius: 40px;
-      background: linear-gradient(135deg, #fffefa, #f9edcf);
-      color: #876522;
-      font-size: 14px;
-      letter-spacing: 1px;
-      transition: .25s;
-    }
-
-    .start-link:hover {
-      background: #f1dfb4;
-      transform: translateY(-2px);
-    }
-
-    section {
-      padding: 100px 8%;
-    }
-
-    h2 {
-      font-size: clamp(25px, 4vw, 39px);
-      font-weight: 400;
-      letter-spacing: 2px;
-      margin: 0 0 28px;
-      color: #94732f;
-    }
-
-    h3 {
-      color: #92743b;
-      font-size: 21px;
-      font-weight: 400;
-    }
-
-    p {
-      color: #716b5f;
-      font-size: 14px;
-    }
-
-    .intro {
-      max-width: 780px;
-      margin: auto;
-      text-align: center;
-    }
-
-    .intro p {
-      line-height: 2.4;
-    }
-
-    .dark-section {
-      background: #f8f3e7;
-      text-align: center;
-    }
-
-    .grid {
-      max-width: 1050px;
-      margin: 45px auto 0;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .item {
-      padding: 30px 22px;
-      border: 1px solid rgba(190,158,91,.3);
-      border-radius: 12px;
-      background: rgba(255,255,255,.72);
-    }
-
-    .item p {
-      font-size: 13px;
-    }
-
-    .number {
-      color: #b0914f;
-      font-family: sans-serif;
-      font-size: 11px;
-      letter-spacing: 2px;
-    }
-
-    .verse {
-      max-width: 760px;
-      margin: 35px auto;
-      padding: 35px 20px;
-      border-top: 1px solid rgba(190,158,91,.4);
-      border-bottom: 1px solid rgba(190,158,91,.4);
-      color: #827044;
-      font-size: 17px;
-      line-height: 2.5;
-      text-align: center;
-    }
-
-    .concept {
-      max-width: 850px;
-      margin: 35px auto 0;
-      text-align: left;
-    }
-
-    .concept article {
-      padding: 20px 0;
-      border-bottom: 1px solid rgba(190,158,91,.2);
-    }
-
-    .concept h3 {
-      margin-bottom: 8px;
-    }
-
-    .yu {
-      text-align: center;
-      background: linear-gradient(180deg, #fffdf8, #f8f0dc);
-    }
-
-    .yu-mark {
-      font-size: 58px;
-      letter-spacing: 12px;
-      color: #b18d45;
-      margin: 20px 0;
-    }
-
-    .yu p {
-      max-width: 680px;
-      margin: auto;
-    }
-
-    .eden {
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 50% 30%, rgba(244,224,173,.3), transparent 65%),
-        #fffdf8;
-    }
-
-    .eden-mark {
-      color: #b18d45;
-      font-size: 46px;
-      letter-spacing: 5px;
-      margin: 20px 0;
-    }
-
-    .eden p {
-      max-width: 680px;
-      margin: auto;
-    }
-
-    .closing {
-      text-align: center;
-      padding: 90px 20px;
-      background: #f8f3e7;
-    }
-
-    #site-footer {
-      border-top: 1px solid rgba(190,158,91,.25);
-    }
-
-    @media (max-width: 760px) {
-      section { padding: 75px 7%; }
-      .grid { grid-template-columns: 1fr; }
-      .hero { padding-top: 120px; }
-    }
-  </style>
+  <script src="js/main.js" defer></script>
 </head>
 
 <body>
@@ -265,241 +21,214 @@
 
 <main>
 
-  <header class="hero" id="home">
-    <div class="eyebrow">A NEW PATH FOR HUMANITY</div>
+  <!-- HERO -->
 
-    <h1>Luminous<br>Communion</h1>
+  <section class="page-hero">
+    <div class="container">
 
-    <div class="subtitle">
-      THE RADIANCE OF HUMANITY
-    </div>
+      <p class="eyebrow">A NEW HORIZON OF HUMANITY</p>
 
-    <div class="hero-line"></div>
+      <h1 class="page-title">
+        LUMINOUS<br>
+        COMMUNION
+      </h1>
 
-    <p class="hero-text">
-      人間は、輝きを放つ存在である。<br><br>
-      その輝きを覆い隠すものは、<br>
-      人間自身が作り上げた常識の壁かもしれない。<br><br>
-      自分自身を知り、生命を感じ、他者と共鳴する。<br>
-      そして、SUMERAの大いなる循環の中に生きる。<br><br>
-      ここから、人類の新たな歩みを始めよう。
-    </p>
-
-    <a class="start-link" href="introduction.html">
-      はじめに～ルミナスとの共鳴～を読む
-    </a>
-
-    <div class="scroll">SCROLL TO EXPLORE</div>
-  </header>
-
-  <section id="vision">
-    <div class="intro">
-      <div class="section-label">OUR VISION — 私たちの目指すもの</div>
-      <h2>人間の輝きを取り戻す</h2>
+      <p class="page-description">
+        人間の輝きから、世界の新たな可能性へ。
+      </p>
 
       <p>
-        Luminous Communionは、既存の常識や固定観念にとらわれず、
-        人間の可能性と生命のあり方を探求する精神的共同体である。<br><br>
-
-        私たちは、悩みや苦しみからの解放を目指し、
-        生命の喜びを満たし、他者とのつながりを深めていく。<br><br>
-
-        その歩みは、特定の誰かが決めた答えを盲目的に受け入れることではない。
-        自ら考え、理解し、経験し、それぞれの人生を輝かせることである。
+        一人ひとりの内にある光を見つめ、<br>
+        互いの輝きを分かち合い、<br>
+        人類の新たな地平を探求する。
       </p>
+
+      <a class="button" href="introduction.html">
+        Luminous Communionについて
+      </a>
+
     </div>
   </section>
 
-  <section class="dark-section" id="purpose">
-    <div class="section-label">OUR PURPOSE — 私たちの目的</div>
-    <h2>人類の次なる歩み</h2>
+  <!-- MESSAGE -->
 
-    <div class="grid">
-      <article class="item">
-        <div class="number">I — LIBERATION</div>
-        <h3>解放</h3>
-        <p>悩みや苦しみ、恐怖や固定観念から自由になる道を探求する。</p>
-      </article>
+  <section class="section">
+    <div class="container">
 
-      <article class="item">
-        <div class="number">II — AWAKENING</div>
-        <h3>覚醒</h3>
-        <p>人間の精神と意識に秘められた可能性を見つめ直す。</p>
-      </article>
+      <h2 class="section-title">
+        人間の輝きを解き放つ
+      </h2>
 
-      <article class="item">
-        <div class="number">III — HUMANITY'S NEXT STEP</div>
-        <h3>人類の次なる歩み</h3>
-        <p>人間の存在と生き方について、新たな可能性を提示する。</p>
-      </article>
+      <div class="content-card">
 
-      <article class="item">
-        <div class="number">IV — COSMIC COMMUNION</div>
-        <h3>宇宙との交わり</h3>
-        <p>生命と自然、宇宙、そしてSUMERAとのつながりを探求する。</p>
-      </article>
+        <p>
+          人間には、一人ひとり異なる可能性と輝きがあります。
+        </p>
 
-      <article class="item">
-        <div class="number">V — A NEW PATH</div>
-        <h3>新たな道</h3>
-        <p>既存の宗教や価値観だけに縛られない生き方を考える。</p>
-      </article>
+        <p>
+          しかし、社会通念や固定観念、既成の価値観など、
+          人間自身が作り上げた常識の壁が、
+          その輝きを覆い隠してしまうことがあります。
+        </p>
 
-      <article class="item">
-        <div class="number">THE RADIANCE</div>
-        <h3>人間の輝き</h3>
-        <p>一人ひとりが自分らしく生き、生命の喜びを表現する。</p>
-      </article>
-    </div>
-  </section>
+        <p>
+          私たちは、自分自身の可能性を見つめ直し、
+          他者の個性や価値観を尊重しながら、
+          それぞれの輝きを育んでいくことを大切にします。
+        </p>
 
-  <section id="sumera">
-    <div class="intro">
-      <div class="section-label">SUMERA — スメラ</div>
-      <h2>すべてを包む循環の理</h2>
-
-      <div class="verse">
-        物理宇宙は海。<br>
-        精神世界は空気。<br>
-        人間は、その中に生まれる泡のような存在。<br><br>
-        私たちは独立した存在でありながら、<br>
-        大いなる循環の一部でもある。
       </div>
 
-      <p>
-        SUMERAとは、物理宇宙と精神世界を含む、
-        人間が考えうるすべてを包む根源的な理である。<br><br>
-        人間もまたSUMERAの一部であり、
-        生と死もその大きな循環の中にある。
-      </p>
     </div>
   </section>
 
-  <section class="dark-section" id="kizuna">
-    <div class="section-label">KIZUNA — キヅナ</div>
-    <h2>共鳴から生まれるつながり</h2>
+  <!-- PHILOSOPHY -->
 
-    <div class="intro">
-      <p>
-        存在は孤立しているだけではない。<br>
-        共鳴する者同士が結びつくことで、
-        より大きなつながりが生まれる。<br><br>
+  <section class="section">
+    <div class="container">
 
-        KIZUNAとは、存在同士の精神的な結びつきであり、
-        深い理解と高次のコミュニケーション、
-        そして一体性を目指す概念である。<br><br>
+      <h2 class="section-title">
+        Luminous Communionの中心概念
+      </h2>
 
-        自分自身、他者、人間以外の生命、自然、宇宙、
-        そしてSUMERAとのつながりを大切にする。
-      </p>
+      <div class="content-card">
+        <h3>SATORI（サトリ）</h3>
+        <p>
+          自分自身、他者、そして世界への理解を深め、
+          意識の新たな段階を探求すること。
+        </p>
+        <a class="button" href="doctrine.html">教義を読む</a>
+      </div>
+
+      <div class="content-card">
+        <h3>KIZUNA（キズナ）</h3>
+        <p>
+          人と人とのつながりを大切にし、
+          喜びや悲しみを分かち合い、
+          互いを認め合うこと。
+        </p>
+        <a class="button" href="doctrine.html">教義を読む</a>
+      </div>
+
+      <div class="content-card">
+        <h3>SUMERA（スメラ）</h3>
+        <p>
+          人間を含む生命と世界をつなぐ、
+          大いなる循環について考えること。
+        </p>
+        <a class="button" href="doctrine.html">教義を読む</a>
+      </div>
+
     </div>
   </section>
 
-  <section id="luminus">
-    <div class="intro">
-      <div class="section-label">LUMINUS — ルミナス</div>
-      <h2>共鳴する人々</h2>
+  <!-- PRACTICE -->
 
-      <p>
-        Luminusとは、Luminous Communionの思想に共感し、
-        KIZUNAの概念を理解する人々のことである。<br><br>
+  <section class="section">
+    <div class="container">
 
-        参加に特別な資格は必要ない。
-        自ら参加していると思う人は、ルミナスである。<br><br>
+      <h2 class="section-title">
+        日々の暮らしから輝きを育む
+      </h2>
 
-        人それぞれの考え方や歩みを尊重し、
-        世界中の人々とのつながりを育てていく。
-      </p>
+      <div class="content-card">
+
+        <p>
+          精神的な探求だけでなく、
+          日々の生活そのものも大切な実践の場です。
+        </p>
+
+        <p>
+          学び、働き、料理し、身体を整え、
+          人と関わり、興味を追求し、
+          人生のさまざまな喜びや経験を育んでいきます。
+        </p>
+
+        <p>
+          特別な場所だけではなく、
+          毎日の暮らしの中にこそ、
+          自分自身の輝きを見つける機会があります。
+        </p>
+
+        <a class="button" href="luminous-life.html">
+          ルミナスライフの実践
+        </a>
+
+      </div>
+
     </div>
   </section>
 
-  <section class="dark-section" id="life">
-    <div class="section-label">THE WAY OF LIFE — 生き方</div>
-    <h2>精神だけでなく、生活そのものを豊かに</h2>
+  <!-- EDEN -->
 
-    <div class="intro">
-      <p>
-        人間の幸福は、思想だけで完成するものではない。<br>
-        日々の暮らし、身体、食事、住まい、人間関係、
-        自然との関わりも大切な探求の対象である。<br><br>
+  <section class="section">
+    <div class="container">
 
-        自然の恵みを受け取り、食を育て、生活の技術を身につけ、
-        自分と家族の暮らしを整える。<br><br>
+      <h2 class="section-title">
+        EDEN（エデン）
+      </h2>
 
-        自分にとって本当に満たされた生き方とは何か。
-        その答えを日常の中で探求していく。
-      </p>
+      <div class="content-card">
+
+        <p>
+          人々が出会い、共に過ごし、
+          互いの存在や輝きを感じ合う場所。
+        </p>
+
+        <p>
+          EDENは、誰かから与えられるものではなく、
+          人々が共に築いていくものです。
+        </p>
+
+        <p>
+          つまり、天国はここにあるのです。
+        </p>
+
+        <a class="button" href="eden.html">
+          EDENについて
+        </a>
+
+      </div>
+
     </div>
   </section>
 
-  <section id="education">
-    <div class="intro">
-      <div class="section-label">EDUCATION — 教育</div>
-      <h2>生きる力を育てる</h2>
+  <!-- INVITATION -->
 
-      <p>
-        教育とは、知識を覚えるだけのものではない。<br>
-        自由に考え、自分を表現し、生命を理解し、
-        自らの人生を歩む力を育てることである。<br><br>
+  <section class="section">
+    <div class="container">
 
-        衛生、応急処置、防災、料理、裁縫、大工仕事、
-        清掃、洗濯、金融、保険、簿記、法律、道徳。<br><br>
+      <h2 class="section-title">
+        新たな可能性を共に探求する
+      </h2>
 
-        読書や自然の中での学びも大切にし、
-        日常生活に役立つ知識と技術を身につける。<br><br>
+      <div class="content-card">
 
-        子どもたちが自分で考え、選び、
-        安全で豊かな人生を築けることを目指す。
-      </p>
+        <p>
+          Luminous Communionの思想や活動に関心を持った方へ。
+        </p>
+
+        <p>
+          私たちは、一人ひとりの意思と個性を尊重し、
+          共に学び、考え、交流していくことを目指します。
+        </p>
+
+        <a class="button" href="join.html">
+          参加のご案内
+        </a>
+
+        <a class="button" href="register.html">
+          会員登録・ログイン
+        </a>
+
+      </div>
+
     </div>
-  </section>
-
-  <section class="yu" id="yu">
-    <div class="section-label">YU</div>
-    <div class="yu-mark">YU</div>
-    <h2>湯で悟り、ココロのデトックス。</h2>
-
-    <p>
-      温かな湯に身を委ね、日常の緊張から離れ、
-      自分自身の心と身体を見つめ直す。<br><br>
-      YUは、心身の安らぎと生命の喜びを探求する、
-      Luminous Communionの象徴的な実践である。
-    </p>
-  </section>
-
-  <section class="eden" id="eden">
-    <div class="section-label">EDEN — エデン</div>
-    <div class="eden-mark">EDEN</div>
-    <h2>天国は、ここにある。</h2>
-
-    <p>
-      EDENとは、人々が集い、共に過ごし、
-      互いに共鳴するための場である。<br><br>
-      特別な場所へ行く必要はない。<br>
-      日常の中に集い、共に時間を過ごすことからEDENは始まる。<br><br>
-      小さな集いが世界中に広がり、
-      やがて世界全体が幸福に満ちた場所となる。
-    </p>
-  </section>
-
-  <section class="closing">
-    <div class="section-label">A NEW BEGINNING</div>
-    <h2>あなたの輝きから、始まる。</h2>
-    <p>
-      すべてを問い、すべてを見つめ、<br>
-      自分自身の人生を歩もう。<br><br>
-      Luminous Communion
-    </p>
-    <a class="start-link" href="introduction.html">
-      はじめに～ルミナスとの共鳴～を読む
-    </a>
   </section>
 
 </main>
 
 <footer id="site-footer"></footer>
-
-<script src="js/main.js"></script>
 
 </body>
 </html>
