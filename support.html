@@ -1,138 +1,242 @@
-
 <!DOCTYPE html>
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Luminous Communionの活動を支える任意支援について。">
-  <title>SUPPORT — Luminous Communion</title>
+  <meta name="description" content="Luminous Communionの活動を支える任意支援について。支援の目的、活用方針、平等性と透明性をご案内します。">
+  <meta name="theme-color" content="#fffdf8">
+  <title>活動への任意支援 — Luminous Communion</title>
   <link rel="stylesheet" href="css/style.css">
   <style>
-    body {
-      background: #080b16;
-      color: #e9e8f2;
-      font-family: Georgia, "Noto Serif JP", serif;
-      line-height: 2.2;
+    .support-page {
+      width: min(90%, 850px);
+      margin: 0 auto;
+      padding: 105px 0 70px;
     }
-    main { max-width: 850px; margin: auto; padding: 145px 24px 90px; }
-    .heading { text-align: center; margin-bottom: 75px; }
-    .label {
-      color: #bba0e7;
-      font: 11px Arial, sans-serif;
-      letter-spacing: 4px;
-    }
-    h1 {
-      color: #f0e8ff;
-      font-size: clamp(38px, 8vw, 62px);
-      font-weight: 400;
-      letter-spacing: 5px;
-    }
-    h2 { color: #e6d7fb; font-size: 24px; font-weight: 400; }
-    p { color: #b8b5c7; font-size: 14px; }
-    article {
-      margin: 50px 0;
-      padding: 28px;
-      border: 1px solid rgba(190,160,235,.2);
-      background: rgba(255,255,255,.015);
-    }
-    .english {
-      color: #9881ba;
-      font: 10px Arial, sans-serif;
-      letter-spacing: 3px;
-    }
-    .quote {
-      margin: 30px 0;
-      padding: 25px;
+    .support-heading {
+      margin-bottom: 65px;
       text-align: center;
-      border-top: 1px solid #55466f;
-      border-bottom: 1px solid #55466f;
-      color: #e4d7f5;
     }
-    .closing { text-align: center; margin-top: 80px; }
-    @media(max-width:600px) { article { padding: 21px; } }
+    .support-heading .eyebrow {
+      margin-bottom: 14px;
+      color: var(--accent);
+      font: 11px Arial, sans-serif;
+      letter-spacing: 0.28em;
+    }
+    .support-heading h1 {
+      margin: 0;
+      color: #806735;
+      font-size: clamp(2.3rem, 7vw, 4rem);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      line-height: 1.35;
+    }
+    .support-heading .lead {
+      margin: 20px auto 0;
+      color: var(--muted);
+      font-size: 0.98rem;
+      letter-spacing: 0.04em;
+    }
+    .support-intro {
+      margin: 0 0 42px;
+      padding: 30px clamp(20px, 5vw, 42px);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: linear-gradient(135deg, #fffefa, #f8f4e9);
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .support-intro p {
+      margin: 0;
+      color: var(--text);
+      font-size: 0.98rem;
+      line-height: 2.15;
+    }
+    .support-section {
+      margin: 28px 0;
+      padding: 30px clamp(20px, 5vw, 38px);
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .support-section .section-label {
+      margin-bottom: 8px;
+      color: var(--accent);
+      font: 10px Arial, sans-serif;
+      letter-spacing: 0.22em;
+    }
+    .support-section h2 {
+      margin: 0 0 20px;
+      color: #806735;
+      font-size: 1.35rem;
+      font-weight: 400;
+      letter-spacing: 0.06em;
+    }
+    .support-section p {
+      margin: 0 0 15px;
+      color: var(--text);
+      font-size: 0.93rem;
+      line-height: 2.05;
+    }
+    .support-section p:last-child {
+      margin-bottom: 0;
+    }
+    .support-list {
+      margin: 12px 0 18px;
+      padding-left: 1.35em;
+      color: var(--text);
+      font-size: 0.92rem;
+      line-height: 2.05;
+    }
+    .support-quote {
+      margin: 25px 0 4px;
+      padding: 22px 18px;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      color: #806735;
+      text-align: center;
+      font-size: 1rem;
+      line-height: 2;
+      letter-spacing: 0.035em;
+    }
+    .support-notice {
+      margin-top: 22px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--accent-light);
+      background: var(--surface-soft);
+      color: var(--muted);
+      font-size: 0.86rem;
+      line-height: 1.95;
+    }
+    .support-closing {
+      margin: 65px 0 10px;
+      text-align: center;
+    }
+    .support-closing .closing-label {
+      color: var(--accent);
+      font: 10px Arial, sans-serif;
+      letter-spacing: 0.25em;
+    }
+    .support-closing h2 {
+      margin: 15px 0;
+      color: #806735;
+      font-size: clamp(1.35rem, 4vw, 1.8rem);
+      font-weight: 400;
+      letter-spacing: 0.06em;
+    }
+    .support-closing p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 700px) {
+      .support-page { padding-top: 65px; }
+      .support-heading { margin-bottom: 42px; }
+      .support-section { margin: 20px 0; }
+    }
   </style>
 </head>
 <body>
 
 <header id="site-header"></header>
 
-<main>
-
-  <div class="heading">
-    <div class="label">SUPPORT OUR ACTIVITIES</div>
+<main class="support-page">
+  <div class="support-heading">
+    <div class="eyebrow">SUPPORT THE COMMUNION</div>
     <h1>SUPPORT</h1>
-    <p>活動の運営・維持への任意支援</p>
+    <p class="lead">活動の運営・維持への任意支援</p>
   </div>
 
-  <article>
-    <div class="english">01 — VOLUNTARY SUPPORT</div>
+  <div class="support-intro">
+    <p>
+      Luminous Communionの活動は、人間一人ひとりの内にある輝きを大切にし、
+      新たな生き方や価値観を探求し、分かち合っていくための取り組みです。
+      この活動を長く、着実に育てていくために、趣旨に賛同される方からの
+      自由意思による支援を大切に考えています。
+    </p>
+  </div>
+
+  <section class="support-section">
+    <div class="section-label">01 — VOLUNTARY SUPPORT</div>
     <h2>支援について</h2>
     <p>
-      Luminous Communionでは、共同体の活動を継続し、
-      世界中の人々に思想を届けるための任意支援を受け付けている。
+      ご支援は、Luminous Communionの活動を継続し、その理念や取り組みを
+      より多くの人々へ届けていくための、任意の協力として位置づけています。
+      支援するかどうか、また支援する金額や時期は、すべてご本人の意思に委ねられます。
     </p>
     <p>
-      支援は完全に自由意思によるものであり、
-      金額や支援の有無によって参加資格や待遇が変わることはない。
+      支援は義務ではなく、参加や閲覧の条件でもありません。
+      経済的な事情やそれぞれの生活を何よりも尊重し、支援をされない方に
+      不利益が生じることのない運営を基本方針とします。
     </p>
-    <div class="quote">
-      支援するかどうかは、あなた自身が決めること。<br>
-      支援しなくても、あなたの価値は変わらない。
+    <div class="support-quote">
+      支援は自由。探求への扉は、すべての人に開かれています。
     </div>
-  </article>
+  </section>
 
-  <article>
-    <div class="english">02 — USE OF FUNDS</div>
-    <h2>支援金の使い道</h2>
-    <p>いただいた支援は、主に以下の活動に活用する。</p>
+  <section class="support-section">
+    <div class="section-label">02 — PURPOSE &amp; USE</div>
+    <h2>支援金の活用方針</h2>
     <p>
-      ・ウェブサイトの運営と維持<br>
-      ・聖典や思想コンテンツの制作<br>
-      ・多言語翻訳と国際的な情報発信<br>
-      ・オンライン交流や共同体の運営<br>
-      ・活動拠点や自然環境に関する取り組み<br>
-      ・教育や生活支援に関する活動
+      お寄せいただいた支援は、活動の目的に沿って、運営基盤の維持と
+      内容の充実、そして将来に向けた取り組みの発展に活用することを想定しています。
+      主な活用分野は次のとおりです。
     </p>
+    <ul class="support-list">
+      <li>ウェブサイトの運営、保守および情報発信の継続</li>
+      <li>聖典、思想資料、学びのためのコンテンツの制作・編集</li>
+      <li>多言語への翻訳と、国や地域を越えた情報発信</li>
+      <li>オンライン交流や共同体の活動を支える環境づくり</li>
+      <li>活動拠点や自然環境に関する将来的な取り組み</li>
+      <li>教育や生活支援に関する活動の検討・推進</li>
+    </ul>
     <p>
-      特に子どもを育てる家庭への支援を、
-      将来的な重要課題の一つとして考えている。
+      また、子どもを育てる家庭を支える取り組みも、将来に向けて大切に検討していく課題の一つです。
+      実施する際には、活動の状況や実現可能性を踏まえ、目的と方法を明確にして進めます。
     </p>
-  </article>
+  </section>
 
-  <article>
-    <div class="english">03 — EQUALITY</div>
-    <h2>支援と平等</h2>
+  <section class="support-section">
+    <div class="section-label">03 — EQUAL ACCESS</div>
+    <h2>すべての人に開かれた場であるために</h2>
     <p>
-      支援金の多さによって、発言権、参加資格、
-      聖典の閲覧権、精神的な評価が変わることはない。
+      Luminous Communionが大切にするのは、支援額ではなく、一人ひとりの尊厳と意思です。
+      支援の有無や金額によって、発言の機会、参加資格、聖典や基本コンテンツの閲覧、
+      あるいは精神的な評価に差を設けることはありません。
     </p>
     <p>
-      経済的な事情は一人ひとり異なる。
-      支援できる人も、できない人も、
-      同じように尊重される。
+      人それぞれに置かれた環境や経済的な事情は異なります。
+      支援できる方も、今は支援が難しい方も、等しく尊重されるべき存在です。
+      どうかご自身やご家族の生活を優先し、無理のない選択をしてください。
     </p>
-  </article>
+  </section>
 
-  <article>
-    <div class="english">04 — TRANSPARENCY</div>
-    <h2>透明性</h2>
+  <section class="support-section">
+    <div class="section-label">04 — ACCOUNTABILITY</div>
+    <h2>誠実な運営と透明性</h2>
     <p>
-      支援金は活動の運営・維持を目的として取り扱う。
-      将来的には収入や支出、主な活用状況を
-      参加者に分かりやすく報告することを目指す。
+      支援をお願いする以上、その趣旨と活用方針を明確にし、
+      お預かりした資金を活動目的に沿って適切に取り扱うことが重要だと考えています。
     </p>
     <p>
-      支援は任意であり、生活費や家族のために必要な資金を
-      無理に差し出す必要はない。
+      今後、支援の受付を開始する際には、受付方法や必要な情報を事前にご案内します。
+      また、運営体制が整い次第、収入・支出や主な活用状況について、
+      可能な範囲で分かりやすくお伝えできる仕組みを整えていきます。
     </p>
-  </article>
+    <div class="support-notice">
+      現在、支援の受付方法および決済手段は準備中です。
+      受付を開始する前に、方法・条件・活用方針をこのページで改めてご案内します。
+      現時点で支援金を送金していただく必要はありません。
+    </div>
+  </section>
 
-  <div class="closing">
-    <div class="english">LUMINOUS COMMUNION</div>
-    <h2>その輝きを、共に未来へ。</h2>
-    <p>あなたの意思と選択を尊重します。</p>
+  <div class="support-closing">
+    <div class="closing-label">LUMINOUS COMMUNION</div>
+    <h2>小さな輝きを、共に未来へ。</h2>
+    <p>
+      あなたの関心も、共感も、そして自由な選択も、私たちは大切にします。
+    </p>
   </div>
-
 </main>
 
 <footer id="site-footer"></footer>
