@@ -97,9 +97,9 @@ if (!managerRole || !moderatorRole || !botRole) {
 const staffCategory = await ensureChannel("🔒 運営専用", 4);
 const staffOverwrites = [
   { id: guildId, type: 0, allow: "0", deny: "1024" },
-  { id: managerRole.id, type: 0, allow: "67584", deny: "0" },
-  { id: moderatorRole.id, type: 0, allow: "67584", deny: "0" },
-  { id: botRole.id, type: 0, allow: "67584", deny: "0" }
+  { id: managerRole.id, type: 0, allow: "68608", deny: "0" },
+  { id: moderatorRole.id, type: 0, allow: "68608", deny: "0" },
+  { id: botRole.id, type: 0, allow: "68608", deny: "0" }
 ];
 await discord(`/channels/${staffCategory.id}`, "PATCH", { permission_overwrites: staffOverwrites });
 const staffRoom = await ensureChannel("運営内部", 0, staffCategory.id, "運営・モデレーター専用。個人情報や相談内容は必要最小限の範囲で慎重に扱ってください。");
