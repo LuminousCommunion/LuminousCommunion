@@ -1,0 +1,28 @@
+name: Discord server setup
+
+on:
+  workflow_dispatch:
+    inputs:
+      guild_id:
+        description: "DiscordサーバーID（サーバー設定 > 詳細設定 > 開発者モードでIDをコピー）"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Create Discord structure
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          DISCORD_GUILD_ID: ${{ inputs.guild_id }}
+        run: node scripts/discord-setup.mjs
