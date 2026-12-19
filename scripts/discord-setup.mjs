@@ -84,5 +84,27 @@ for (const group of categories) {
   }
 }
 
+
+// 運営専用エリアを非公開にする（参加者からは見えない）
+const refreshedRoles = await discord(`/guilds/${guildId}/roles`);
+const managerRole = refreshedRoles.find(role => role.name === "運営");
+const moderatorRole = refreshedRoles.find(role => role.name === "モデレーター");
+const botUser = await discord("/users/@me");
+const botRole = refreshedRoles.find(role => role.id === botUser.id);
+if (!managerRole || !moderatorRole || !botRole) {
+  throw new Error("運営・モデレーター・Botの役職を確認できません。安全のため非公開設定を中止しました。");
+}
+const staffCategory = await ensureChannel("🔒 運営専用", 4);
+const staffOverwrites = [
+  { id: guildId, type: 0, allow: "0", deny: "1024" },
+  { id: managerRole.id, type: 0, allow: "67584", deny: "0" },
+  { id: moderatorRole.id, type: 0, allow: "67584", deny: "0" },
+  { id: botRole.id, type: 0, allow: "67584", deny: "0" }
+];
+await discord(`/channels/${staffCategory.id}`, "PATCH", { permission_overwrites: staffOverwrites });
+const staffRoom = await ensureChannel("運営内部", 0, staffCategory.id, "運営・モデレーター専用。個人情報や相談内容は必要最小限の範囲で慎重に扱ってください。");
+await discord(`/channels/${staffRoom.id}`, "PATCH", { permission_overwrites: staffOverwrites });
+console.log("運営専用カテゴリとチャンネルを非公開に設定しました。");
+
 console.log("Luminous Communionの基本チャンネル構成を確認しました。");
 console.log("注意: 役職の権限調整、非公開相談窓口、モデレーション設定は管理者がDiscord上で最終確認してください。");
