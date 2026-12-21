@@ -11,7 +11,7 @@ const navigation = [
   { name: "教義", url: "doctrine.html" },
   { name: "実践と儀式", url: "rituals.html" },
   { name: "共同体の倫理", url: "community-ethics.html" },
-  { name: "Discord運営ガイド", url: "discord-guide.html" },
+  { name: "Discord参加案内", url: "discord-guide.html" },
   { name: "EDEN（エデン）", url: "eden.html" },
   { name: "ルミナスライフの実践", url: "luminous-life.html" },
   { name: "ルミナスについて", url: "about.html" },
