@@ -72,30 +72,36 @@ if (footer) {
     </div>`;
 }
 
-/* ページ別イラスト */
+/* ページ別イラスト：実在する古典絵画（Wikimedia Commons公開作品） */
+const art = {
+  eden: "https://commons.wikimedia.org/wiki/Special:FilePath/Izaak_van_Oosten_-_The_Garden_of_Eden_-_1655-1661.jpg?width=1600",
+  greek: "https://commons.wikimedia.org/wiki/Special:FilePath/Frederic_Leighton_-_The_Garden_of_the_Hesperides.jpg?width=1400",
+  paradise: "https://commons.wikimedia.org/wiki/Special:FilePath/Paradise_MET_DT4767.jpg?width=1400",
+  bosch: "https://commons.wikimedia.org/wiki/Special:FilePath/Hieronymus_Bosch_-_The_Garden_of_Earthly_Delights_-_Garden_of_Earthly_Delights_%28Ecclesia%27s_Paradise%29.jpg?width=1400"
+};
 const pageArtwork = {
-  "index.html": ["images/communion-art.svg", "人々が互いの輝きを分かち合う情景"],
-  "introduction.html": ["images/communion-art.svg", "人々を迎える光とつながり"],
-  "about.html": ["images/communion-art.svg", "一人ひとりの輝きが響き合う姿"],
-  "doctrine.html": ["images/sumera-art.svg", "生命と世界の大きな循環"],
-  "scripture.html": ["images/sumera-art.svg", "SUMERAの循環と人間の可能性"],
-  "eden.html": ["images/eden-paradise.svg", "神殿と花咲く庭園、泉を囲む人々の理想郷"],
-  "luminous-life.html": ["images/village-art.svg", "自然と調和し助け合う理想郷の暮らし"],
-  "rituals.html": ["images/music-art.svg", "音楽とともに心を通わせる儀式の情景"],
-  "community-ethics.html": ["images/village-art.svg", "村と泉のほとりで互いを尊重し語らう人々"],
-  "discord-guide.html": ["images/communion-art.svg", "安心できる対話と人々のつながり"],
-  "join.html": ["images/communion-art.svg", "新しい仲間を迎える共同体"],
-  "members.html": ["images/communion-art.svg", "共同体の人々が結び合う姿"],
-  "contact.html": ["images/communion-art.svg", "人と人との対話とつながり"],
-  "support.html": ["images/village-art.svg", "互いを支え合い育てる共同体"],
-  "register.html": ["images/communion-art.svg", "新しい一歩を迎える光"],
-  "terms.html": ["images/sumera-art.svg", "共同体を支える原則と調和"]
+  "index.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》— 人々と自然が調和する世界"],
+  "introduction.html": [art.greek, "フレデリック・レイトン《ヘスペリデスの園》"],
+  "about.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》"],
+  "doctrine.html": [art.bosch, "ヒエロニムス・ボス《快楽の園》中央部"],
+  "scripture.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》"],
+  "eden.html": [art.eden, "イザーク・ファン・オーステン《エデンの園》"],
+  "luminous-life.html": [art.eden, "イザーク・ファン・オーステン《エデンの園》"],
+  "rituals.html": [art.greek, "フレデリック・レイトン《ヘスペリデスの園》"],
+  "community-ethics.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》"],
+  "discord-guide.html": [art.greek, "フレデリック・レイトン《ヘスペリデスの園》"],
+  "join.html": [art.eden, "イザーク・ファン・オーステン《エデンの園》"],
+  "members.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》"],
+  "contact.html": [art.greek, "フレデリック・レイトン《ヘスペリデスの園》"],
+  "support.html": [art.eden, "イザーク・ファン・オーステン《エデンの園》"],
+  "register.html": [art.paradise, "ジョヴァンニ・ディ・パオロ《楽園》"],
+  "terms.html": [art.bosch, "ヒエロニムス・ボス《快楽の園》中央部"]
 };
 const artwork = pageArtwork[currentPage];
 const heroSection = document.querySelector("main .page-hero, main .hero");
 if (artwork && heroSection) {
   const figure = document.createElement("figure");
   figure.className = "page-artwork";
-  figure.innerHTML = `<img src="${artwork[0]}" alt="${artwork[1]}" loading="eager"><figcaption>${artwork[1]}</figcaption>`;
+  figure.innerHTML = `<img src="${artwork[0]}" alt="${artwork[1]}" loading="eager"><figcaption>${artwork[1]}（Wikimedia Commons）</figcaption>`;
   heroSection.insertAdjacentElement("afterend", figure);
 }
