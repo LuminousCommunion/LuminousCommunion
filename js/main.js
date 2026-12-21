@@ -74,21 +74,22 @@ if (footer) {
 
 /* ページ別イラスト */
 const pageArtwork = {
-  "index.html": ["images/home-vision.svg", "人々の内なる光を象徴する幻想的な情景"],
-  "introduction.html": ["images/home-vision.svg", "人々を優しく迎える光の情景"],
-  "about.html": ["images/home-vision.svg", "一人ひとりの内面に宿る輝き"],
-  "doctrine.html": ["images/sumera-cycle.svg", "生命と世界の大きな循環"],
-  "scripture.html": ["images/sumera-cycle.svg", "生命の循環と人間の可能性"],
+  "index.html": ["images/communion-art.svg", "人々が互いの輝きを分かち合う情景"],
+  "introduction.html": ["images/communion-art.svg", "人々を迎える光とつながり"],
+  "about.html": ["images/communion-art.svg", "一人ひとりの輝きが響き合う姿"],
+  "doctrine.html": ["images/sumera-art.svg", "生命と世界の大きな循環"],
+  "scripture.html": ["images/sumera-art.svg", "SUMERAの循環と人間の可能性"],
   "eden.html": ["images/eden-paradise.svg", "神殿と花咲く庭園、泉を囲む人々の理想郷"],
-  "luminous-life.html": ["images/eden-paradise.svg", "自然と調和し助け合う理想郷の暮らし"],
-  "rituals.html": ["images/eden-paradise.svg", "光に包まれた人々が心を通わせる情景"],
-  "community-ethics.html": ["images/eden-paradise.svg", "泉のほとりで互いを尊重し語らう人々"],
-  "discord-guide.html": ["images/kizuna-community.svg", "安心できるオンラインのつながりと対話"],
-  "join.html": ["images/kizuna-community.svg", "人々がつながり支え合う姿"],
-  "members.html": ["images/kizuna-community.svg", "共同体の人々が結び合う姿"],
-  "contact.html": ["images/kizuna-community.svg", "人と人との対話とつながり"],
-  "support.html": ["images/kizuna-community.svg", "互いを支え合う共同体"],
-  "register.html": ["images/home-vision.svg", "新しい一歩を迎える光"]
+  "luminous-life.html": ["images/village-art.svg", "自然と調和し助け合う理想郷の暮らし"],
+  "rituals.html": ["images/music-art.svg", "音楽とともに心を通わせる儀式の情景"],
+  "community-ethics.html": ["images/village-art.svg", "村と泉のほとりで互いを尊重し語らう人々"],
+  "discord-guide.html": ["images/communion-art.svg", "安心できる対話と人々のつながり"],
+  "join.html": ["images/communion-art.svg", "新しい仲間を迎える共同体"],
+  "members.html": ["images/communion-art.svg", "共同体の人々が結び合う姿"],
+  "contact.html": ["images/communion-art.svg", "人と人との対話とつながり"],
+  "support.html": ["images/village-art.svg", "互いを支え合い育てる共同体"],
+  "register.html": ["images/communion-art.svg", "新しい一歩を迎える光"],
+  "terms.html": ["images/sumera-art.svg", "共同体を支える原則と調和"]
 };
 const artwork = pageArtwork[currentPage];
 const heroSection = document.querySelector("main .page-hero, main .hero");
