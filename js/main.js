@@ -6,7 +6,7 @@
 
 const navigation = [
   { name: "ホーム", url: "index.html" },
-  { name: "ニュース", url: "news.html" },
+  { name: "ルミナスブログ", url: "news.html" },
   { name: "はじめに", url: "introduction.html" },
   { name: "聖典", url: "scripture.html" },
   { name: "教義", url: "doctrine.html" },
