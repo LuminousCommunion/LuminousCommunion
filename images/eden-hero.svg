@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">光に包まれた理想郷</title><desc id="desc">黄金の朝日、白い神殿、滝と水辺の庭園を描いたオリジナルの装飾イラスト。</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#fff8e8"/><stop offset=".55" stop-color="#f6dca8"/><stop offset="1" stop-color="#d8b77c"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#fff7dc"/><stop offset="1" stop-color="#9dc9bd"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff4c9"/><stop offset="1" stop-color="#c69a4b"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><circle cx="800" cy="300" r="180" fill="#fff7d7" opacity=".9"/><circle cx="800" cy="300" r="235" fill="none" stroke="#e7c77f" stroke-width="3" opacity=".6"/>
+<path d="M0 590 Q220 430 420 560 T830 540 T1240 520 T1600 570 V900 H0Z" fill="#c6b17d"/><path d="M0 650 Q300 560 550 660 T1050 640 T1600 630 V900 H0Z" fill="url(#water)"/>
+<g fill="#fffdf4" stroke="#d7bd83" stroke-width="8"><path d="M490 520V330h620v190z"/><path d="M450 340h700l-350-170z"/><path d="M690 340V250q110-150 220 0v90z"/><path d="M735 520V390q65-100 130 0v130z"/><path d="M530 520V390q55-85 110 0v130z"/><path d="M960 520V390q55-85 110 0v130z"/></g>
+<g fill="none" stroke="#fff" stroke-width="28" opacity=".7"><path d="M180 360q80 110 0 260t0 190"/><path d="M1400 330q-90 130 0 270t0 210"/></g>
+<g fill="#7f9c72"><circle cx="250" cy="570" r="100"/><circle cx="1360" cy="570" r="120"/><circle cx="390" cy="620" r="65"/><circle cx="1210" cy="640" r="75"/></g>
+<g fill="#fff5d6" stroke="#caa45d" stroke-width="5"><path d="M0 760q200-100 400 0t400 0t400 0t400 0v140H0z" opacity=".85"/><path d="M755 700q45-65 90 0q-45 45-90 0z"/><path d="M800 700v100" fill="none"/></g>
+<g fill="#d5ad5e"><circle cx="300" cy="760" r="9"/><circle cx="1270" cy="740" r="8"/><circle cx="1100" cy="810" r="7"/><circle cx="520" cy="820" r="8"/></g>
+</svg>
