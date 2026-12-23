@@ -17,8 +17,6 @@ const navigation = [
   { name: "ルミナスライフの実践", url: "luminous-life.html" },
   { name: "ルミナスについて", url: "about.html" },
   { name: "参加のご案内", url: "join.html" },
-  { name: "会員登録・ログイン", url: "register.html" },
-  { name: "会員専用ページ", url: "members.html" },
   { name: "お問い合わせ・FAQ", url: "contact.html" },
   { name: "活動への任意支援", url: "support.html" },
   { name: "規約・ポリシー", url: "terms.html" }
