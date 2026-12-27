@@ -38,7 +38,7 @@ async function submit(){
   el("welcome-message").textContent=data.welcomeMessages[Math.floor(Math.random()*data.welcomeMessages.length)];
   el("thread-link").href=result.threadUrl;
   el("welcome-panel").hidden=false;el("form-status").textContent="回答をDiscordに届けました。";
-  el("welcome-panel").scrollIntoView({behavior:"smooth",block:"center"});
+  el("welcome-panel").scrollIntoView({behavior:"smooth",block:"center"});selected="";el("free-answer").value="";el("share-consent").checked=false;
  }catch(error){el("form-status").textContent=error.message||"通信に失敗しました。時間をおいて再度お試しください。";btn.disabled=false;}
  finally{btn.textContent="回答を送る";updateSubmit();}
 }
