@@ -1,6 +1,6 @@
 (function(){
 "use strict";
-const DATA_URL="js/beginner-questions.json";
+const DATA_URL="js/beginner-questions.json?v=20261229-expanded";
 const API_URL="https://luminous-communion-bot.metunanews.workers.dev/api/question";
 const el=id=>document.getElementById(id);
 const coreQuestions=[
@@ -143,7 +143,7 @@ async function init(){
   el("share-consent").addEventListener("change",updateSubmit);
   el("submit-answer").addEventListener("click",submit);
   el("article-title-input")?.addEventListener("input",()=>{if(coreIndex===0&&!coreAnswers.length){const next=chooseSet();if(next.id!==activeSet.id){activeSet=next;showCoreQuestion();}}});
- }catch(error){el("question-text").textContent=error.message;el("form-status").textContent="ページを再読み込みしてください。";}
+ }catch(error){console.error("Beginner page initialization failed:",error);el("question-theme").textContent="読み込みエラー";el("question-text").textContent="質問を読み込めませんでした。通信状態を確認して、ページを再読み込みしてください。";el("form-status").textContent="解決しない場合は、少し時間をおいて再度お試しください。";}
 }
 document.addEventListener("DOMContentLoaded",init);
 })();
