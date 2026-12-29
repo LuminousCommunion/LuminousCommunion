@@ -33,14 +33,14 @@
 <input id="article-title-input" type="text" maxlength="180" placeholder="記事のタイトルを入力すると、関連する質問を選びやすくなります">
 </div>
 <div class="question-card">
-<div class="question-meta"><span id="question-theme">質問を準備しています</span><span id="question-count">何度でも回答できます</span></div>
+<div class="question-meta"><span id="question-theme">質問を準備しています</span><span id="question-count">必須の質問 1 / 3</span></div>
 <h3 id="question-text" aria-live="polite">質問を準備しています…</h3>
 <div id="choice-list" class="choice-list"></div>
 <label class="free-label" for="free-answer">あなたの思いや考え（任意）</label>
-<textarea id="free-answer" maxlength="1200" rows="4" placeholder="なぜそう思ったのか、自由に書いてください。選択肢にない意見も歓迎です。"></textarea>
+<textarea id="free-answer" maxlength="300" rows="4" placeholder="なぜそう思ったのか、自由に書いてください。選択肢にない意見も歓迎です。"></textarea>
 <p class="privacy-note">送信した回答はDiscordの質問コーナーに投稿され、サーバー内の参加者が読める状態になります。氏名・住所・電話番号などの個人情報や、他人を特定できる情報は書かないでください。</p>
 <label class="consent-line"><input type="checkbox" id="share-consent"><span>回答がDiscord内で共有されることを理解しました。</span></label>
-<div class="question-actions"><button class="beginner-button" id="submit-answer" type="button" disabled>この回答を届ける</button><button class="text-button" id="next-question" type="button">別の質問に答える ↻</button></div>
+<div class="question-actions"><button class="beginner-button" id="submit-answer" type="button" disabled>次の質問へ</button><button class="text-button" id="next-question" type="button" hidden>別の質問に答える ↻</button></div>
 <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
 </div>
 <div id="welcome-panel" class="welcome-panel" hidden>
