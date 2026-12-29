@@ -13,15 +13,13 @@ function getArticleContext(){
  const p=new URLSearchParams(location.search);
  requestedSet=(p.get("topic")||"").trim();
  isArticleVisit=!!requestedSet;
- const title=el("beginner-welcome-title"),lead=el("beginner-welcome-lead"),description=el("beginner-welcome-description"),section=el("question-section-title");
+ const title=el("beginner-welcome-title"),description=el("beginner-welcome-description"),section=el("question-section-title");
  if(isArticleVisit){
   title.textContent="ルミナス初心者ページへようこそ！";
-  lead.textContent="こんにちは！ルミナス初心者ページへようこそ！";
   description.textContent="先ほど読んでいただいた記事をもとに、みんなが幸せになれる方法を一緒に考えましょう✨";
   section.textContent="この記事について考える";
  }else{
   title.textContent="ルミナス初心者ページへようこそ！";
-  lead.textContent="こんにちは！ルミナス初心者ページへようこそ！";
   description.textContent="一緒に、みんなが幸せになれる方法を考えましょう✨ 身近なことから、あなたの考えを聞かせてください。";
   section.textContent="みんなが幸せになる方法を考える";
  }
