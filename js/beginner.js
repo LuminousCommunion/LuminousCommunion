@@ -4,14 +4,27 @@ const DATA_URL="js/beginner-questions.json?v=20261229-expanded";
 const API_URL="https://luminous-communion-bot.metunanews.workers.dev/api/question";
 const el=id=>document.getElementById(id);
 const coreQuestions=[
- {id:"core-2",themeLabel:"みんなの幸せ",question:"どうすれば、関係する人みんなが悲しい思いをせず、幸せに過ごせたと思いますか？",choices:["お互いの気持ちを大切にする","困ったときに相談できるようにする","周りの人が早く気づいて助ける","社会のルールや仕組みを見直す"]},
- {id:"core-3",themeLabel:"あなたの考える幸せ",question:"あなたが考える、みんなが幸せな状態とはどんなものですか？",choices:["安心して毎日を過ごせること","自分らしく自由に生きられること","人とのつながりを感じられること","誰もが大切にされること"]}
+ {id:"core-2",themeLabel:"みんなの幸せ",question:"今回の出来事に関わった人たちが、誰かを傷つけたり深く悲しんだりせずに過ごすには、周りの人や社会に何ができたと思いますか？",choices:["立場の違いに関係なく、互いの意思を確認できる関係をつくる","問題が小さいうちに相談し、支援につなげる","力を持つ人が責任を持ち、周囲も問題を見過ごさない","個人の努力だけに任せず、制度や環境を改善する"]},
+ {id:"core-3",themeLabel:"あなたの考える幸せ",question:"あなたが考える「関係する人みんなが幸せな社会」とは、どのような社会ですか？ そのために大切にしたいことも考えてみてください。",choices:["誰もが安全と尊厳を守られ、安心して暮らせる社会","一人ひとりの自由や違いが尊重される社会","困ったときに孤立せず、必要な助けを受けられる社会","意見の違いを話し合い、公平な方法を探せる社会"]}
 ];
-let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSet="",articleTitle="",articleUrl="";
+let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSet="",articleTitle="",articleUrl="",isArticleVisit=false;
 let coreAnswers=[],coreIndex=0,coreComplete=false,optionalMode=false;
 function getArticleContext(){
  const p=new URLSearchParams(location.search);
  requestedSet=(p.get("topic")||"").trim();
+ isArticleVisit=!!requestedSet;
+ const title=el("beginner-welcome-title"),lead=el("beginner-welcome-lead"),description=el("beginner-welcome-description"),section=el("question-section-title");
+ if(isArticleVisit){
+  title.textContent="ルミナス初心者ページへようこそ！";
+  lead.textContent="こんにちは！ルミナス初心者ページへようこそ！";
+  description.textContent="先ほど読んでいただいた記事をもとに、みんなが幸せになれる方法を一緒に考えましょう✨";
+  section.textContent="この記事について考える";
+ }else{
+  title.textContent="ルミナス初心者ページへようこそ！";
+  lead.textContent="こんにちは！ルミナス初心者ページへようこそ！";
+  description.textContent="一緒に、みんなが幸せになれる方法を考えましょう✨ 身近なことから、あなたの考えを聞かせてください。";
+  section.textContent="みんなが幸せになる方法を考える";
+ }
 }
 function titleForMatching(){return "";}
 function chooseSet(){
