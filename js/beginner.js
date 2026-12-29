@@ -4,8 +4,8 @@ const DATA_URL="js/beginner-questions.json";
 const API_URL="https://luminous-communion-bot.metunanews.workers.dev/api/question";
 const el=id=>document.getElementById(id);
 const coreQuestions=[
- {id:"core-2",theme:"みんなの幸せ",question:"どうすれば、関係する人みんなが悲しい思いをせず、幸せに過ごせたと思いますか？",choices:["お互いの気持ちを大切にする","困ったときに相談できるようにする","周りの人が早く気づいて助ける","社会のルールや仕組みを見直す"]},
- {id:"core-3",theme:"あなたの考える幸せ",question:"あなたが考える、みんなが幸せな状態とはどんなものですか？",choices:["安心して毎日を過ごせること","自分らしく自由に生きられること","人とのつながりを感じられること","誰もが大切にされること"]}
+ {id:"core-2",themeLabel:"みんなの幸せ",question:"どうすれば、関係する人みんなが悲しい思いをせず、幸せに過ごせたと思いますか？",choices:["お互いの気持ちを大切にする","困ったときに相談できるようにする","周りの人が早く気づいて助ける","社会のルールや仕組みを見直す"]},
+ {id:"core-3",themeLabel:"あなたの考える幸せ",question:"あなたが考える、みんなが幸せな状態とはどんなものですか？",choices:["安心して毎日を過ごせること","自分らしく自由に生きられること","人とのつながりを感じられること","誰もが大切にされること"]}
 ];
 let data=null,current=null,selected="",used=new Set(),activeSet=null,articleTitle="",articleUrl="",requestedSet="";
 let coreAnswers=[],coreIndex=0,coreComplete=false,optionalMode=false;
@@ -121,7 +121,7 @@ function renderThemes(){
   card.addEventListener("click",()=>{
    const set=data.questionSets.find(s=>s.questions.some(q=>q.theme===theme.id));if(!set)return;
    requestedSet=set.id;activeSet=set;used.clear();
-   if(!coreComplete){coreIndex=0;coreAnswers=[];showCoreQuestion();}
+   if(!coreComplete){if(coreAnswers.length){el("form-status").textContent="まずは最初の3問に答えてから、追加のテーマを選べます。";return;}coreIndex=0;showCoreQuestion();}
    else pickOptionalQuestion();
    el("question-area").scrollIntoView({behavior:"smooth",block:"start"});
   });
