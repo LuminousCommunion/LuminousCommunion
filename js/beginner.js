@@ -3,10 +3,10 @@
 const DATA_URL="js/beginner-questions.json";
 const API_URL="https://luminous-communion-bot.metunanews.workers.dev/api/question";
 const el=id=>document.getElementById(id);
-let data=null,current=null,selected="",used=new Set(),activeSet=null,articleTitle="",articleUrl="";
+let data=null,current=null,selected="",used=new Set(),activeSet=null,articleTitle="",articleUrl="",requestedSet="";
 function getArticleContext(){
  const p=new URLSearchParams(location.search);
- articleTitle=(p.get("articleTitle")||p.get("title")||"").trim().slice(0,180);
+ articleTitle=(p.get("articleTitle")||p.get("title")||p.get("article")||"").trim().slice(0,180);\n requestedSet=(p.get("topic")||"").trim().toLowerCase();
  articleUrl=(p.get("articleUrl")||p.get("url")||"").trim();
  if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol))articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
  if(articleTitle){
@@ -64,10 +64,18 @@ async function submit(){
 function renderThemes(){
  const grid=el("theme-grid");
  data.themes.forEach(theme=>{
-  const card=document.createElement("div");card.className="theme-card";
+  const card=document.createElement("button");card.type="button";card.className="theme-card";
   const strong=document.createElement("strong");strong.textContent=theme.name;
   const desc=document.createElement("span");desc.textContent=theme.desc;
-  card.append(strong,desc);grid.append(card);
+  const more=document.createElement("em");more.textContent="このテーマの質問に進む →";
+  card.append(strong,desc,more);
+  card.addEventListener("click",()=>{
+   const set=data.questionSets.find(s=>s.questions.some(q=>q.theme===theme.id));
+   if(!set)return;
+   requestedSet=set.id;used.clear();activeSet=set;pickQuestion();
+   el("question-area").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  grid.append(card);
  });
 }
 async function init(){
