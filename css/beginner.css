@@ -47,9 +47,9 @@
 .welcome-panel p{margin:0;color:#6e6657;line-height:1.7}
 .welcome-panel .text-button{justify-self:start;margin-top:4px}
 .theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.theme-card{display:flex;flex-direction:column;gap:7px;padding:19px;border:1px solid rgba(180,151,82,.28);border-radius:10px;background:#fff;color:var(--beginner-ink)}
+.theme-card{display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:100%;padding:19px;border:1px solid rgba(180,151,82,.28);border-radius:10px;background:#fff;color:var(--beginner-ink);text-align:left;font:inherit;cursor:pointer;transition:.2s}.theme-card:hover,.theme-card:focus-visible{border-color:#b89552;background:#fffdf8;transform:translateY(-2px)}
 .theme-card strong{color:#806a3b;font-size:1rem;font-weight:500}
-.theme-card span{color:#817968;font-size:.86rem;line-height:1.65}
+.theme-card span{color:#817968;font-size:.86rem;line-height:1.65}.theme-card em{margin-top:3px;color:#94783d;font-size:.8rem;font-style:normal}
 .beginner-last{text-align:center;background:linear-gradient(180deg,#fffdf8,#f8f2e5)}
 .beginner-last p{color:var(--beginner-muted);line-height:1.8}
 .beginner-links{justify-content:center}
