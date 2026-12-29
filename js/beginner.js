@@ -65,7 +65,7 @@ function pickOptionalQuestion(){
 }
 function updateSubmit(){
  const hasAnswer=!!(selected||el("free-answer").value.trim());
- const needsConsent=coreComplete?false:coreIndex===2;
+ const needsConsent=coreComplete||coreIndex===2;
  el("submit-answer").disabled=!hasAnswer||(needsConsent&&!el("share-consent").checked);
 }
 async function postAnswer(question,theme,selectedAnswer,freeText){
@@ -76,6 +76,7 @@ async function postAnswer(question,theme,selectedAnswer,freeText){
 }
 async function submit(){
  const answer=answerText();if(!answer)return;
+ if(coreComplete&&!el("share-consent").checked){el("form-status").textContent="Discordで回答を共有することに同意してください。";return;}
  if(!coreComplete){
   if(coreIndex===2&&!el("share-consent").checked){el("form-status").textContent="Discordで回答を共有することに同意してください。";return;}
   coreAnswers.push({question:current.question,answer});
@@ -107,6 +108,7 @@ async function submit(){
   el("thread-link").href=result.threadUrl||"https://discord.gg/euntJc2Sx";
   el("welcome-panel").hidden=false;el("form-status").textContent="回答をDiscordに届けました。";
   el("welcome-panel").scrollIntoView({behavior:"smooth",block:"center"});
+  el("share-consent").checked=false;el("free-answer").value="";selected="";
  }catch(error){el("form-status").textContent=error.message||"通信に失敗しました。時間をおいて再度お試しください。";}
  finally{btn.textContent="この回答を届ける";updateSubmit();}
 }
@@ -120,8 +122,9 @@ function renderThemes(){
   card.append(strong,desc,more);
   card.addEventListener("click",()=>{
    const set=data.questionSets.find(s=>s.questions.some(q=>q.theme===theme.id));if(!set)return;
+   if(!coreComplete&&coreAnswers.length){el("form-status").textContent="まずは最初の3問に答えてから、追加のテーマを選べます。";return;}
    requestedSet=set.id;activeSet=set;used.clear();
-   if(!coreComplete){if(coreAnswers.length){el("form-status").textContent="まずは最初の3問に答えてから、追加のテーマを選べます。";return;}coreIndex=0;showCoreQuestion();}
+   if(!coreComplete){coreIndex=0;showCoreQuestion();}
    else pickOptionalQuestion();
    el("question-area").scrollIntoView({behavior:"smooth",block:"start"});
   });
