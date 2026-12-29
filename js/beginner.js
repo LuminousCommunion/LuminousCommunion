@@ -13,10 +13,10 @@ function getArticleContext(){
  const p=new URLSearchParams(location.search);
  articleTitle=(p.get("articleTitle")||p.get("title")||p.get("article")||"").trim().slice(0,180);
  requestedSet=(p.get("topic")||"").trim().toLowerCase();
- articleUrl=(p.get("articleUrl")||p.get("url")||"").trim();
- if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol))articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
+ articleUrl=(p.get("articleUrl")||p.get("url")||document.referrer||"").trim();
+ if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol)||u.hostname!=="metuna.livedoor.blog")articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
  if(articleTitle){el("article-context").hidden=false;el("article-title").textContent=articleTitle;if(articleUrl){el("article-source").href=articleUrl;el("article-source").hidden=false;}}
- else {el("article-context").hidden=false;el("article-title").textContent="記事からのリンクで開くと、読んだ記事がここに表示されます。";}
+ else {el("article-context").hidden=false;el("article-title").textContent="記事タイトルを受け取れていません。ブログ記事の質問リンクから開いてください。";}
 }
 function titleForMatching(){return articleTitle.toLowerCase();}
 function chooseSet(){
@@ -101,7 +101,7 @@ async function submit(){
  }
  const btn=el("submit-answer");btn.disabled=true;btn.textContent="送信しています…";el("form-status").textContent="Discordへ回答を届けています。";
  try{
-  const contextTitle=articleTitle||el("article-title-input").value.trim();
+  const contextTitle=articleTitle;
   const theme=(activeSet.label+(contextTitle?"／"+contextTitle.slice(0,35):"")).slice(0,60);
   const result=await postAnswer(current.question,theme,selected,el("free-answer").value.trim());
   el("welcome-message").textContent=data.welcomeMessages[Math.floor(Math.random()*data.welcomeMessages.length)];
