@@ -16,9 +16,9 @@ function getArticleContext(){
  articleUrl=(p.get("articleUrl")||p.get("url")||"").trim();
  if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol))articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
  if(articleTitle){el("article-context").hidden=false;el("article-title").textContent=articleTitle;if(articleUrl){el("article-source").href=articleUrl;el("article-source").hidden=false;}}
- else el("manual-article").hidden=false;
+ else {el("article-context").hidden=false;el("article-title").textContent="記事からのリンクで開くと、読んだ記事がここに表示されます。";}
 }
-function titleForMatching(){return (articleTitle||el("article-title-input")?.value||"").toLowerCase();}
+function titleForMatching(){return articleTitle.toLowerCase();}
 function chooseSet(){
  if(requestedSet){const exact=data.questionSets.find(s=>s.id===requestedSet);if(exact)return exact;}
  const title=titleForMatching();
@@ -84,7 +84,7 @@ async function submit(){
    coreIndex++;showCoreQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});return;
   }
   const btn=el("submit-answer");btn.disabled=true;btn.textContent="3つの回答を送信しています…";
-  const contextTitle=articleTitle||el("article-title-input").value.trim();
+  const contextTitle=articleTitle;
   const theme=(activeSet.label+(contextTitle?"／"+contextTitle.slice(0,35):"")).slice(0,60);
   const combined=coreAnswers.map((a,i)=>(i+1)+". "+a.answer).join("\n").slice(0,1150);
   try{
@@ -142,7 +142,6 @@ async function init(){
   el("free-answer").addEventListener("input",updateSubmit);
   el("share-consent").addEventListener("change",updateSubmit);
   el("submit-answer").addEventListener("click",submit);
-  el("article-title-input")?.addEventListener("input",()=>{if(coreIndex===0&&!coreAnswers.length){const next=chooseSet();if(next.id!==activeSet.id){activeSet=next;showCoreQuestion();}}});
  }catch(error){console.error("Beginner page initialization failed:",error);el("question-theme").textContent="読み込みエラー";el("question-text").textContent="質問を読み込めませんでした。通信状態を確認して、ページを再読み込みしてください。";el("form-status").textContent="解決しない場合は、少し時間をおいて再度お試しください。";}
 }
 document.addEventListener("DOMContentLoaded",init);
