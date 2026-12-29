@@ -7,18 +7,10 @@ const coreQuestions=[
  {id:"core-2",themeLabel:"みんなの幸せ",question:"どうすれば、関係する人みんなが悲しい思いをせず、幸せに過ごせたと思いますか？",choices:["お互いの気持ちを大切にする","困ったときに相談できるようにする","周りの人が早く気づいて助ける","社会のルールや仕組みを見直す"]},
  {id:"core-3",themeLabel:"あなたの考える幸せ",question:"あなたが考える、みんなが幸せな状態とはどんなものですか？",choices:["安心して毎日を過ごせること","自分らしく自由に生きられること","人とのつながりを感じられること","誰もが大切にされること"]}
 ];
-let data=null,current=null,selected="",used=new Set(),activeSet=null,articleTitle="",articleUrl="",requestedSet="";
+let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSet="";
 let coreAnswers=[],coreIndex=0,coreComplete=false,optionalMode=false;
-function getArticleContext(){
- const p=new URLSearchParams(location.search);
- articleTitle=(p.get("articleTitle")||p.get("title")||p.get("article")||"").trim().slice(0,180);
- requestedSet=(p.get("topic")||"").trim().toLowerCase();
- articleUrl=(p.get("articleUrl")||p.get("url")||document.referrer||"").trim();
- if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol)||u.hostname!=="metuna.livedoor.blog")articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
- if(articleTitle){el("article-context").hidden=false;el("article-title").textContent=articleTitle;if(articleUrl){el("article-source").href=articleUrl;el("article-source").hidden=false;}}
- else {el("article-context").hidden=false;el("article-title").textContent="記事タイトルを受け取れていません。ブログ記事の質問リンクから開いてください。";}
-}
-function titleForMatching(){return articleTitle.toLowerCase();}
+function getArticleContext(){requestedSet="";}
+function titleForMatching(){return "";}
 function chooseSet(){
  if(requestedSet){const exact=data.questionSets.find(s=>s.id===requestedSet);if(exact)return exact;}
  const title=titleForMatching();
@@ -84,8 +76,7 @@ async function submit(){
    coreIndex++;showCoreQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});return;
   }
   const btn=el("submit-answer");btn.disabled=true;btn.textContent="3つの回答を送信しています…";
-  const contextTitle=articleTitle;
-  const theme=(activeSet.label+(contextTitle?"／"+contextTitle.slice(0,35):"")).slice(0,60);
+  const theme=activeSet.label.slice(0,60);
   const combined=coreAnswers.map((a,i)=>(i+1)+". "+a.answer).join("\n").slice(0,1150);
   try{
    const result=await postAnswer("記事について・みんなの幸せ・あなたの考える幸せ（3問）",theme,"",combined);
@@ -101,8 +92,7 @@ async function submit(){
  }
  const btn=el("submit-answer");btn.disabled=true;btn.textContent="送信しています…";el("form-status").textContent="Discordへ回答を届けています。";
  try{
-  const contextTitle=articleTitle;
-  const theme=(activeSet.label+(contextTitle?"／"+contextTitle.slice(0,35):"")).slice(0,60);
+  const theme=activeSet.label.slice(0,60);
   const result=await postAnswer(current.question,theme,selected,el("free-answer").value.trim());
   el("welcome-message").textContent=data.welcomeMessages[Math.floor(Math.random()*data.welcomeMessages.length)];
   el("thread-link").href=result.threadUrl||"https://discord.gg/euntJc2Sx";
