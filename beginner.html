@@ -2,75 +2,70 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ルミナス初心者さんはこちら | Luminous Communion</title>
-<meta name="description" content="質問に答えながら、Luminous Communionの考え方や活動に触れてみませんか。初めての方のための参加型ガイドです。">
+<title>ニュースから考える・質問コーナー | Luminous Communion</title>
+<meta name="description" content="ニュース記事を読んで感じたこと、事件を防ぐ方法、人間や社会についての疑問を、選択肢や自由記述で考える参加型ページです。">
 <meta name="theme-color" content="#fffdf8">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/beginner.css">
-<script src="js/main.js?v=20261227-beginner" defer></script>
-<script src="js/beginner.js?v=1" defer></script>
+<script src="js/main.js?v=20261229-questions" defer></script>
+<script src="js/beginner.js?v=20261229-questions" defer></script>
 </head>
 <body>
 <header id="site-header"></header>
 <main class="beginner-page">
 <section class="beginner-hero">
 <div class="beginner-container">
-<p class="beginner-eyebrow">YOUR FIRST STEP INTO LUMINOUS</p>
-<h1>ようこそ、ルミナスへ。</h1>
-<p class="beginner-lead">ルミナス、それは心の輝きです</p>
-<p>あなたの中にある輝きから、はじめてみませんか。</p>
-<p>難しい説明を読む前に、まずは気軽な質問に答えてみてください。<br>あなたの経験や感じ方が、ここからの小さな入口になります。</p>
+<p class="beginner-eyebrow">READ · THINK · SHARE</p>
+<h1>ニュースから、<br>一緒に考えてみよう。</h1>
+<p class="beginner-lead">記事を読んで、あなたは何を感じましたか？</p>
+<p>怒り、悲しみ、疑問、違和感、そして「もっとよい社会にしたい」という思い。<br>まずは、あなた自身の言葉で考えてみてください。</p>
+<p class="beginner-note">ここに正解はありません。選択肢を選ぶだけでも、自分の考えを書いても大丈夫です。</p>
 </div>
 </section>
 <section class="beginner-section" id="question-area">
 <div class="beginner-container">
-<div class="beginner-section-heading"><span>01</span><div><p class="beginner-eyebrow">A QUESTION FOR YOU</p><h2>まずは、あなたのことを教えてください。</h2></div></div>
+<div class="beginner-section-heading"><span>01</span><div><p class="beginner-eyebrow">QUESTION FOR YOU</p><h2>この記事について考える</h2></div></div>
+<div class="article-context" id="article-context" hidden>
+<p class="article-context-label">あなたが読んだ記事</p><p id="article-title"></p><a id="article-source" href="#" target="_blank" rel="noopener noreferrer" hidden>記事をもう一度読む ↗</a>
+</div>
+<div class="manual-article" id="manual-article" hidden>
+<label for="article-title-input">読んだ記事のタイトル（任意）</label>
+<input id="article-title-input" type="text" maxlength="180" placeholder="記事のタイトルを入力すると、関連する質問を選びやすくなります">
+</div>
 <div class="question-card">
-<div class="question-meta"><span id="question-theme">テーマを読み込み中</span><span id="question-count">ランダムに表示</span></div>
+<div class="question-meta"><span id="question-theme">質問を準備しています</span><span id="question-count">何度でも回答できます</span></div>
 <h3 id="question-text" aria-live="polite">質問を準備しています…</h3>
 <div id="choice-list" class="choice-list"></div>
-<label class="free-label" for="free-answer">自分の言葉で答えたい方はこちら（任意）</label>
-<textarea id="free-answer" maxlength="1200" rows="3" placeholder="自由に書いてみてください。"></textarea>
-<p class="privacy-note">回答はDiscordの質問コーナーに投稿され、サーバー内の参加者が読める状態になります。住所・電話番号など個人情報は書かないでください。</p>
+<label class="free-label" for="free-answer">あなたの思いや考え（任意）</label>
+<textarea id="free-answer" maxlength="1200" rows="4" placeholder="なぜそう思ったのか、自由に書いてください。選択肢にない意見も歓迎です。"></textarea>
+<p class="privacy-note">送信した回答はDiscordの質問コーナーに投稿され、サーバー内の参加者が読める状態になります。氏名・住所・電話番号などの個人情報や、他人を特定できる情報は書かないでください。</p>
 <label class="consent-line"><input type="checkbox" id="share-consent"><span>回答がDiscord内で共有されることを理解しました。</span></label>
-<div class="question-actions"><button class="beginner-button" id="submit-answer" type="button" disabled>回答を送る</button><button class="text-button" id="next-question" type="button">別の質問を見る ↻</button></div>
+<div class="question-actions"><button class="beginner-button" id="submit-answer" type="button" disabled>この回答を届ける</button><button class="text-button" id="next-question" type="button">別の質問に答える ↻</button></div>
 <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
 </div>
 <div id="welcome-panel" class="welcome-panel" hidden>
-<p class="beginner-eyebrow">WELCOME TO LUMINOUS</p><h3 id="welcome-message"></h3>
-<p>あなたの答えをDiscordの質問コーナーに届けました。みんなの反応を見たり、会話に参加したりできます。</p>
-<a id="thread-link" class="beginner-button" href="#" target="_blank" rel="noopener noreferrer">Discordでみんなの反応を見る ↗</a>
+<p class="beginner-eyebrow">THANK YOU FOR SHARING</p><h3 id="welcome-message"></h3>
+<p>回答をDiscordに届けました。ほかの人の考えに触れたり、スレッドで会話したりできます。</p>
+<a id="thread-link" class="beginner-button" href="#" target="_blank" rel="noopener noreferrer">Discordで意見を読む ↗</a>
+<button class="text-button" id="continue-question" type="button">続けて別の質問に答える</button>
 </div>
 </div>
 </section>
-<section class="beginner-section beginner-soft" id="discover">
+<section class="beginner-section beginner-soft" id="question-themes">
 <div class="beginner-container">
-<div class="beginner-section-heading"><span>02</span><div><p class="beginner-eyebrow">FOLLOW YOUR CURIOSITY</p><h2>気になったところから、知っていこう。</h2></div></div>
-<p class="beginner-intro">すべてを一度に理解する必要はありません。気になるテーマを選ぶと、詳しい説明へ進めます。</p>
+<div class="beginner-section-heading"><span>02</span><div><p class="beginner-eyebrow">MORE QUESTIONS</p><h2>こんなことも考えてみよう。</h2></div></div>
+<p class="beginner-intro">事件の背景だけでなく、人間の欲求、社会のルール、他者との関係など、さまざまな角度から問いを用意しています。質問は何度でも切り替えられます。</p>
 <div id="theme-grid" class="theme-grid"></div>
-</div>
-</section>
-<section class="beginner-section">
-<div class="beginner-container">
-<div class="beginner-section-heading"><span>03</span><div><p class="beginner-eyebrow">EXPLORE LUMINOUS</p><h2>ルミナスについて、よくある疑問</h2></div></div>
-<div class="faq-grid">
-<a class="faq-card" href="introduction.html"><strong>ルミナスって、そもそも何？</strong><span>始まりと目指していることを知る →</span></a>
-<a class="faq-card" href="about.html"><strong>ルミナスって楽しいの？</strong><span>活動や交流について知る →</span></a>
-<a class="faq-card" href="doctrine.html"><strong>ルミナスは宗教なの？</strong><span>考え方と共同体のあり方を読む →</span></a>
-<a class="faq-card" href="scripture.html"><strong>ルミナスの大切にしているものは？</strong><span>聖典と中心概念に触れる →</span></a>
-<a class="faq-card" href="rituals.html"><strong>どんな実践や集まりがあるの？</strong><span>実践と儀式について読む →</span></a>
-<a class="faq-card" href="community-ethics.html"><strong>どんな価値観を大切にしているの？</strong><span>自由・尊厳・同意について読む →</span></a>
-</div>
 </div>
 </section>
 <section class="beginner-section beginner-last">
 <div class="beginner-container">
-<h2>知ることから、つながることへ。</h2>
-<p>質問だけでも、読むだけでも歓迎です。自分のペースで、気軽に参加してください。</p>
+<h2>考えたことを、誰かと分かち合おう。</h2>
+<p>読むだけでも、質問に答えるだけでも歓迎です。異なる意見を知りながら、一緒に考えていきましょう。</p>
 <div class="beginner-links">
-<a class="beginner-button" href="https://discord.gg/euntJc2Sx" target="_blank" rel="noopener noreferrer">公式Discordに参加する ↗</a>
-<a class="outline-button" href="news.html">ルミナスブログ・ニュース</a>
-<a class="outline-button" href="index.html">公式HPのホームへ戻る</a>
+<a class="beginner-button" href="https://discord.gg/euntJc2Sx" target="_blank" rel="noopener noreferrer">Discordで交流する ↗</a>
+<a class="outline-button" href="https://metuna.livedoor.blog/" target="_blank" rel="noopener noreferrer">ニュース記事を読む ↗</a>
+<a class="outline-button" href="index.html">ホームへ戻る</a>
 </div>
 </div>
 </section>
