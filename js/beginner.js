@@ -11,19 +11,14 @@ let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSe
 let coreAnswers=[],coreIndex=0,coreComplete=false,optionalMode=false;
 function getArticleContext(){
  const p=new URLSearchParams(location.search);
- articleTitle=(p.get("articleTitle")||p.get("title")||"").trim().slice(0,180);
- articleUrl=(p.get("articleUrl")||p.get("url")||"").trim();
- if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol))articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
- const panel=el("article-context");
- if(articleTitle){panel.hidden=false;el("article-title").textContent=articleTitle;}
- else {panel.hidden=true;}
+ requestedSet=(p.get("topic")||"").trim();
 }
-function titleForMatching(){return articleTitle.toLowerCase();}
+function titleForMatching(){return "";}
 function chooseSet(){
  if(requestedSet){const exact=data.questionSets.find(s=>s.id===requestedSet);if(exact)return exact;}
  const title=titleForMatching();
  const ranked=data.questionSets.filter(s=>s.id!=="general-news").map(s=>({set:s,score:s.match.reduce((n,k)=>n+(title.includes(k.toLowerCase())?1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
- return ranked[0]?.set||data.questionSets.find(s=>s.id==="general-news")||data.questionSets[0];
+ return ranked[0]?.set||data.questionSets.find(s=>s.id==="beginner-intro")||data.questionSets.find(s=>s.id==="general-news")||data.questionSets[0];
 }
 function answerText(){
  const free=el("free-answer").value.trim();
@@ -159,7 +154,7 @@ async function init(){
   getArticleContext();
   const response=await fetch(DATA_URL,{cache:"no-cache"});if(!response.ok)throw new Error("質問データを読み込めませんでした。");
   data=await response.json();if(!data.questionSets?.length)throw new Error("質問が登録されていません。");
-  renderTopicPicker();renderThemes();activeSet=chooseSet();showCoreQuestion();
+  renderThemes();activeSet=chooseSet();showCoreQuestion();
   el("next-question").addEventListener("click",()=>{pickOptionalQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});});
   el("continue-question").addEventListener("click",()=>{pickOptionalQuestion();el("question-area").scrollIntoView({behavior:"smooth"});});
   el("free-answer").addEventListener("input",updateSubmit);
