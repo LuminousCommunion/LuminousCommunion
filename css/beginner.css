@@ -54,3 +54,5 @@
 .beginner-last p{color:var(--beginner-muted);line-height:1.8}
 .beginner-links{justify-content:center}
 @media(max-width:640px){.beginner-hero{padding:54px 14px 42px}.beginner-section{padding:45px 0}.choice-list,.theme-grid{grid-template-columns:1fr}.question-meta{font-size:.75rem}.question-actions{align-items:stretch;flex-direction:column}.question-actions button{width:100%;min-height:46px}.beginner-section-heading{gap:12px}.beginner-section-heading>span{font-size:1.6rem}.article-context,.manual-article{padding:13px}}
+
+.beginner-invitation{margin:14px auto 4px;color:#806a3b;font-weight:500;line-height:1.9}
