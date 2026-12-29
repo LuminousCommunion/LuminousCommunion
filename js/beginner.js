@@ -50,7 +50,7 @@ async function submit(){
  const contextTitle=articleTitle||el("article-title-input").value.trim();
  const questionContext=contextTitle?"読んだ記事："+contextTitle+"\n質問："+current.question:current.question;
  try{
-  const response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:questionContext,theme:(data.themes.find(t=>t.id===current.theme)||{}).name||activeSet.label,selected,freeText:free})});
+  const response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:current.question,theme:themeContext||((data.themes.find(t=>t.id===current.theme)||{}).name||activeSet.label),selected,freeText:free})});
   const result=await response.json().catch(()=>({}));
   if(!response.ok||!result.ok)throw new Error(result.message||"送信できませんでした。");
   el("welcome-message").textContent=data.welcomeMessages[Math.floor(Math.random()*data.welcomeMessages.length)];
