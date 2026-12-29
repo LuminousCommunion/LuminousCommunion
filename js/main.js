@@ -9,6 +9,7 @@ const navigation = [
   { name: "初心者さんはこちら", url: "beginner.html" },
   { name: "ルミナスブログ", url: "news.html" },
   { name: "はじめに", url: "introduction.html" },
+  { name: "ルミナスの考え方", url: "thinking.html" },
   { name: "聖典", url: "scripture.html" },
   { name: "教義", url: "doctrine.html" },
   { name: "実践と儀式", url: "rituals.html" },
