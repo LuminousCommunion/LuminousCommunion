@@ -20,7 +20,6 @@ function getArticleContext(){
 }
 function titleForMatching(){return articleTitle.toLowerCase();}
 function chooseSet(){
- if(!articleTitle)return data.questionSets.find(s=>s.id==="beginner-intro")||data.questionSets.find(s=>s.id==="general-news")||data.questionSets[0];
  if(requestedSet){const exact=data.questionSets.find(s=>s.id===requestedSet);if(exact)return exact;}
  const title=titleForMatching();
  const ranked=data.questionSets.filter(s=>s.id!=="general-news").map(s=>({set:s,score:s.match.reduce((n,k)=>n+(title.includes(k.toLowerCase())?1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
@@ -111,6 +110,31 @@ async function submit(){
  }catch(error){el("form-status").textContent=error.message||"通信に失敗しました。時間をおいて再度お試しください。";}
  finally{btn.textContent="この回答を届ける";updateSubmit();}
 }
+function renderTopicPicker(){
+ const grid=el("topic-pick-grid");
+ const options=[
+  {id:"school-authority",label:"教師と生徒・学校",desc:"先生、部活動、学校での問題"},
+  {id:"voyeurism",label:"盗撮・無断撮影",desc:"プライバシー、撮影、同意"},
+  {id:"sexual-violence",label:"性犯罪・性暴力",desc:"性的な欲求、同意、被害防止"},
+  {id:"crime-accountability",label:"逮捕・裁判・事件",desc:"責任、処分、再発防止"},
+  {id:"human-nature",label:"人間の欲求・社会のルール",desc:"自由、本能、文化、決まり"},
+  {id:"general-news",label:"その他のニュース",desc:"いろいろな事件や社会の話題"},
+  {id:"beginner-intro",label:"特に決まっていない",desc:"初めての人向けの質問から始める"}
+ ];
+ options.forEach(option=>{
+  const button=document.createElement("button");button.type="button";button.className="topic-pick-option";
+  const title=document.createElement("strong");title.textContent=option.label;
+  const desc=document.createElement("span");desc.textContent=option.desc;
+  button.append(title,desc);
+  button.addEventListener("click",()=>{
+   requestedSet=option.id;activeSet=data.questionSets.find(s=>s.id===option.id)||chooseSet();
+   coreIndex=0;coreAnswers=[];coreComplete=false;optionalMode=false;used.clear();
+   grid.querySelectorAll("button").forEach(b=>b.classList.remove("is-selected"));button.classList.add("is-selected");
+   showCoreQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  grid.append(button);
+ });
+}
 function renderThemes(){
  const grid=el("theme-grid");
  data.themes.forEach(theme=>{
@@ -135,7 +159,7 @@ async function init(){
   getArticleContext();
   const response=await fetch(DATA_URL,{cache:"no-cache"});if(!response.ok)throw new Error("質問データを読み込めませんでした。");
   data=await response.json();if(!data.questionSets?.length)throw new Error("質問が登録されていません。");
-  renderThemes();activeSet=chooseSet();showCoreQuestion();
+  renderTopicPicker();renderThemes();activeSet=chooseSet();showCoreQuestion();
   el("next-question").addEventListener("click",()=>{pickOptionalQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});});
   el("continue-question").addEventListener("click",()=>{pickOptionalQuestion();el("question-area").scrollIntoView({behavior:"smooth"});});
   el("free-answer").addEventListener("input",updateSubmit);
