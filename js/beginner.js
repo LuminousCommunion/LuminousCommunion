@@ -48,7 +48,7 @@ async function submit(){
  if(!el("share-consent").checked)return;
  const btn=el("submit-answer");btn.disabled=true;btn.textContent="送信しています…";el("form-status").textContent="Discordへ回答を届けています。";
  const contextTitle=articleTitle||el("article-title-input").value.trim();
- const questionContext=contextTitle?"読んだ記事："+contextTitle+"\n質問："+current.question:current.question;
+ const themeContext=(activeSet.label+(contextTitle?"／"+contextTitle.slice(0,40):"")).slice(0,60);
  try{
   const response=await fetch(API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:current.question,theme:themeContext||((data.themes.find(t=>t.id===current.theme)||{}).name||activeSet.label),selected,freeText:free})});
   const result=await response.json().catch(()=>({}));
