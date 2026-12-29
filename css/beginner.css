@@ -56,3 +56,13 @@
 @media(max-width:640px){.beginner-hero{padding:54px 14px 42px}.beginner-section{padding:45px 0}.choice-list,.theme-grid{grid-template-columns:1fr}.question-meta{font-size:.75rem}.question-actions{align-items:stretch;flex-direction:column}.question-actions button{width:100%;min-height:46px}.beginner-section-heading{gap:12px}.beginner-section-heading>span{font-size:1.6rem}.article-context,.manual-article{padding:13px}}
 
 .beginner-invitation{margin:14px auto 4px;color:#806a3b;font-weight:500;line-height:1.9}
+
+.topic-pick{margin:0 0 22px;padding:20px;border:1px solid #e5dfca;border-radius:18px;background:#fffefa}
+.topic-pick-title{margin:0 0 6px;font-size:1.05rem;font-weight:600;color:#6f654c}
+.topic-pick-note{margin:0 0 14px;color:#887f70;font-size:.9rem;line-height:1.7}
+.topic-pick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.topic-pick-option{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:13px 15px;border:1px solid #e5dfca;border-radius:12px;background:#fff;color:#49443a;text-align:left;cursor:pointer}
+.topic-pick-option strong{font-size:.95rem;font-weight:600}
+.topic-pick-option span{font-size:.8rem;color:#887f70;line-height:1.5}
+.topic-pick-option.is-selected{border-color:#b89552;background:#fbf7ed}
+@media(max-width:560px){.topic-pick-grid{grid-template-columns:1fr}}
