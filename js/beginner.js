@@ -7,11 +7,20 @@ const coreQuestions=[
  {id:"core-2",themeLabel:"みんなの幸せ",question:"どうすれば、関係する人みんなが悲しい思いをせず、幸せに過ごせたと思いますか？",choices:["お互いの気持ちを大切にする","困ったときに相談できるようにする","周りの人が早く気づいて助ける","社会のルールや仕組みを見直す"]},
  {id:"core-3",themeLabel:"あなたの考える幸せ",question:"あなたが考える、みんなが幸せな状態とはどんなものですか？",choices:["安心して毎日を過ごせること","自分らしく自由に生きられること","人とのつながりを感じられること","誰もが大切にされること"]}
 ];
-let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSet="";
+let data=null,current=null,selected="",used=new Set(),activeSet=null,requestedSet="",articleTitle="",articleUrl="";
 let coreAnswers=[],coreIndex=0,coreComplete=false,optionalMode=false;
-function getArticleContext(){requestedSet="";}
-function titleForMatching(){return "";}
+function getArticleContext(){
+ const p=new URLSearchParams(location.search);
+ articleTitle=(p.get("articleTitle")||p.get("title")||"").trim().slice(0,180);
+ articleUrl=(p.get("articleUrl")||p.get("url")||"").trim();
+ if(articleUrl){try{const u=new URL(articleUrl);if(!["http:","https:"].includes(u.protocol))articleUrl="";else articleUrl=u.href;}catch{articleUrl="";}}
+ const panel=el("article-context");
+ if(articleTitle){panel.hidden=false;el("article-title").textContent=articleTitle;}
+ else {panel.hidden=true;}
+}
+function titleForMatching(){return articleTitle.toLowerCase();}
 function chooseSet(){
+ if(!articleTitle)return data.questionSets.find(s=>s.id==="beginner-intro")||data.questionSets.find(s=>s.id==="general-news")||data.questionSets[0];
  if(requestedSet){const exact=data.questionSets.find(s=>s.id===requestedSet);if(exact)return exact;}
  const title=titleForMatching();
  const ranked=data.questionSets.filter(s=>s.id!=="general-news").map(s=>({set:s,score:s.match.reduce((n,k)=>n+(title.includes(k.toLowerCase())?1:0),0)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score);
@@ -76,7 +85,7 @@ async function submit(){
    coreIndex++;showCoreQuestion();el("question-area").scrollIntoView({behavior:"smooth",block:"start"});return;
   }
   const btn=el("submit-answer");btn.disabled=true;btn.textContent="3つの回答を送信しています…";
-  const theme=activeSet.label.slice(0,60);
+  const theme=(articleTitle?activeSet.label+"／"+articleTitle:activeSet.label).slice(0,100);
   const combined=coreAnswers.map((a,i)=>(i+1)+". "+a.answer).join("\n").slice(0,1150);
   try{
    const result=await postAnswer("記事について・みんなの幸せ・あなたの考える幸せ（3問）",theme,"",combined);
