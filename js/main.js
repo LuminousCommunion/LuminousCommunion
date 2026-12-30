@@ -6,7 +6,7 @@
 
 const navigation = [
   { name: "ホーム", url: "index.html" },
-  { name: "初心者さんはこちら", url: "beginner.html" },
+  { name: "ルミナス初心者さんはこちらへ", url: "beginner.html" },
   { name: "ルミナスブログ", url: "news.html" },
   { name: "はじめに", url: "introduction.html" },
   { name: "ルミナスの考え方", url: "thinking.html" },
