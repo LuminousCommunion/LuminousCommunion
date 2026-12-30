@@ -91,7 +91,7 @@ async function submit(){
   }
   const btn=el("submit-answer");btn.disabled=true;btn.textContent="3つの回答を送信しています…";
   const theme=(articleTitle?activeSet.label+"／"+articleTitle:activeSet.label).slice(0,100);
-  const combined=coreAnswers.map((a,i)=>(i+1)+". "+a.answer).join("\n").slice(0,1150);
+  const combined=coreAnswers.map((a,i)=>(i+1)+". 質問："+a.question+"\n回答："+a.answer).join("\n\n").slice(0,1150);
   try{
    const result=await postAnswer("記事について・みんなの幸せ・あなたの考える幸せ（3問）",theme,"",combined);
    coreComplete=true;el("welcome-message").textContent=data.welcomeMessages[Math.floor(Math.random()*data.welcomeMessages.length)];
