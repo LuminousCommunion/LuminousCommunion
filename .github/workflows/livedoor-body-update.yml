@@ -24,7 +24,7 @@ jobs:
         run: |
           set -euo pipefail
           test -s ops/article-body-updates.json
-          jq -e 'type == "array" and length == 4 and all(.[]; (.internal_post_id|type=="string") and (.expected_title|type=="string") and (.new_title|type=="string") and (.public_url|type=="string") and (.source_url|type=="string") and (.expected_body_marker|type=="string" and length>=30) and (.content|type=="string" and length>=2500) and (.mode=="body-only" or .mode=="title-and-body"))' ops/article-body-updates.json
+          jq -e 'type == "array" and length == 10 and all(.[]; (.internal_post_id|type=="string") and (.expected_title|type=="string") and (.new_title|type=="string") and (.public_url|type=="string") and (.source_url|type=="string") and (.expected_body_marker|type=="string" and length>=30) and (.content|type=="string" and length>=2500) and (.mode=="body-only" or .mode=="title-and-body"))' ops/article-body-updates.json
 
       - name: Send updates to Livedoor Worker
         env:
