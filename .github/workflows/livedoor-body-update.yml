@@ -2,6 +2,9 @@ name: Livedoor existing article body updates
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'ops/article-body-updates.json'
 
 permissions:
   contents: read
