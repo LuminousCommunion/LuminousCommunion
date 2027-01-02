@@ -1,0 +1,35 @@
+name: Livedoor existing article body updates
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out update queue
+        uses: actions/checkout@v4
+
+      - name: Validate queue
+        id: queue
+        run: |
+          test -s ops/article-body-updates.json
+          jq -e 'type == "array" and length > 0 and all(.[]; (.internal_post_id|type=="string") and (.expected_title|type=="string") and (.new_title|type=="string") and (.public_url|type=="string") and (.source_url|type=="string") and (.expected_body_marker|type=="string" and length>=40) and (.content|type=="string" and length>0) and (.mode=="body-only" or .mode=="title-and-body"))' ops/article-body-updates.json
+
+      - name: Send updates to Livedoor Worker
+        env:
+          PUBLISH_TOKEN: ${{ secrets.LIVEDOOR_PUBLISH_TOKEN }}
+        run: |
+          test -n "$PUBLISH_TOKEN" || { echo "::error::Repository secret LIVEDOOR_PUBLISH_TOKEN is missing"; exit 1; }
+          jq -c '.[]' ops/article-body-updates.json | while IFS= read -r item; do
+            echo "Updating $(jq -r '.internal_post_id' <<<"$item")"
+            curl --fail-with-body --silent --show-error \
+              -X POST "https://luminous-blog.metunanews.workers.dev/admin/article/body-update" \
+              -H "Authorization: Bearer $PUBLISH_TOKEN" \
+              -H "Content-Type: application/json" \
+              --data-binary "$item"
+            echo
+          done
